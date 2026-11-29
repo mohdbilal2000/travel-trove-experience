@@ -6,6 +6,13 @@ deployed to Vercel at www.guideindiatours.com.
 Alongside the site, this project is used to produce **client quotation PDFs**. The
 framework below is the company standard and applies to every quotation.
 
+
+## Client files: back up every time (standing rule, 29 Nov 2026)
+
+The session container is temporary: the scratchpad is wiped on a reset, and client files are never committed (the repo is public).
+After every new or changed client quotation, itinerary or register entry, **save the PDF and the register to the owner's private Google Drive folder "GIT Clients"** (search for it by name; create it only if it is missing) and say so in one line.
+Never rely on the scratchpad as the only copy.
+
 ---
 
 # Quotation framework
