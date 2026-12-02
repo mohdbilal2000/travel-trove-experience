@@ -181,7 +181,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                   }`}>
                     <motion.div
                       layout
-                      whileHover={{ y: -5, shadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)" }}
+                      whileHover={{ y: -5, boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)" }}
                       className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-ivory-200 transition-all duration-500 group"
                     >
                       {/* Beautiful header with blended image */}
