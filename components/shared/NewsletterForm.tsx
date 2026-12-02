@@ -61,7 +61,7 @@ export default function NewsletterForm() {
             <Button
                 type="submit"
                 disabled={status === "loading"}
-                className="bg-white text-black hover:bg-gold-500 py-5 px-10 rounded-2xl font-bold transition-all h-auto"
+                className="bg-white text-gray-900 hover:bg-gold-500 py-5 px-10 rounded-2xl font-bold transition-all h-auto"
             >
                 {status === "loading" ? "Sending..." : "Subscribe"}
             </Button>

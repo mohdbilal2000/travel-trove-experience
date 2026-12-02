@@ -224,7 +224,7 @@ const TripPlanner = ({ state, onChange, onBrowseTours }: TripPlannerProps) => {
               Golden Triangle
               <span className="font-normal text-gray-500">Delhi · Agra · Jaipur</span>
             </span>
-            {isGoldenTriangle(state.cities) && <Check className="w-5 h-5 text-gold-600" />}
+            {isGoldenTriangle(state.cities) && <Check className="w-5 h-5 text-gold-700" />}
           </button>
           <div className="flex flex-wrap gap-2">
             {availableCities.map((city) => {
@@ -237,7 +237,7 @@ const TripPlanner = ({ state, onChange, onBrowseTours }: TripPlannerProps) => {
                   className={`px-3.5 py-2 rounded-full text-sm font-medium border transition-all ${
                     active
                       ? "bg-royal-800 text-white border-royal-800 shadow-sm"
-                      : "bg-white text-gray-700 border-gray-200 hover:border-royal-400 hover:bg-royal-50/50"
+                      : "bg-white text-gray-700 border-gray-200 hover:border-gold-500 hover:bg-gold-50"
                   }`}
                   aria-pressed={active}
                 >
@@ -303,7 +303,7 @@ const TripPlanner = ({ state, onChange, onBrowseTours }: TripPlannerProps) => {
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: 8 }}
                 transition={{ duration: 0.35, ease: "easeOut" }}
-                className="mb-4 rounded-2xl bg-gradient-to-br from-royal-50 to-amber-50/60 border border-gold-500/20 p-4"
+                className="mb-4 rounded-2xl bg-gradient-to-br from-ivory-300/70 to-gold-50 border border-gold-500/20 p-4"
               >
                 <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-maroon-600 mb-2">
                   <Sparkles className="w-3.5 h-3.5 text-gold-500" /> Your Trip

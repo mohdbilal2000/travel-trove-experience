@@ -33,6 +33,10 @@ export default function Breadcrumbs({ items, className }: BreadcrumbsProps) {
         ]
     };
 
+    // Callers on a dark photo hero pass a white text class; the trail then uses light inks.
+    const onDark = /\btext-white\b/.test(className ?? "");
+    const linkInk = onDark ? "text-white/75 hover:text-white" : "text-gray-500 hover:text-maroon-600";
+
     return (
         <nav aria-label="Breadcrumb" className={cn("flex flex-wrap items-center text-sm mb-6", className)}>
             <script
@@ -41,20 +45,20 @@ export default function Breadcrumbs({ items, className }: BreadcrumbsProps) {
             />
             <ol className="flex items-center space-x-2">
                 <li>
-                    <Link href="/" className="text-gray-400 hover:text-maroon-600 transition-colors flex items-center">
+                    <Link href="/" className={cn(linkInk, "transition-colors flex items-center")}>
                         <Home size={14} className="mr-1" />
                         <span className="sr-only">Home</span>
                     </Link>
                 </li>
                 {items.map((item, index) => (
                     <li key={index} className="flex items-center space-x-2">
-                        <ChevronRight size={14} className="text-gray-300" />
+                        <ChevronRight size={14} className={onDark ? "text-white/50" : "text-gray-300"} />
                         {item.href ? (
-                            <Link href={item.href} className="text-gray-400 hover:text-maroon-600 transition-colors">
+                            <Link href={item.href} className={cn(linkInk, "transition-colors")}>
                                 {item.label}
                             </Link>
                         ) : (
-                            <span className="text-gray-900 font-medium line-clamp-1">{item.label}</span>
+                            <span className={cn("font-medium line-clamp-1", onDark ? "text-white" : "text-gray-900")} aria-current="page">{item.label}</span>
                         )}
                     </li>
                 ))}

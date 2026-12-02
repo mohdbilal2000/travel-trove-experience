@@ -138,9 +138,9 @@ export default function ServicesPage() {
                                         />
                                         <div className="absolute inset-0 bg-black/20" />
                                     </div>
-                                    <div className="absolute -bottom-12 -right-12 w-48 h-48 bg-white rounded-3xl shadow-2xl p-8 hidden lg:flex flex-col items-center justify-center text-center">
+                                    <div className="absolute -bottom-12 -right-6 2xl:-right-12 w-48 h-48 bg-white rounded-3xl shadow-2xl p-8 hidden lg:flex flex-col items-center justify-center text-center">
                                         <service.icon className="w-12 h-12 text-maroon-600 mb-4" />
-                                        <span className="text-[10px] font-black uppercase tracking-widest text-gray-400">Verified Service</span>
+                                        <span className="text-[10px] font-black uppercase tracking-widest text-gray-500">Verified Service</span>
                                     </div>
                                     {/* Abstract Decor */}
                                     <div className={cn(
@@ -174,7 +174,7 @@ export default function ServicesPage() {
                                         ))}
                                     </div>
 
-                                    <Button asChild className="rounded-2xl px-12 py-8 bg-maroon-600 hover:bg-black text-lg font-bold shadow-xl shadow-maroon-600/20 transition-all">
+                                    <Button asChild className="rounded-2xl px-12 py-8 bg-maroon-600 hover:bg-maroon-700 text-lg font-bold shadow-xl shadow-maroon-600/20 transition-all">
                                         <Link href="/contact" className="flex items-center gap-3">
                                             Experience This <ArrowRight className="w-5 h-5" />
                                         </Link>
@@ -198,7 +198,7 @@ export default function ServicesPage() {
                     <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8">
                         {additionalServices.map((s, i) => (
                             <div key={i} className="bg-white p-8 rounded-2xl border border-white shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 group flex flex-col items-center text-center">
-                                <div className="w-16 h-16 rounded-2xl bg-gray-50 text-gray-400 mb-6 flex items-center justify-center group-hover:bg-maroon-600 group-hover:text-white transition-all duration-500">
+                                <div className="w-16 h-16 rounded-2xl bg-gray-50 text-gray-500 mb-6 flex items-center justify-center group-hover:bg-maroon-600 group-hover:text-white transition-all duration-500">
                                     <s.icon size={24} />
                                 </div>
                                 <h4 className="font-bold text-gray-900 text-sm tracking-tight">{s.title}</h4>
@@ -211,16 +211,16 @@ export default function ServicesPage() {
             {/* Support CTA */}
             <section className="py-16 md:py-24 lg:py-40 bg-white">
                 <div className="container mx-auto px-4">
-                    <div className="bg-black rounded-3xl p-12 md:p-24 relative overflow-hidden text-center">
+                    <div className="band-cta rounded-3xl p-12 md:p-24 relative overflow-hidden text-center">
                         <div className="absolute top-0 right-0 w-1/2 h-full bg-maroon-600/20 blur-[100px]" />
                         <div className="relative z-10 max-w-3xl mx-auto">
                             <h2 className="text-3xl sm:text-5xl md:text-7xl font-display font-bold text-white mb-6 md:mb-8 leading-tight">Elite Travel <br />Support <span className="text-gold-500">24/7.</span></h2>
                             <p className="text-lg text-white/60 mb-16 font-light">Whether you need a last-minute flight adjustment or a specialized culinary reservation, our elite support team is always standing by.</p>
                             <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                                <Button asChild size="lg" className="bg-white text-black hover:bg-maroon-600 hover:text-white py-5 md:py-10 px-8 md:px-16 rounded-2xl text-base md:text-2xl font-bold shadow-2xl transition-all h-auto">
+                                <Button asChild size="lg" className="bg-white text-gray-900 hover:bg-maroon-600 hover:text-white py-5 md:py-10 px-8 md:px-16 rounded-2xl text-base md:text-2xl font-bold shadow-2xl transition-all h-auto">
                                     <Link href="/contact">Book Inquiry</Link>
                                 </Button>
-                                <Button asChild variant="outline" size="lg" className="bg-transparent border-2 border-white/50 text-white hover:bg-white hover:text-black py-5 md:py-10 px-8 md:px-16 rounded-2xl text-base md:text-2xl font-bold h-auto transition-all">
+                                <Button asChild variant="outline" size="lg" className="bg-transparent border-2 border-white/50 text-white hover:bg-white hover:text-maroon-700 py-5 md:py-10 px-8 md:px-16 rounded-2xl text-base md:text-2xl font-bold h-auto transition-all">
                                     <Link href="tel:+918979810991" className="flex items-center gap-3">
                                         <PhoneCall className="w-6 h-6" /> Call Agent
                                     </Link>

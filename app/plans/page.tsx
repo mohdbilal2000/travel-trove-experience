@@ -147,10 +147,11 @@ export default async function PlansPage({ searchParams }: PageProps) {
                     src="/images/agra/getty-images-Mfck6jSVcbY-unsplash.jpg"
                     alt="India Tour Plans Hero"
                     fill
-                    className="object-cover opacity-50 grayscale"
+                    className="object-cover opacity-70"
+                    sizes="100vw"
                     priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-b from-maroon-600/80 via-black to-black" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
 
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <div className="max-w-4xl mx-auto">
@@ -187,7 +188,7 @@ export default async function PlansPage({ searchParams }: PageProps) {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12">
                         {filteredPlans.map((plan) => (
                             <div key={plan.id} className="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100">
-                                <Link href={`/plans/${plan.id}`} className="block relative h-56 sm:h-64 md:h-72 overflow-hidden">
+                                <Link href={`/plans/${plan.id}`} className="block relative h-56 sm:h-64 md:h-72 overflow-hidden" tabIndex={-1} aria-hidden="true">
                                     <Image
                                         src={plan.image}
                                         alt={`${plan.title} — private tour in ${plan.destinations?.join(', ') || 'India'}`}
@@ -198,7 +199,7 @@ export default async function PlansPage({ searchParams }: PageProps) {
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80" />
 
                                     {plan.popular && (
-                                        <div className="absolute top-6 right-6 bg-gold-500 text-black text-[11px] sm:text-[9px] font-black py-2 px-5 rounded-full shadow-xl uppercase tracking-widest z-10">
+                                        <div className="absolute top-6 right-6 bg-gold-500 text-gray-900 text-[11px] sm:text-[9px] font-black py-2 px-5 rounded-full shadow-xl uppercase tracking-widest z-10">
                                             Popular Choice
                                         </div>
                                     )}
@@ -212,7 +213,9 @@ export default async function PlansPage({ searchParams }: PageProps) {
 
                                 <div className="p-6 md:p-10">
                                     <h3 className="text-2xl font-display font-bold text-gray-900 group-hover:text-maroon-600 transition-colors leading-tight mb-4 min-h-[3.5rem] line-clamp-2">
-                                        {plan.title}
+                                        <Link href={`/plans/${plan.id}`} className="focus-visible:outline-none focus-visible:underline">
+                                            {plan.title}
+                                        </Link>
                                     </h3>
                                     <p className="text-gray-500 text-sm font-light leading-relaxed mb-6 line-clamp-2">
                                         {plan.description}
@@ -233,9 +236,9 @@ export default async function PlansPage({ searchParams }: PageProps) {
                                             <span className="text-xs font-black uppercase text-gray-500 tracking-widest block mb-1">Pricing</span>
                                             <span className="text-xl font-black text-maroon-600">{fromPrice(plan.price)}</span>
                                         </div>
-                                        <Button asChild className="rounded-2xl bg-maroon-600 hover:bg-black w-14 h-14 p-0 shadow-xl shadow-maroon-600/20 transition-all duration-300">
-                                            <Link href={`/plans/${plan.id}`}>
-                                                <ArrowRight className="w-6 h-6" />
+                                        <Button asChild className="rounded-2xl bg-maroon-600 hover:bg-maroon-700 w-14 h-14 p-0 shadow-xl shadow-maroon-600/20 transition-all duration-300">
+                                            <Link href={`/plans/${plan.id}`} aria-label={`View ${plan.title}`}>
+                                                <ArrowRight className="w-6 h-6" aria-hidden="true" />
                                             </Link>
                                         </Button>
                                     </div>
@@ -246,7 +249,7 @@ export default async function PlansPage({ searchParams }: PageProps) {
 
                     {filteredPlans.length === 0 && (
                         <div className="text-center py-20">
-                            <h3 className="text-2xl font-bold text-gray-400">No tours found matching your selection.</h3>
+                            <h3 className="text-2xl font-bold text-gray-500">No tours found matching your selection.</h3>
                             <Button variant="link" asChild className="mt-4 text-maroon-600">
                                 <Link href="/plans">View all tour plans</Link>
                             </Button>

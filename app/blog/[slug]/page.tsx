@@ -199,7 +199,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
                     )}
 
                     {post.keyTakeaways && post.keyTakeaways.length > 0 && (
-                        <div className="bg-gray-900 text-white rounded-3xl p-6 md:p-8 mb-8">
+                        <div className="bg-royal-800 text-white rounded-3xl p-6 md:p-8 mb-8">
                             <h2 className="text-sm font-black uppercase tracking-[0.25em] text-gold-500 mb-5 flex items-center gap-2">
                                 <ListChecks className="w-4 h-4" /> Key takeaways
                             </h2>
@@ -220,7 +220,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
                             <ol className="grid sm:grid-cols-2 gap-x-8 gap-y-2">
                                 {headings.map((h, i) => (
                                     <li key={h.id} className="flex gap-3 text-sm">
-                                        <span className="text-gold-600 font-bold w-5 flex-shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                                        <span className="text-gold-700 font-bold w-5 flex-shrink-0">{String(i + 1).padStart(2, '0')}</span>
                                         <a href={`#${h.id}`} className="text-gray-700 hover:text-maroon-600 font-medium transition-colors">{h.text}</a>
                                     </li>
                                 ))}
@@ -275,7 +275,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
 
                             <BlogMoneyCta slug={post.slug} title={post.title} />
 
-                            <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between bg-gray-900 text-white p-6 md:p-8 rounded-3xl">
+                            <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between bg-royal-800 text-white p-6 md:p-8 rounded-3xl">
                                 <div className="flex items-start gap-3">
                                     <HelpCircle className="w-6 h-6 text-gold-500 flex-shrink-0 mt-0.5" />
                                     <div>
@@ -284,10 +284,10 @@ export default async function BlogDetailPage({ params }: PageProps) {
                                     </div>
                                 </div>
                                 <div className="flex gap-3 flex-shrink-0">
-                                    <Button asChild variant="outline" className="border-white/30 text-white hover:bg-white hover:text-black rounded-xl">
+                                    <Button asChild variant="outline" className="bg-transparent border-white/30 text-white hover:bg-white hover:text-maroon-700 rounded-xl">
                                         <Link href="/faq">FAQ hub</Link>
                                     </Button>
-                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-black text-white rounded-xl">
+                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-maroon-700 text-white rounded-xl">
                                         <a href="https://wa.me/918979810991?text=Hi%20Guide%20India%20Tours!%20I%20have%20a%20question%20about%20my%20trip." target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                                             <MessageCircle className="w-4 h-4" /> WhatsApp
                                         </a>
@@ -328,7 +328,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
                                             <h3 className="text-xl font-bold mb-6 group-hover:text-maroon-600 transition-colors line-clamp-2 min-h-[3.5rem] leading-tight">{plan.title}</h3>
                                             <div className="flex justify-between items-center pt-6 border-t border-gray-50">
                                                 <span className="text-xs font-black text-maroon-600 uppercase tracking-widest">Custom Quote</span>
-                                                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-maroon-600 group-hover:text-white transition-all">
+                                                <div className="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-500 group-hover:bg-maroon-600 group-hover:text-white transition-all">
                                                     <ArrowLeft className="rotate-180 w-5 h-5" />
                                                 </div>
                                             </div>
@@ -348,7 +348,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
                             <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">
                                 Keep <span className="text-maroon-600">Reading</span>
                             </h2>
-                            <Link href="/blog" className="hidden sm:flex items-center gap-2 text-sm font-bold text-maroon-600 hover:text-black uppercase tracking-widest">
+                            <Link href="/blog" className="hidden sm:flex items-center gap-2 text-sm font-bold text-maroon-600 hover:text-maroon-700 uppercase tracking-widest">
                                 All guides <ArrowRight className="w-4 h-4" />
                             </Link>
                         </div>

@@ -99,7 +99,7 @@ export default function JaipurToAgraTour() {
                             {stops.map((s) => (
                                 <li key={s.name} className="border-l-2 border-maroon-600/20 pl-4">
                                     <strong className="block text-gray-900 mb-1">{s.name}</strong>
-                                    <span className="block text-sm text-gray-400 mb-1">{s.distance}</span>
+                                    <span className="block text-sm text-gray-500 mb-1">{s.distance}</span>
                                     <span>{s.what}</span>
                                 </li>
                             ))}
@@ -130,11 +130,11 @@ export default function JaipurToAgraTour() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Book a private Jaipur to Agra transfer.</h2>
                     <p className="text-white/70 font-light mb-8">Car, government-approved guide, Fatehpur Sikri stop, hotel-to-hotel.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/plans" className="flex items-center gap-3">View Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

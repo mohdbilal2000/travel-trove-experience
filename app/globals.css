@@ -75,6 +75,17 @@
 }
 
 @layer components {
+  /* Dark surfaces. Two only, used the same way on every page:
+     .band-cta  maroon with a gold top rule, for calls to action
+     .band-navy deep navy, for navigation and information blocks */
+  .band-cta {
+    background: linear-gradient(180deg, #6a0000 0%, #470000 100%);
+    box-shadow: inset 0 3px 0 rgba(214, 182, 65, 0.85);
+  }
+  .band-navy {
+    background-color: #19222a;
+  }
+
   /* Image Quality Improvements */
   img {
     image-rendering: auto;
@@ -153,14 +164,14 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #F4F0E8;
 }
 ::-webkit-scrollbar-thumb {
-  background: #c1c1c1;
+  background: #C9BFAE;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #a8a8a8;
+  background: #A38454;
 }
 
 html {

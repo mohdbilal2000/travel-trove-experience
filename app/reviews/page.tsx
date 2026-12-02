@@ -184,7 +184,7 @@ export default function ReviewsPage() {
                                 href={siteConfig.social.googleMaps}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-block text-xs font-bold text-maroon-600 hover:text-black mt-2 underline underline-offset-2"
+                                className="inline-block text-xs font-bold text-maroon-600 hover:text-maroon-700 mt-2 underline underline-offset-2"
                             >
                                 Read all on Google →
                             </a>
@@ -273,7 +273,7 @@ export default function ReviewsPage() {
                         </h2>
                         <p className="text-gray-500 font-light max-w-2xl mx-auto">
                             A selection of {reviews.length} reviews from verified guests. All {ratingCountDisplay} are on{' '}
-                            <a href={siteConfig.social.googleMaps} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-black underline underline-offset-2">Google</a>.
+                            <a href={siteConfig.social.googleMaps} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">Google</a>.
                         </p>
                     </div>
 
@@ -337,7 +337,7 @@ export default function ReviewsPage() {
             </section>
 
             {/* CTA Section */}
-            <section className="py-24 bg-maroon-600 text-white">
+            <section className="py-24 band-cta text-white">
                 <div className="container mx-auto px-4 text-center max-w-3xl">
                     <Badge className="bg-white/10 text-white border-none px-6 py-2 uppercase tracking-[0.3em] text-xs font-black mb-8">
                         Join Our Happy Travelers
@@ -363,7 +363,7 @@ export default function ReviewsPage() {
                             asChild
                             size="lg"
                             variant="outline"
-                            className="border-white/30 text-white hover:bg-white/10 font-bold text-base px-8"
+                            className="bg-transparent border-white/30 text-white hover:bg-white/10 font-bold text-base px-8"
                         >
                             <Link href="/contact">Get a Custom Quote</Link>
                         </Button>

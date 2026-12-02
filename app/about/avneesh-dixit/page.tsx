@@ -150,7 +150,7 @@ export default function AvneeshDixitPage() {
             </section>
 
             {/* CTA */}
-            <section className="py-20 md:py-28 bg-black text-white text-center">
+            <section className="py-20 md:py-28 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">
                         Tour with a <span className="text-gold-500">licensed expert.</span>
@@ -160,10 +160,10 @@ export default function AvneeshDixitPage() {
                         with government-approved guides like Avneesh Dixit.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Button asChild className="bg-gold-500 hover:bg-white text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/guide-booking" className="flex items-center gap-3">Book a Guide <ArrowRight className="w-5 h-5" /></Link>
                         </Button>
-                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/plans">Explore Tour Plans</Link>
                         </Button>
                     </div>

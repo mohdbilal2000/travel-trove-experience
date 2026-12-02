@@ -185,10 +185,10 @@ export default function LocalizedTickets({ t }: { t: T }) {
 
       <section className="py-12">
         <div className="container mx-auto px-4 max-w-3xl">
-          <div className="bg-white border border-gray-100 rounded-2xl p-4 md:p-6 overflow-x-auto">
+          <div className="bg-white border border-gray-100 rounded-2xl p-4 md:p-6 overflow-x-auto" tabIndex={0} role="region" aria-label={t.h1}>
             <table className="w-full text-left text-base">
               <thead>
-                <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-widest text-gray-400">
+                <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-widest text-gray-500">
                   {t.tableHead.map((h) => (<th key={h} className="py-3 pr-4">{h}</th>))}
                 </tr>
               </thead>
@@ -202,7 +202,7 @@ export default function LocalizedTickets({ t }: { t: T }) {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-400 italic mt-4">{t.note}</p>
+          <p className="text-xs text-gray-500 italic mt-4">{t.note}</p>
         </div>
       </section>
 

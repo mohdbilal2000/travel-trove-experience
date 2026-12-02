@@ -388,7 +388,7 @@ export default function QuoteTool() {
                 </section>
 
                 <section className={card}>
-                    <h2 className="font-semibold text-gray-900 mb-1">Vehicles <span className="text-xs font-normal text-gray-400">(select up to 3 to show side by side)</span></h2>
+                    <h2 className="font-semibold text-gray-900 mb-1">Vehicles <span className="text-xs font-normal text-gray-500">(select up to 3 to show side by side)</span></h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                         {(Object.keys(VEH) as VehKey[]).map((k) => (
                             <label key={k} className={`flex items-start gap-2 rounded-lg border p-3 cursor-pointer ${vehs.includes(k) ? "border-[#6b1020] bg-[#faf6ef]" : "border-gray-200"}`}>
@@ -414,7 +414,7 @@ export default function QuoteTool() {
                             {(Object.keys(HOTEL) as HotelKey[]).map((k) => <option key={k} value={k}>{HOTEL[k]}</option>)}</select></label>
                     <label><span className={lab}>Hotel name (optional)</span><input className={inp} value={hotelName} onChange={(e) => setHotelName(e.target.value)} placeholder="Radisson Hotel Agra" /></label>
                     {hotel !== "none" && <label><span className={lab}>Rooms (0 = auto: 1 per 2 adults)</span>
-                        <input type="number" min={0} className={inp} value={rooms} onChange={(e) => setRooms(+e.target.value || 0)} /><span className="text-xs text-gray-400">Using {roomCount} room{roomCount > 1 ? "s" : ""}</span></label>}
+                        <input type="number" min={0} className={inp} value={rooms} onChange={(e) => setRooms(+e.target.value || 0)} /><span className="text-xs text-gray-500">Using {roomCount} room{roomCount > 1 ? "s" : ""}</span></label>}
                     <div className="sm:col-span-2">
                         <span className={lab}>Activities and experiences</span>
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -432,7 +432,7 @@ export default function QuoteTool() {
                             {(Object.keys(CUR_LABEL) as Cur[]).map((c) => <option key={c} value={c}>{CUR_LABEL[c]}</option>)}</select></label>
                     <label className="sm:col-span-2"><span className={lab}>Itinerary (editable)</span>
                         <textarea className={inp + " font-mono text-sm"} rows={9} value={itin} onChange={(e) => { setItin(e.target.value); setItinTouched(true); }} />
-                        <span className="text-xs text-gray-400">Separate days with a blank line. The first line of each block is the day title.</span></label>
+                        <span className="text-xs text-gray-500">Separate days with a blank line. The first line of each block is the day title.</span></label>
                 </section>
 
                 <section className="rounded-2xl bg-[#6b1020] text-white p-6">
@@ -447,9 +447,9 @@ export default function QuoteTool() {
                         ))}
                     </div>
                     {calc.warnings.length > 0 && (
-                        <ul className="mt-4 rounded-lg bg-[#e0b64a] text-black text-sm p-3 list-disc pl-6 space-y-1">{calc.warnings.map((w) => <li key={w}>{w}</li>)}</ul>
+                        <ul className="mt-4 rounded-lg bg-[#e0b64a] text-gray-900 text-sm p-3 list-disc pl-6 space-y-1">{calc.warnings.map((w) => <li key={w}>{w}</li>)}</ul>
                     )}
-                    <button onClick={makePdf} disabled={!canDownload} className="mt-5 w-full sm:w-auto rounded-full bg-[#e0b64a] px-8 py-3 font-bold text-black hover:bg-white transition-colors disabled:opacity-40 disabled:cursor-not-allowed">Download PDF</button>
+                    <button onClick={makePdf} disabled={!canDownload} className="mt-5 w-full sm:w-auto rounded-full bg-[#e0b64a] px-8 py-3 font-bold text-gray-900 hover:bg-white transition-colors disabled:opacity-40 disabled:cursor-not-allowed">Download PDF</button>
                 </section>
 
                 <label className={card + " flex items-center gap-2 text-sm text-gray-700"}><input type="checkbox" checked={showBank} onChange={(e) => setShowBank(e.target.checked)} /> Show bank transfer details on the PDF (IDFC FIRST Bank, fixed)</label>
@@ -479,7 +479,7 @@ export default function QuoteTool() {
                         <div><b>Exchange rates (Rs. per 1 unit) - update to today&apos;s rate</b><div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-2">
                             {(["USD", "EUR", "GBP", "AUD"] as const).map((c) => <label key={c}><span className={lab}>{c}</span>{num(s.fx[c], (n) => setS({ ...s, fx: { ...s.fx, [c]: n || DEFAULT_SETTINGS.fx[c] } }))}</label>)}</div></div>
                         <div className="flex flex-wrap items-center gap-3">
-                            <p className="text-xs text-gray-400">Shared costs for this quote (hotel, tickets, activities, tier): Rs. {Math.round(calc.shared).toLocaleString("en-IN")}</p>
+                            <p className="text-xs text-gray-500">Shared costs for this quote (hotel, tickets, activities, tier): Rs. {Math.round(calc.shared).toLocaleString("en-IN")}</p>
                             <button type="button" className="text-xs underline text-gray-500" onClick={() => { if (confirm("Reset all rates to defaults?")) setS(DEFAULT_SETTINGS); }}>Reset rates</button>
                         </div>
                     </div>

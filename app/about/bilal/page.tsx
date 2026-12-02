@@ -91,7 +91,7 @@ export default function BilalPage() {
                 </div>
             </section>
 
-            <section className="py-20 md:py-28 bg-black text-white text-center">
+            <section className="py-20 md:py-28 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">
                         Travel with a real operator.
@@ -100,10 +100,10 @@ export default function BilalPage() {
                         Book a private Golden Triangle tour with Guide India Tours &mdash; designed and run by Bilal&apos;s team in Agra.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Button asChild className="bg-gold-500 hover:bg-white text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/plans" className="flex items-center gap-3">Explore Tour Plans <ArrowRight className="w-5 h-5" /></Link>
                         </Button>
-                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/contact">Contact Bilal&apos;s team</Link>
                         </Button>
                     </div>

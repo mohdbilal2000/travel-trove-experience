@@ -77,7 +77,7 @@ export default function DelhiTourGuidePage() {
                     <div className="container mx-auto px-4 pb-16 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Delhi Tour Guide' }]} className="mb-6 text-white/80" />
-                            <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
+                            <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                                 <MapPin className="w-3 h-3 mr-1.5" /> Delhi, India
                             </Badge>
                             <h1 className="text-4xl sm:text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-[1.0] md:leading-[0.9] tracking-tight">
@@ -167,7 +167,7 @@ export default function DelhiTourGuidePage() {
                 </div>
             </section>
 
-            <section className="py-20 bg-gray-900 text-white">
+            <section className="py-20 bg-royal-800 text-white">
                 <div className="container mx-auto px-4">
                     <h2 className="text-3xl font-display font-bold mb-12 text-center">Explore the <span className="text-gold-500">Golden Triangle</span></h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">

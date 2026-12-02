@@ -161,12 +161,12 @@ export default function GoldenTriangleToursPage() {
                     priority
                     sizes="100vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-maroon-600 via-black/30 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10" />
                 <div className="absolute inset-0 flex items-end">
                     <div className="container mx-auto px-4 pb-16 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Golden Triangle Tours' }]} className="mb-6 text-white/80" />
-                            <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
+                            <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                                 <Globe className="w-3 h-3 mr-1.5" /> India&apos;s #1 Tour Circuit
                             </Badge>
                             <h1 className="text-4xl sm:text-5xl md:text-8xl font-display font-bold text-white mb-6 leading-[1.0] md:leading-[0.85] tracking-tight md:tracking-tighter">
@@ -286,7 +286,7 @@ export default function GoldenTriangleToursPage() {
                                     <div className="relative aspect-[4/3] overflow-hidden">
                                         <Image src={plan.image} alt={plan.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
                                         <div className="absolute top-4 left-4">
-                                            <Badge className="bg-white/90 backdrop-blur-md text-black border-none px-3 py-1 font-black text-[9px] uppercase tracking-widest">
+                                            <Badge className="bg-white/90 backdrop-blur-md text-gray-900 border-none px-3 py-1 font-black text-[9px] uppercase tracking-widest">
                                                 <Clock className="w-3 h-3 mr-1" /> {plan.duration}
                                             </Badge>
                                         </div>
@@ -335,7 +335,7 @@ export default function GoldenTriangleToursPage() {
             </section>
 
             {/* Cross-links */}
-            <section className="py-20 bg-gray-900 text-white">
+            <section className="py-20 bg-royal-800 text-white">
                 <div className="container mx-auto px-4">
                     <h2 className="text-3xl font-display font-bold mb-12 text-center">Explore Each <span className="text-gold-500">Destination</span></h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">

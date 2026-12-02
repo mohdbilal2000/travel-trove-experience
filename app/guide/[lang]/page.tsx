@@ -91,7 +91,7 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
                     <div className="container mx-auto px-4 pb-14 md:pb-20">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: g.badge }]} className="mb-6 text-white/80" />
-                            <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
+                            <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                                 <MapPin className="w-3 h-3 mr-1.5" /> {g.badge}
                             </Badge>
                             <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-bold text-white mb-5 leading-tight">
@@ -171,7 +171,7 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
             </section>
 
             {/* Language switcher (internal links + hreflang reinforcement) */}
-            <section className="py-10 bg-gray-900 text-white">
+            <section className="py-10 bg-royal-800 text-white">
                 <div className="container mx-auto px-4 text-center">
                     <p className="text-white/50 text-xs font-black uppercase tracking-widest mb-4">Other languages</p>
                     <div className="flex flex-wrap items-center justify-center gap-3">
@@ -180,7 +180,7 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
                             <Link
                                 key={l.code}
                                 href={`/guide/${l.code}`}
-                                className={`px-4 py-2 rounded-full border text-sm transition-colors ${l.code === g.code ? 'bg-gold-500 text-black border-gold-500 font-bold' : 'bg-white/5 border-white/10 hover:bg-white/10'}`}
+                                className={`px-4 py-2 rounded-full border text-sm transition-colors ${l.code === g.code ? 'bg-gold-500 text-gray-900 border-gold-500 font-bold' : 'bg-white/5 border-white/10 hover:bg-white/10'}`}
                             >
                                 {l.label}
                             </Link>

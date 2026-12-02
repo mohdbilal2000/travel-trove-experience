@@ -81,10 +81,10 @@ export default function OpeningHours() {
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Seasonal hours</h2>
                         <p className="mb-6">Because the Taj Mahal opens at sunrise and closes at sunset, the exact hours shift with the season. As a rough planning guide:</p>
-                        <div className="bg-white border border-gray-100 rounded-2xl p-6 overflow-x-auto">
+                        <div className="bg-white border border-gray-100 rounded-2xl p-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Taj Mahal opening hours">
                             <table className="w-full text-left text-base">
                                 <thead>
-                                    <tr className="border-b border-gray-100 text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-400">
+                                    <tr className="border-b border-gray-100 text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-500">
                                         <th className="py-3 pr-4">Period</th>
                                         <th className="py-3 pr-4">Opens</th>
                                         <th className="py-3">Closes</th>
@@ -118,7 +118,7 @@ export default function OpeningHours() {
                         <p>The headline trick is to arrive 30 minutes before opening at the East gate. Tour groups concentrate at the West gate, while East stays calm. You clear security in the dark, walk through the gardens as the sun comes up, and reach the platform with the marble glowing pink. By 09:00 it&apos;s packed.</p>
                     </div>
 
-                    <p className="text-sm text-gray-400 italic border-t border-gray-100 pt-6">Source: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (ASI). Times may shift slightly with the official sunrise/sunset for the day.</p>
+                    <p className="text-sm text-gray-500 italic border-t border-gray-100 pt-6">Source: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (ASI). Times may shift slightly with the official sunrise/sunset for the day.</p>
                 </div>
             </section>
 
@@ -139,11 +139,11 @@ export default function OpeningHours() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Plan around the right hours.</h2>
                     <p className="text-white/70 font-light mb-8">A private guided tour books the gate time, the route and the right photography window for you.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/taj-mahal-sunrise-tour" className="flex items-center gap-3">Taj Mahal Sunrise Tour <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

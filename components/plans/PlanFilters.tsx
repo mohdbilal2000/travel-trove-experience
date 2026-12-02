@@ -50,7 +50,7 @@ export default function PlanFilters() {
                         variant={activeCity === city ? "default" : "outline"}
                         className={cn(
                             "rounded-full px-6 py-2 h-auto text-sm font-bold transition-all",
-                            activeCity === city ? "bg-maroon-600 hover:bg-black text-white" : "border-gray-200 hover:border-maroon-600 hover:text-maroon-600 bg-white text-gray-600"
+                            activeCity === city ? "bg-maroon-600 hover:bg-maroon-700 text-white" : "border-gray-200 hover:border-maroon-600 hover:text-maroon-600 bg-white text-gray-600"
                         )}
                         onClick={() => handleCityChange(city)}
                     >

@@ -36,7 +36,7 @@ export default function Error({
 
                 {/* Error details (subtle) */}
                 {error?.message && (
-                    <p className="text-sm text-gray-400 bg-white rounded-2xl px-6 py-3 inline-block mb-10 border border-gray-100 max-w-full break-words">
+                    <p className="text-sm text-gray-500 bg-white rounded-2xl px-6 py-3 inline-block mb-10 border border-gray-100 max-w-full break-words">
                         {error.message}
                     </p>
                 )}
@@ -60,7 +60,7 @@ export default function Error({
                 </div>
 
                 {/* Support note */}
-                <p className="mt-12 text-sm text-gray-400 font-light">
+                <p className="mt-12 text-sm text-gray-500 font-light">
                     If this issue persists, please contact us at{" "}
                     <a href="mailto:info@guideindiatours.com" className="text-maroon-600 hover:underline">
                         info@guideindiatours.com

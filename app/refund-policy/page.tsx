@@ -124,7 +124,7 @@ export default function RefundPolicyPage() {
                         <p className="text-xl text-gray-500 font-light leading-relaxed">
                             We want you to book with confidence. Our refund policy is designed to be fair and transparent, protecting both our guests and the quality of our tour arrangements.
                         </p>
-                        <p className="text-sm text-gray-400 mt-6">Last updated: January 1, 2025</p>
+                        <p className="text-sm text-gray-500 mt-6">Last updated: January 1, 2025</p>
                     </div>
                 </div>
             </section>
@@ -142,13 +142,13 @@ export default function RefundPolicyPage() {
                         <p className="text-gray-500 font-light text-lg leading-relaxed mb-10">
                             The following refund percentages apply based on when we receive your written cancellation notice relative to the tour start date.
                         </p>
-                        <div className="overflow-x-auto">
+                        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Cancellation and refund schedule">
                             <table className="w-full">
                                 <thead>
                                     <tr className="border-b-2 border-gray-100">
-                                        <th className="text-left py-4 pr-4 text-sm font-black uppercase tracking-wider text-gray-400">Cancellation Period</th>
-                                        <th className="text-center py-4 px-4 text-sm font-black uppercase tracking-wider text-gray-400">Refund</th>
-                                        <th className="text-left py-4 pl-4 text-sm font-black uppercase tracking-wider text-gray-400 hidden md:table-cell">Details</th>
+                                        <th className="text-left py-4 pr-4 text-sm font-black uppercase tracking-wider text-gray-500">Cancellation Period</th>
+                                        <th className="text-center py-4 px-4 text-sm font-black uppercase tracking-wider text-gray-500">Refund</th>
+                                        <th className="text-left py-4 pl-4 text-sm font-black uppercase tracking-wider text-gray-500 hidden md:table-cell">Details</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -158,10 +158,10 @@ export default function RefundPolicyPage() {
                                             <td className="py-5 px-4 text-center">
                                                 <span className={`inline-block px-4 py-1.5 rounded-full text-sm font-bold ${
                                                     tier.refund === "0%"
-                                                        ? "bg-red-50 text-red-600"
+                                                        ? "bg-red-50 text-red-700"
                                                         : tier.refund === "85%"
                                                             ? "bg-green-50 text-green-700"
-                                                            : "bg-amber-50 text-amber-700"
+                                                            : "bg-gold-100 text-gold-800"
                                                 }`}>
                                                     {tier.refund}
                                                 </span>

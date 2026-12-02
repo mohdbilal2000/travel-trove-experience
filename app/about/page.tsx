@@ -75,9 +75,11 @@ export default function AboutPage() {
                                     src="/images/agra/getty-images-x83xvTdlITo-unsplash.jpg"
                                     alt="The Taj Mahal and its red sandstone mosque reflected in the Yamuna river, seen from a boat at dawn"
                                     className="w-full h-full object-cover"
+                                    sizes="(max-width: 1024px) 100vw, 50vw"
+                                    priority
                                 />
                             </div>
-                            <div className="hidden sm:flex absolute -bottom-10 -left-10 w-40 h-40 lg:w-48 lg:h-48 bg-gold-500 rounded-3xl shadow-2xl flex-col items-center justify-center text-center p-6 text-white -rotate-6">
+                            <div className="hidden sm:flex absolute -bottom-10 -left-10 w-40 h-40 lg:w-48 lg:h-48 bg-gold-500 rounded-3xl shadow-2xl flex-col items-center justify-center text-center p-6 text-maroon-700 -rotate-6">
                                 <span className="text-4xl font-black mb-1">{yearsInBusiness()}+</span>
                                 <span className="text-xs font-bold uppercase tracking-widest leading-none">Years of <br />Guiding</span>
                             </div>
@@ -155,34 +157,37 @@ export default function AboutPage() {
             {/* Multi-Image Aesthetic Block */}
             <section className="py-16 md:py-24 lg:py-40">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-12 gap-6 h-[700px]">
-                        <div className="md:col-span-8 rounded-3xl overflow-hidden shadow-2xl relative order-2 md:order-1">
+                    <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:h-[700px]">
+                        <div className="md:col-span-8 h-[420px] md:h-auto rounded-3xl overflow-hidden shadow-2xl relative order-2 md:order-1">
                             <OptimizedImage
                                 src="/images/jaipur/getty-images-JPbNZotqrgo-unsplash.jpg"
                                 alt="Jal Mahal, the water palace in Man Sagar Lake, Jaipur, with the Aravalli hills behind it"
                                 className="w-full h-full object-cover"
+                                sizes="(max-width: 768px) 100vw, 66vw"
                             />
-                            <div className="absolute inset-0 bg-black/30" />
-                            <div className="absolute bottom-20 left-20 max-w-md">
-                                <h3 className="text-4xl font-display font-bold text-white mb-6">Our Perspective is Local. Our Promise is Global.</h3>
-                                <Button asChild className="bg-gold-500 hover:bg-white text-black py-8 px-12 rounded-3xl text-xl font-bold h-auto shadow-2xl">
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
+                            <div className="absolute bottom-8 left-6 right-6 md:bottom-20 md:left-20 md:right-auto max-w-md">
+                                <h3 className="text-2xl md:text-4xl font-display font-bold text-white mb-6">Our Perspective is Local. Our Promise is Global.</h3>
+                                <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-4 px-8 md:py-8 md:px-12 rounded-2xl md:rounded-3xl text-base md:text-xl font-bold h-auto shadow-2xl">
                                     <Link href="/contact">Join Our Journey</Link>
                                 </Button>
                             </div>
                         </div>
-                        <div className="md:col-span-4 grid grid-rows-2 gap-6 order-1 md:order-2">
-                            <div className="rounded-3xl overflow-hidden shadow-xl">
+                        <div className="md:col-span-4 grid grid-cols-2 md:grid-cols-1 md:grid-rows-2 gap-4 md:gap-6 order-1 md:order-2">
+                            <div className="h-44 md:h-auto rounded-3xl overflow-hidden shadow-xl">
                                 <OptimizedImage
                                     src="/images/jaipur/ved-SRAUI9X4Ep8-unsplash.jpg"
                                     alt="Albert Hall Museum in Jaipur with pigeons wheeling over its domes"
                                     className="w-full h-full object-cover"
+                                    sizes="(max-width: 768px) 100vw, 33vw"
                                 />
                             </div>
-                            <div className="rounded-3xl overflow-hidden shadow-xl">
+                            <div className="h-44 md:h-auto rounded-3xl overflow-hidden shadow-xl">
                                 <OptimizedImage
                                     src="/images/agra/getty-images-ge82SKhuwCA-unsplash.jpg"
                                     alt="The south gateway of Akbar's Tomb at Sikandra, Agra, with its four white marble minarets"
                                     className="w-full h-full object-cover"
+                                    sizes="(max-width: 768px) 100vw, 33vw"
                                 />
                             </div>
                         </div>
@@ -191,8 +196,7 @@ export default function AboutPage() {
             </section>
 
             {/* Final Luxury CTA */}
-            <section className="py-16 md:py-24 lg:py-40 bg-black text-white relative overflow-hidden">
-                <div className="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
+            <section className="py-16 md:py-24 lg:py-40 band-cta text-white relative overflow-hidden">
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <h2 className="text-4xl sm:text-6xl md:text-8xl font-display font-bold mb-12">Experience the <br /><span className="text-gold-500">True India.</span></h2>
                     <div className="flex flex-col sm:flex-row gap-8 justify-center items-center">

@@ -81,7 +81,7 @@ export default function FAQPage() {
                 meta={
                     <>
                         <span className="flex items-center gap-2"><BookOpen className="w-4 h-4 text-maroon-600" /> {allFaqs.length} answers · {faqCategories.length} topics</span>
-                        <span className="text-gray-400">Updated {formatDate(FAQ_LAST_UPDATED)}</span>
+                        <span className="text-gray-500">Updated {formatDate(FAQ_LAST_UPDATED)}</span>
                     </>
                 }
             />
@@ -109,7 +109,7 @@ export default function FAQPage() {
                     {faqCategories.map((category, ci) => (
                         <div key={category.id} id={category.id} className="scroll-mt-32">
                             <div className="mb-8 md:mb-10">
-                                <p className="text-[10px] font-black uppercase tracking-[0.3em] text-gold-600 mb-2">
+                                <p className="text-[10px] font-black uppercase tracking-[0.3em] text-gold-700 mb-2">
                                     {String(ci + 1).padStart(2, '0')} {ci === 0 && <Search className="inline w-3.5 h-3.5 ml-1 -mt-0.5" />}
                                 </p>
                                 <h2 className="text-2xl md:text-4xl font-display font-bold text-gray-900 mb-3">{category.title}</h2>
@@ -132,7 +132,7 @@ export default function FAQPage() {
                                             {faq.guide && (
                                                 <Link
                                                     href={faq.guide.href}
-                                                    className="inline-flex items-center gap-2 mt-5 text-sm font-bold text-maroon-600 hover:text-black transition-colors"
+                                                    className="inline-flex items-center gap-2 mt-5 text-sm font-bold text-maroon-600 hover:text-maroon-700 transition-colors"
                                                 >
                                                     {faq.guide.label} <ArrowRight className="w-4 h-4" />
                                                 </Link>
@@ -148,13 +148,13 @@ export default function FAQPage() {
 
             <section className="pb-20 md:pb-28">
                 <div className="container mx-auto px-4">
-                    <div className="max-w-4xl mx-auto bg-gray-900 p-10 md:p-20 rounded-3xl text-white relative overflow-hidden text-center">
+                    <div className="max-w-4xl mx-auto bg-royal-800 p-10 md:p-20 rounded-3xl text-white relative overflow-hidden text-center">
                         <div className="absolute inset-0 bg-gradient-to-br from-maroon-600/40 to-transparent pointer-events-none" />
                         <div className="relative z-10">
                             <h2 className="text-3xl md:text-5xl font-display font-bold mb-5">Still have a <span className="text-gold-500">question?</span></h2>
                             <p className="text-lg text-white/60 font-light mb-10 max-w-2xl mx-auto">A guide answers WhatsApp messages around the clock — usually within minutes, always within 2 hours for a quote.</p>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                                <Button asChild size="lg" className="h-14 px-8 rounded-2xl bg-maroon-600 hover:bg-white hover:text-black text-base font-bold shadow-2xl transition-all">
+                                <Button asChild size="lg" className="h-14 px-8 rounded-2xl bg-maroon-600 hover:bg-white hover:text-maroon-700 text-base font-bold shadow-2xl transition-all">
                                     <a href="https://wa.me/918979810991?text=Hi%20Guide%20India%20Tours!%20I%20have%20a%20question%20about%20planning%20my%20trip." target="_blank" rel="noopener noreferrer" className="flex items-center gap-3">
                                         <MessageCircle className="w-5 h-5" /> Ask on WhatsApp
                                     </a>

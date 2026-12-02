@@ -45,7 +45,7 @@ export default function GoogleTrustBlock() {
                         </div>
                         <div className="text-4xl font-black text-gray-900">
                             {rating.value}
-                            <span className="text-lg text-gray-400 font-bold">/5</span>
+                            <span className="text-lg text-gray-500 font-bold">/5</span>
                         </div>
                         <p className="text-sm font-bold text-gray-600 mt-1">
                             on Google · {ratingCountDisplay} reviews
@@ -100,7 +100,7 @@ export default function GoogleTrustBlock() {
                     </div>
                 </div>
 
-                <p className="text-center text-xs text-gray-400 mt-8">
+                <p className="text-center text-xs text-gray-500 mt-8">
                     <Link href="/reviews" className="hover:text-maroon-600 transition-colors font-semibold">
                         See all guest reviews
                     </Link>

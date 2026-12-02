@@ -102,7 +102,7 @@ export default function TourCostPage() {
                     <div className="container mx-auto px-4 pb-14 md:pb-20">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Golden Triangle Tour Cost' }]} className="mb-6 text-white/80" />
-                            <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
+                            <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                                 <Wallet className="w-3 h-3 mr-1.5" /> 2026 Pricing
                             </Badge>
                             <h1 className="text-3xl sm:text-5xl md:text-6xl font-display font-bold text-white mb-5 leading-tight">
@@ -132,10 +132,10 @@ export default function TourCostPage() {
                         <div className="w-12 h-1 bg-maroon-600" />
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">2026 Price <span className="text-maroon-600">Guide</span></h2>
                     </div>
-                    <div className="bg-white border border-gray-100 rounded-3xl p-4 sm:p-6 overflow-x-auto shadow-sm">
+                    <div className="bg-white border border-gray-100 rounded-3xl p-4 sm:p-6 overflow-x-auto shadow-sm" tabIndex={0} role="region" aria-label="Golden Triangle tour prices">
                         <table className="w-full text-left">
                             <thead>
-                                <tr className="border-b border-gray-100 text-[11px] sm:text-xs font-black uppercase tracking-widest text-gray-400">
+                                <tr className="border-b border-gray-100 text-[11px] sm:text-xs font-black uppercase tracking-widest text-gray-500">
                                     <th className="py-3 pr-4">Tour</th>
                                     <th className="py-3 pr-4 whitespace-nowrap">Starting From</th>
                                     <th className="py-3 hidden sm:table-cell">Details</th>
@@ -152,7 +152,7 @@ export default function TourCostPage() {
                             </tbody>
                         </table>
                     </div>
-                    <p className="text-xs text-gray-400 mt-4 italic">All prices are &ldquo;starting from&rdquo; per person (twin-share, standard hotel tier). Every tour is private and fully customizable — <Link href="/contact" className="text-maroon-600 hover:underline font-semibold">request a custom quote</Link> for your exact dates and group.</p>
+                    <p className="text-xs text-gray-500 mt-4 italic">All prices are &ldquo;starting from&rdquo; per person (twin-share, standard hotel tier). Every tour is private and fully customizable — <Link href="/contact" className="text-maroon-600 hover:underline font-semibold">request a custom quote</Link> for your exact dates and group.</p>
                 </div>
             </section>
 
@@ -200,7 +200,7 @@ export default function TourCostPage() {
             </section>
 
             {/* CTA */}
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <div className="flex items-center justify-center gap-2 mb-4 text-gold-500">
                         {[0, 1, 2, 3, 4].map((i) => <Star key={i} className="w-4 h-4 fill-current" />)}
@@ -209,8 +209,8 @@ export default function TourCostPage() {
                     <h2 className="text-2xl md:text-4xl font-display font-bold mb-4">Get your exact price in ~2 minutes</h2>
                     <p className="text-white/70 font-light mb-8">No fixed packages — tell us your dates, hotel preference and group, and we&apos;ll send an honest quote on WhatsApp.</p>
                     <div className="flex flex-wrap items-center justify-center gap-4">
-                        <Link href="/contact"><Button className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest bg-gold-500 hover:bg-white text-black">Get a Free Quote <ArrowRight className="ml-2 w-4 h-4" /></Button></Link>
-                        <Link href="/plans"><Button variant="outline" className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest border-white/30 text-white hover:bg-white/10">Browse Tours</Button></Link>
+                        <Link href="/contact"><Button className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest bg-gold-500 hover:bg-white text-gray-900">Get a Free Quote <ArrowRight className="ml-2 w-4 h-4" /></Button></Link>
+                        <Link href="/plans"><Button variant="outline" className="bg-transparent rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest border-white/30 text-white hover:bg-white/10">Browse Tours</Button></Link>
                     </div>
                 </div>
             </section>

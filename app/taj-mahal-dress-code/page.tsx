@@ -65,7 +65,7 @@ export default function DressCode() {
                                 {allowed.map((a) => <li key={a} className="flex gap-3"><Check className="w-4 h-4 text-green-600 flex-shrink-0 mt-1.5" /> <span>{a}</span></li>)}
                             </ul>
                         </div>
-                        <div className="bg-gray-900 text-white rounded-3xl p-8">
+                        <div className="bg-royal-800 text-white rounded-3xl p-8">
                             <h3 className="text-2xl font-display font-bold mb-6 flex items-center gap-3"><X className="text-red-400" /> Banned / Confiscated</h3>
                             <ul className="space-y-3 text-white/80 font-light">
                                 {banned.map((a) => <li key={a} className="flex gap-3"><X className="w-4 h-4 text-red-400 flex-shrink-0 mt-1.5" /> <span>{a}</span></li>)}
@@ -104,11 +104,11 @@ export default function DressCode() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Travel with a guide who knows the rules.</h2>
                     <p className="text-white/70 font-light mb-8">A private tour means we tell you exactly what to wear and bring before you leave the hotel.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

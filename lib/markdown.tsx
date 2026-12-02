@@ -68,7 +68,7 @@ function renderList(lines: string[], ordered: boolean, key: string) {
 /**
  * Renders the lightweight markdown used in data/blogPosts.ts: ##/### headings,
  * paragraphs, bullet and numbered lists (including lists that follow a lead-in
- * line inside the same block), blockquotes, bold/italic/code and links.
+ * line inside the same block), blockquotes, tables, bold/italic/code and links.
  */
 export function renderMarkdown(content: string): ReactNode {
     if (!content) return null;
@@ -94,6 +94,37 @@ export function renderMarkdown(content: string): ReactNode {
                 <blockquote key={bi} className="my-8 border-l-4 border-gold-500 bg-ivory-100 px-6 py-4 text-gray-700 italic rounded-r-2xl">
                     {renderInline(trimmed.split("\n").map((l) => l.replace(/^>\s?/, "")).join(" "))}
                 </blockquote>
+            );
+            return;
+        }
+
+        // GitHub-style table: header row, separator row of dashes, then body rows.
+        const tableLines = trimmed.split("\n");
+        if (tableLines.length >= 2 && tableLines[0].trim().startsWith("|") && /^\|?\s*:?-{3,}/.test(tableLines[1].trim())) {
+            const cells = (line: string) => line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+            const head = cells(tableLines[0]);
+            const rows = tableLines.slice(2).filter((l) => l.trim().startsWith("|")).map(cells);
+            out.push(
+                <div key={bi} className="my-8 overflow-x-auto rounded-2xl border border-gold-200 bg-white shadow-sm" tabIndex={0} role="region" aria-label={head.join(", ")}>
+                    <table className="w-full min-w-[520px] border-collapse text-left text-base">
+                        <thead>
+                            <tr className="bg-maroon-600 text-white">
+                                {head.map((h, i) => (
+                                    <th key={i} scope="col" className="px-4 py-3 font-semibold tracking-wide">{renderInline(h)}</th>
+                                ))}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {rows.map((r, ri) => (
+                                <tr key={ri} className={ri % 2 ? "bg-ivory-100" : "bg-white"}>
+                                    {r.map((c, ci) => (
+                                        <td key={ci} className="border-t border-gold-100 px-4 py-3 align-top text-gray-700">{renderInline(c)}</td>
+                                    ))}
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
             );
             return;
         }

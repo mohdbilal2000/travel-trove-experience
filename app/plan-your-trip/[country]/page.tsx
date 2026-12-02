@@ -130,7 +130,7 @@ export default async function CountryPage({ params }: Props) {
                         ))}
                     </div>
                     <div className="mt-8">
-                        <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-maroon-600 hover:bg-black text-white font-bold px-6 py-3 transition-colors">
+                        <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-maroon-600 hover:bg-maroon-700 text-white font-bold px-6 py-3 transition-colors">
                             <MessageCircle className="w-4 h-4" /> {t.cta}
                         </a>
                     </div>
