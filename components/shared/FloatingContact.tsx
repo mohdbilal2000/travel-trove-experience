@@ -145,7 +145,7 @@ const FloatingContact = () => {
               {/* Collapse handle */}
               <button
                 onClick={collapse}
-                className="w-10 flex-shrink-0 bg-white rounded-2xl shadow-[0_4px_24px_rgba(0,0,0,0.12)] border border-gray-100 text-gray-400 flex items-center justify-center active:scale-95 transition-transform touch-manipulation"
+                className="w-10 flex-shrink-0 bg-white rounded-2xl shadow-[0_4px_24px_rgba(0,0,0,0.12)] border border-gray-100 text-gray-500 flex items-center justify-center active:scale-95 transition-transform touch-manipulation"
                 aria-label="Minimise contact bar"
               >
                 <X className="w-4 h-4" />

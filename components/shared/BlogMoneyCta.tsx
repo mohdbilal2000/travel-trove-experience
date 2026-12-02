@@ -30,7 +30,7 @@ export default function BlogMoneyCta({ slug, title }: { slug: string; title: str
                 <Link href={t.href} className="hover:text-maroon-600 transition-colors">{t.label}</Link>
             </h3>
             <p className="text-gray-600 font-light text-sm leading-relaxed mb-4">{t.blurb}</p>
-            <Link href={t.href} className="inline-flex items-center gap-2 text-sm font-bold text-maroon-600 hover:text-black">
+            <Link href={t.href} className="inline-flex items-center gap-2 text-sm font-bold text-maroon-600 hover:text-maroon-700">
                 See itinerary and price <ArrowRight className="w-4 h-4" />
             </Link>
         </aside>

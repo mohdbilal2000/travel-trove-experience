@@ -55,18 +55,22 @@ const Navbar = () => {
     isHomePage && !isScrolled
       ? "py-4 bg-transparent backdrop-blur-none"
       : isPlanDetail && !isScrolled
-        ? "py-3 bg-black/40 backdrop-blur-md"
+        ? "py-3 bg-royal-800/80 backdrop-blur-md"
         : isScrolled
           ? "py-2 bg-ivory-300/95 backdrop-blur-md shadow-sm"
           : "py-3 bg-ivory-300/95 backdrop-blur-md shadow-sm border-b border-gray-100"
   );
 
+  // Over a dark photo, maroon is unreadable: the wordmark and the active link switch to gold.
+  const wordmarkPrimaryClass = cn("mr-2", isDarkHero ? "text-gold-400" : "text-maroon-600");
   const wordmarkSecondaryClass = cn(isDarkHero ? "text-white" : "text-royal-800");
   const linkClass = (active: boolean) =>
     cn(
-      "text-sm font-medium transition-colors hover:text-maroon-600 relative py-1 tracking-wide",
+      "text-sm font-medium transition-colors hover:text-maroon-600 relative py-1 tracking-wide after:absolute after:bottom-0 after:left-0 after:h-0.5",
       active
-        ? "text-maroon-600 after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-maroon-600"
+        ? isDarkHero
+          ? "text-gold-400 hover:text-gold-300 after:w-full after:bg-gold-400"
+          : "text-maroon-600 after:w-full after:bg-maroon-600"
         : isDarkHero
           ? "text-white/90 hover:text-white"
           : "text-royal-800"
@@ -81,9 +85,9 @@ const Navbar = () => {
       <header className={headerClass}>
         <div className="container mx-auto px-4 flex items-center justify-between">
           <Link href="/" className="relative z-10 flex items-center gap-2.5" aria-label="Guide India Tours - Home">
-            <Image src="/logo.png" alt="" width={44} height={44} priority className="h-10 w-10 shrink-0" />
+            <Image src="/logo.png" alt="" width={44} height={44} priority className="h-10 w-10 shrink-0 rounded-full bg-ivory-300 ring-1 ring-gold-500/50" />
             <span className="text-2xl font-display font-semibold">
-              <span className="text-maroon-600 mr-2">Guide</span>
+              <span className={wordmarkPrimaryClass}>Guide</span>
               <span className={wordmarkSecondaryClass}>India Tours</span>
             </span>
           </Link>
@@ -109,7 +113,7 @@ const Navbar = () => {
           </nav>
 
           <button
-            className="lg:hidden relative z-10 p-2 rounded-md hover:bg-black/5 transition-colors"
+            className="lg:hidden relative z-10 p-2 rounded-md hover:bg-maroon-700/5 transition-colors"
             onClick={toggleMobileMenu}
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileMenuOpen}

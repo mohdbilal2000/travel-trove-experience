@@ -160,7 +160,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                       className={`w-20 h-20 rounded-full flex items-center justify-center shadow-2xl cursor-pointer transition-all duration-500 relative overflow-hidden ${
                         selectedDay === index 
                           ? 'bg-gradient-to-br from-maroon-600 to-royal-600 text-white ring-4 ring-maroon-200 shadow-maroon-300/50' 
-                          : 'bg-white text-maroon-600 border-3 border-maroon-600 hover:bg-gradient-to-br hover:from-maroon-50 hover:to-royal-50 shadow-maroon-200/30'
+                          : 'bg-white text-maroon-600 border-3 border-maroon-600 hover:bg-gradient-to-br hover:from-maroon-50 hover:to-gold-50 shadow-maroon-200/30'
                       }`}
                       onClick={() => setSelectedDay(selectedDay === index ? null : index)}
                     >
@@ -181,7 +181,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                   }`}>
                     <motion.div
                       layout
-                      whileHover={{ y: -5, shadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)" }}
+                      whileHover={{ y: -5, boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)" }}
                       className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-ivory-200 transition-all duration-500 group"
                     >
                       {/* Beautiful header with blended image */}
@@ -218,7 +218,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
 
                         {/* Enhanced Details Grid */}
                         <div className="grid sm:grid-cols-2 gap-6 mb-6">
-                          <div className="flex items-start space-x-3 p-4 bg-gradient-to-r from-maroon-50 to-royal-50 rounded-xl">
+                          <div className="flex items-start space-x-3 p-4 bg-gradient-to-r from-maroon-50 to-gold-50 rounded-xl">
                             <MapPin className="w-5 h-5 text-maroon-600 flex-shrink-0 mt-1" />
                             <div>
                               <p className="font-semibold text-royal-800 mb-1">Accommodation:</p>
@@ -230,7 +230,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                               </p>
                             </div>
                           </div>
-                          <div className="flex items-start space-x-3 p-4 bg-gradient-to-r from-royal-50 to-maroon-50 rounded-xl">
+                          <div className="flex items-start space-x-3 p-4 bg-gradient-to-r from-gold-50 to-maroon-50 rounded-xl">
                             <Utensils className="w-5 h-5 text-maroon-600 flex-shrink-0 mt-1" />
                             <div>
                               <p className="font-semibold text-royal-800 mb-1">Meals:</p>
@@ -306,7 +306,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                     <p className="text-sm text-royal-700 font-medium">{plan.itinerary.length} Days</p>
                   </div>
                   <div className="text-center group">
-                    <div className="w-16 h-16 bg-gradient-to-br from-royal-100 to-royal-200 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <div className="w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                       <MapPin className="w-8 h-8 text-royal-600" />
                     </div>
                     <p className="text-sm text-royal-700 font-medium">{plan.destinations?.length || 3} Cities</p>
@@ -318,7 +318,7 @@ const ItineraryMap = ({ plan }: ItineraryMapProps) => {
                     <p className="text-sm text-royal-700 font-medium">Photo Ops</p>
                   </div>
                   <div className="text-center group">
-                    <div className="w-16 h-16 bg-gradient-to-br from-royal-100 to-maroon-200 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <div className="w-16 h-16 bg-gradient-to-br from-gold-100 to-maroon-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                       <Utensils className="w-8 h-8 text-royal-600" />
                     </div>
                     <p className="text-sm text-royal-700 font-medium">Local Cuisine</p>

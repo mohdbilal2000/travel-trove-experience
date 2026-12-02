@@ -145,7 +145,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
                             <div className="absolute bottom-6 left-6 right-6 md:bottom-12 md:left-12 md:right-12 z-10 max-w-3xl">
                                 <div className="flex items-center gap-4 mb-6">
-                                    <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase text-xs tracking-widest">Featured Story</Badge>
+                                    <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase text-xs tracking-widest">Featured Story</Badge>
                                     <span className="text-white/60 text-xs font-bold uppercase tracking-widest flex items-center gap-2">
                                         <Clock className="w-4 h-4" /> {Math.max(1, Math.ceil(featuredPost.content.split(/\s+/).length / 200))} Min Read
                                     </span>
@@ -175,7 +175,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                                         "px-8 py-4 rounded-full text-xs font-black uppercase tracking-widest transition-all whitespace-nowrap",
                                         selectedCategory === cat
                                             ? "bg-maroon-600 text-white shadow-xl"
-                                            : "bg-white text-gray-400 hover:text-gray-900 border border-gray-100"
+                                            : "bg-white text-gray-500 hover:text-gray-900 border border-gray-100"
                                     )}
                                 >
                                     {cat}
@@ -183,7 +183,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                             ))}
                         </div>
                         <form action="/blog" className="relative w-full md:w-80">
-                            <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+                            <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" />
                             <input
                                 name="q"
                                 defaultValue={q}
@@ -202,10 +202,11 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                                             src={post.image}
                                             alt={post.title}
                                             fill
+                                            sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                                             className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                                         />
                                         <div className="absolute top-6 left-6">
-                                            <Badge className="bg-white/90 backdrop-blur-md text-black border-none px-4 py-1.5 font-black uppercase text-[9px] tracking-widest">{post.category}</Badge>
+                                            <Badge className="bg-white/90 backdrop-blur-md text-gray-900 border-none px-4 py-1.5 font-black uppercase text-[9px] tracking-widest">{post.category}</Badge>
                                         </div>
                                     </div>
                                     <div className="space-y-4">
@@ -232,7 +233,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
             </section>
 
             {/* Luxury Newsletter */}
-            <section className="py-16 md:py-24 lg:py-40 bg-black text-white relative overflow-hidden">
+            <section className="py-16 md:py-24 lg:py-40 band-cta text-white relative overflow-hidden">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/2 h-full bg-maroon-600 opacity-10 blur-[200px]" />
                 <div className="container mx-auto px-4 relative z-10 max-w-4xl text-center">
                     <TrendingUp className="w-12 h-12 text-gold-500 mx-auto mb-8" />

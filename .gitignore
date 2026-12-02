@@ -34,3 +34,6 @@ hostinger-deploy/
 
 # Client quote PDFs are private: never commit them
 /*.pdf
+
+# TypeScript incremental build cache
+tsconfig.tsbuildinfo

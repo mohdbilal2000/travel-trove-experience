@@ -170,7 +170,7 @@ export default function ContactPage() {
                         ))}
                     </div>
                     <div className="text-center mt-8">
-                        <Link href="/faq" className="text-sm font-bold text-maroon-600 hover:text-black uppercase tracking-widest">
+                        <Link href="/faq" className="text-sm font-bold text-maroon-600 hover:text-maroon-700 uppercase tracking-widest">
                             See all FAQs →
                         </Link>
                     </div>

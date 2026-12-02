@@ -79,7 +79,7 @@ export function GoldenTriangleExplainer() {
                     starting and ending in Delhi.
                 </p>
 
-                <div className="overflow-x-auto rounded-2xl border border-gray-100 shadow-sm mb-12">
+                <div className="overflow-x-auto rounded-2xl border border-gray-100 shadow-sm mb-12" tabIndex={0} role="region" aria-label="Golden Triangle route distances">
                     <table className="w-full text-left border-collapse bg-white">
                         <caption className="sr-only">Golden Triangle route legs with distances and driving times</caption>
                         <thead>
@@ -112,7 +112,7 @@ export function GoldenTriangleExplainer() {
                             Four days is the minimum to comfortably cover Delhi, Agra and Jaipur. Five to seven days
                             allow a more relaxed pace and time for extensions such as Udaipur, Ranthambore or Varanasi.
                             Compare our{" "}
-                            <Link href="/golden-triangle-tours" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">
+                            <Link href="/golden-triangle-tours" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">
                                 4 to 10-day Golden Triangle tour itineraries
                             </Link>.
                         </p>
@@ -123,7 +123,7 @@ export function GoldenTriangleExplainer() {
                             October to March offers the most pleasant weather across all three cities. Visit the Taj
                             Mahal at sunrise for the softest light and smallest crowds — and note it is closed on
                             Fridays. See our{" "}
-                            <Link href="/taj-mahal-best-time-to-visit" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">
+                            <Link href="/taj-mahal-best-time-to-visit" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">
                                 month-by-month Taj Mahal guide
                             </Link>.
                         </p>
@@ -296,11 +296,11 @@ export function DestinationsGrid() {
 
                 <p className="text-center mt-10 text-gray-600 font-light">
                     Visiting all three?{" "}
-                    <Link href="/golden-triangle-tours" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">
+                    <Link href="/golden-triangle-tours" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">
                         Compare our Golden Triangle tour packages
                     </Link>{" "}
                     — or extend to Udaipur, Ranthambore and Varanasi from the{" "}
-                    <Link href="/plans" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">
+                    <Link href="/plans" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">
                         full tour list
                     </Link>.
                 </p>
@@ -333,11 +333,11 @@ export function BookDirect() {
                     with the team that actually runs your tour.
                 </p>
 
-                <div className="overflow-x-auto rounded-2xl border border-gray-100 shadow-sm">
+                <div className="overflow-x-auto rounded-2xl border border-gray-100 shadow-sm" tabIndex={0} role="region" aria-label="Booking direct compared with a marketplace">
                     <table className="w-full text-left border-collapse bg-white">
                         <caption className="sr-only">Booking direct with Guide India Tours compared with booking through an online travel marketplace</caption>
                         <thead>
-                            <tr className="bg-gray-900 text-white">
+                            <tr className="bg-maroon-600 text-white">
                                 <th scope="col" className="p-4 text-xs font-black uppercase tracking-widest w-1/5"><span className="sr-only">Comparison aspect</span></th>
                                 <th scope="col" className="p-4 text-xs font-black uppercase tracking-widest text-gold-500">Booking Direct With Us</th>
                                 <th scope="col" className="p-4 text-xs font-black uppercase tracking-widest">Typical Marketplace</th>
@@ -358,8 +358,8 @@ export function BookDirect() {
                 <p className="text-center mt-8 text-gray-600 font-light">
                     A 25% advance confirms your booking, the balance is paid on arrival on the first day of your tour, and
                     cancellations are refunded on a tiered scale of up to 85%. Full details in our{" "}
-                    <Link href="/refund-policy" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">refund policy</Link>{" "}
-                    and <Link href="/faq" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-black">booking FAQs</Link>.
+                    <Link href="/refund-policy" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">refund policy</Link>{" "}
+                    and <Link href="/faq" className="text-maroon-600 font-bold underline underline-offset-2 hover:text-maroon-700">booking FAQs</Link>.
                 </p>
             </div>
         </section>
@@ -503,7 +503,7 @@ export function ReviewsWall() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-                    <Button asChild className="bg-maroon-600 hover:bg-black text-white rounded-xl px-8 py-6 font-bold">
+                    <Button asChild className="bg-maroon-600 hover:bg-maroon-700 text-white rounded-xl px-8 py-6 font-bold">
                         <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer">Verify Our Reviews on Google</a>
                     </Button>
                     <Button asChild variant="outline" className="border-2 border-maroon-600 text-maroon-600 hover:bg-maroon-600 hover:text-white rounded-xl px-8 py-6 font-bold">
@@ -513,10 +513,10 @@ export function ReviewsWall() {
 
                 {/* Booking platforms */}
                 <div className="mt-14 pt-10 border-t border-gray-200/70 text-center">
-                    <p className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-6">Also Find Us On</p>
-                    <ul className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+                    <p className="text-xs font-black uppercase tracking-[0.3em] text-gray-500 mb-6">Also Find Us On</p>
+                    <ul className="inline-flex flex-wrap items-center justify-center gap-x-10 gap-y-4 rounded-2xl border border-gray-200 bg-white px-8 py-5 shadow-sm">
                         <li className="flex items-center gap-2 text-xl font-black tracking-tight text-gray-800">
-                            <span aria-hidden="true" className="w-6 h-6 rounded-full bg-[#34E0A1] flex items-center justify-center text-black text-xs font-black">T</span>
+                            <span aria-hidden="true" className="w-6 h-6 rounded-full bg-[#34E0A1] flex items-center justify-center text-gray-900 text-xs font-black">T</span>
                             Tripadvisor
                         </li>
                         <li className="text-xl font-black tracking-tight text-[#FF5533]">GetYourGuide</li>
@@ -575,7 +575,7 @@ export function ResourcesHub() {
                             {tajResources.map((r) => (
                                 <li key={r.href}>
                                     <Link href={r.href} className="flex items-center gap-2 text-gray-600 hover:text-maroon-600 transition-colors font-medium text-sm">
-                                        <ArrowRight className="w-3.5 h-3.5 text-gold-600 flex-shrink-0" /> {r.label}
+                                        <ArrowRight className="w-3.5 h-3.5 text-gold-700 flex-shrink-0" /> {r.label}
                                     </Link>
                                 </li>
                             ))}
@@ -613,7 +613,7 @@ export function ResourcesHub() {
                             </Link>
                         ))}
                         <div className="sm:col-span-3 text-center mt-2">
-                            <Link href="/blog" className="text-sm font-bold text-maroon-600 hover:text-black uppercase tracking-widest">
+                            <Link href="/blog" className="text-sm font-bold text-maroon-600 hover:text-maroon-700 uppercase tracking-widest">
                                 Read all India travel guides →
                             </Link>
                         </div>

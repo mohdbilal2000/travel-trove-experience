@@ -68,6 +68,21 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
+				// Warm neutrals. Tailwind's default grays are blue-tinted and fight the
+				// ivory, gold and maroon palette; same lightness steps, warmer hue.
+				gray: {
+					50: '#FBF9F4',
+					100: '#F4F0E8',
+					200: '#E8E2D6',
+					300: '#D5CEC0',
+					400: '#998F80',
+					500: '#746D61',
+					600: '#565047',
+					700: '#423D36',
+					800: '#2A2622',
+					900: '#1C1917',
+					950: '#0F0D0B',
+				},
 				gold: {
 					50: '#FBF8F0',
 					100: '#F6EFD9',

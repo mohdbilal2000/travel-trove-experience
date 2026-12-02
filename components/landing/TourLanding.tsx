@@ -84,7 +84,7 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                             ))}
                         </ul>
                         <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                            <a href={waHref(c.whatsappText)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-maroon-600 hover:bg-black text-white font-bold px-6 py-3 transition-colors">
+                            <a href={waHref(c.whatsappText)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-maroon-600 hover:bg-maroon-700 text-white font-bold px-6 py-3 transition-colors">
                                 <MessageCircle className="w-4 h-4" /> Get a quote on WhatsApp
                             </a>
                             <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 hover:border-maroon-600 text-gray-800 font-bold px-6 py-3 transition-colors">
@@ -116,7 +116,7 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                                     <h3 className="text-lg font-bold text-gray-900 group-hover:text-maroon-600 transition-colors">{p.title}</h3>
                                     <span className="shrink-0 text-sm font-black text-maroon-600">{fromPrice(p.price)}</span>
                                 </div>
-                                <p className="text-xs font-black uppercase tracking-widest text-gray-400 mb-3">{p.duration}</p>
+                                <p className="text-xs font-black uppercase tracking-widest text-gray-500 mb-3">{p.duration}</p>
                                 <ul className="space-y-1.5">
                                     {p.inclusions.slice(0, 4).map((i) => (
                                         <li key={i} className="flex gap-2 text-sm text-gray-600 font-light"><Check className="w-4 h-4 text-green-600 shrink-0 mt-0.5" />{i}</li>
@@ -154,10 +154,10 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                                 <ul className="space-y-2 list-disc pl-6">{s.bullets.map((b) => (<li key={b}>{b}</li>))}</ul>
                             )}
                             {s.table && (
-                                <div className="bg-white border border-gray-100 rounded-2xl p-4 md:p-6 overflow-x-auto mt-4">
+                                <div className="bg-white border border-gray-100 rounded-2xl p-4 md:p-6 overflow-x-auto mt-4" tabIndex={0} role="region" aria-label={s.heading}>
                                     <table className="w-full text-left text-base">
                                         <thead>
-                                            <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-widest text-gray-400">
+                                            <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-widest text-gray-500">
                                                 {s.table.head.map((h) => (<th key={h} className="py-3 pr-4">{h}</th>))}
                                             </tr>
                                         </thead>

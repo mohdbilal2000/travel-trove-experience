@@ -94,12 +94,12 @@ export default function SunriseGuide() {
                         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                             {sunriseTimes.map((s) => (
                                 <div key={s.month} className="bg-white border border-gray-100 rounded-xl p-4">
-                                    <span className="block text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-400">{s.month}</span>
+                                    <span className="block text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-500">{s.month}</span>
                                     <span className="text-xl font-display font-bold text-gray-900">{s.time}</span>
                                 </div>
                             ))}
                         </div>
-                        <p className="text-sm text-gray-400 mt-4 italic">Times are local IST. Aim to be at the East gate roughly 30 minutes before these times.</p>
+                        <p className="text-sm text-gray-500 mt-4 italic">Times are local IST. Aim to be at the East gate roughly 30 minutes before these times.</p>
                     </div>
 
                     <div>
@@ -138,11 +138,11 @@ export default function SunriseGuide() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the logistics. Book a private sunrise tour.</h2>
                     <p className="text-white/70 font-light mb-8">We pick you up before dawn, handle tickets and the East-gate entry, and put a government-approved guide beside you.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/taj-mahal-sunrise-tour" className="flex items-center gap-3">Book a Sunrise Tour <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

@@ -36,6 +36,9 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
   const imgProps = fill
     ? { fill: true, sizes }
     : { width: width || 800, height: height || 600, sizes };
+  // A wrapper sized with h-full expects the picture to cover it; without this the picture keeps
+  // its own 4:3 shape and leaves an empty strip in taller boxes.
+  const cover = !fill && /(^|\s)h-full(\s|$)/.test(className);
 
   return (
     <div className={cn("relative overflow-hidden", !fill && "w-full", className)}>
@@ -46,7 +49,7 @@ const OptimizedImage: React.FC<OptimizedImageProps> = ({
         priority={priority}
         className={cn(
           "transition-all duration-700",
-          fill ? "object-cover" : "w-full h-auto"
+          fill ? "object-cover" : cover ? "w-full h-full object-cover" : "w-full h-auto"
         )}
         onLoad={onLoad}
         onError={onError}

@@ -169,7 +169,7 @@ export default function Home() {
             </section>
 
             {/* Newsletter capture */}
-            <section className="py-14 md:py-20 bg-black text-white" aria-labelledby="newsletter-heading">
+            <section className="py-14 md:py-20 band-navy text-white" aria-labelledby="newsletter-heading">
                 <div className="container mx-auto px-4 max-w-3xl text-center">
                     <h2 id="newsletter-heading" className="text-3xl md:text-5xl font-display font-bold mb-4">
                         Not Ready to Book <span className="text-gold-500">Yet?</span>

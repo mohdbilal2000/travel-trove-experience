@@ -149,7 +149,7 @@ export default function TajMahalGuide() {
                         </ul>
                     </div>
 
-                    <p className="text-sm text-gray-400 italic border-t border-gray-100 pt-6">
+                    <p className="text-sm text-gray-500 italic border-t border-gray-100 pt-6">
                         Sources: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (ASI), <a href="https://whc.unesco.org/en/list/252/" rel="noopener" className="underline">UNESCO World Heritage Centre</a>. Ticket prices and timings are subject to change &mdash; verify on the official ASI portal before booking.
                     </p>
                 </div>
@@ -193,7 +193,7 @@ export default function TajMahalGuide() {
                 </div>
             </section>
 
-            <section className="py-20 md:py-28 bg-black text-white text-center">
+            <section className="py-20 md:py-28 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">
                         Visit the Taj Mahal with a <span className="text-gold-500">licensed local guide.</span>
@@ -202,10 +202,10 @@ export default function TajMahalGuide() {
                         Private Taj Mahal tours by government-approved guides &mdash; no markup, no group buses, fully customisable.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Button asChild className="bg-gold-500 hover:bg-white text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>
                         </Button>
-                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-black py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
                             <Link href="/about/avneesh-dixit" className="flex items-center gap-3"><Award className="w-5 h-5" /> Meet your guide</Link>
                         </Button>
                     </div>

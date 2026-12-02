@@ -98,7 +98,7 @@ export default function DelhiToAgraTour() {
                             <div key={o.mode} className="bg-white border border-gray-100 rounded-2xl p-6 flex gap-5">
                                 <div className="w-12 h-12 rounded-2xl bg-maroon-600/10 flex items-center justify-center text-maroon-600 flex-shrink-0"><o.icon size={24} /></div>
                                 <div>
-                                    <div className="flex items-center gap-3 mb-1"><h3 className="text-xl font-display font-bold text-gray-900">{o.mode}</h3><span className="text-xs font-bold text-gray-400">{o.time}</span></div>
+                                    <div className="flex items-center gap-3 mb-1"><h3 className="text-xl font-display font-bold text-gray-900">{o.mode}</h3><span className="text-xs font-bold text-gray-500">{o.time}</span></div>
                                     <Badge className="bg-maroon-600/10 text-maroon-600 border-none text-[10px] font-black uppercase tracking-widest mb-3">{o.verdict}</Badge>
                                     <p className="text-gray-500 font-light leading-relaxed text-base">{o.note}</p>
                                 </div>
@@ -153,11 +153,11 @@ export default function DelhiToAgraTour() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Book a private Delhi to Agra tour.</h2>
                     <p className="text-white/70 font-light mb-8">Car, government-approved guide, tickets and timing handled. Same day or overnight.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/plans" className="flex items-center gap-3">View Delhi&ndash;Agra Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

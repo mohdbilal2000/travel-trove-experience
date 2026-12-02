@@ -159,7 +159,7 @@ const ContactButton = () => {
                   <div className="flex items-center justify-between">
                     <button
                       onClick={handleDismissForToday}
-                      className="text-xs text-gray-400 hover:text-gray-600 transition-colors"
+                      className="text-xs text-gray-500 hover:text-gray-600 transition-colors"
                     >
                       Don&apos;t show today
                     </button>

@@ -63,10 +63,10 @@ export default function PrivateVsGroupPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
             {/* Hero */}
-            <section className="bg-gray-900 text-white py-20 md:py-28">
+            <section className="bg-royal-800 text-white py-20 md:py-28">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <Breadcrumbs items={[{ label: 'Private vs Group Tour' }]} className="mb-6 text-white/70" />
-                    <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
+                    <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                         <Scale className="w-3 h-3 mr-1.5" /> Honest Comparison
                     </Badge>
                     <h1 className="text-4xl md:text-6xl font-display font-bold mb-5 leading-tight">
@@ -94,10 +94,10 @@ export default function PrivateVsGroupPage() {
                         <div className="w-12 h-1 bg-maroon-600" />
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900">Private vs Group — <span className="text-maroon-600">Side by Side</span></h2>
                     </div>
-                    <div className="bg-white border border-gray-100 rounded-3xl p-4 sm:p-6 overflow-x-auto shadow-sm">
+                    <div className="bg-white border border-gray-100 rounded-3xl p-4 sm:p-6 overflow-x-auto shadow-sm" tabIndex={0} role="region" aria-label="Private tour and group tour compared">
                         <table className="w-full text-left min-w-[520px]">
                             <thead>
-                                <tr className="border-b border-gray-100 text-[11px] sm:text-xs font-black uppercase tracking-widest text-gray-400">
+                                <tr className="border-b border-gray-100 text-[11px] sm:text-xs font-black uppercase tracking-widest text-gray-500">
                                     <th className="py-3 pr-4">&nbsp;</th>
                                     <th className="py-3 pr-4 text-maroon-600">Private Tour</th>
                                     <th className="py-3">Group Tour</th>
@@ -154,13 +154,13 @@ export default function PrivateVsGroupPage() {
             </section>
 
             {/* CTA */}
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-2xl md:text-4xl font-display font-bold mb-4">Get a private tour quote — direct</h2>
                     <p className="text-white/70 font-light mb-8">No fixed packages, no marketplace markup. Tell us your dates and we&apos;ll send an honest quote on WhatsApp.</p>
                     <div className="flex flex-wrap items-center justify-center gap-4">
-                        <Link href="/contact"><Button className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest bg-gold-500 hover:bg-white text-black">Get a Free Quote <ArrowRight className="ml-2 w-4 h-4" /></Button></Link>
-                        <Link href="/golden-triangle-tour-cost"><Button variant="outline" className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest border-white/30 text-white hover:bg-white/10">See Pricing</Button></Link>
+                        <Link href="/contact"><Button className="rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest bg-gold-500 hover:bg-white text-gray-900">Get a Free Quote <ArrowRight className="ml-2 w-4 h-4" /></Button></Link>
+                        <Link href="/golden-triangle-tour-cost"><Button variant="outline" className="bg-transparent rounded-full px-8 py-6 font-bold text-sm uppercase tracking-widest border-white/30 text-white hover:bg-white/10">See Pricing</Button></Link>
                     </div>
                 </div>
             </section>

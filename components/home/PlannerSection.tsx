@@ -57,7 +57,7 @@ export default function PlannerSection({ plans }: { plans: PlannerPlan[] }) {
             </section>
 
             {/* Matching Tours — driven by the hero planner's city selection */}
-            <section id="matching-tours" aria-labelledby="matching-tours-heading" className="py-12 md:py-16 bg-gradient-to-br from-white via-royal-50/30 to-white scroll-mt-24">
+            <section id="matching-tours" aria-labelledby="matching-tours-heading" className="py-12 md:py-16 bg-gradient-to-br from-white via-ivory-300/40 to-white scroll-mt-24">
                 <div className="container mx-auto px-4">
                     <div className="max-w-6xl mx-auto">
                         <div className="text-center mb-10">

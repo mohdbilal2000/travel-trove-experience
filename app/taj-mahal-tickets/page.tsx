@@ -57,12 +57,12 @@ export default function TajMahalTickets() {
 
             <section className="py-12 bg-ivory-100">
                 <div className="container mx-auto px-4 max-w-4xl">
-                    <div className="bg-white rounded-3xl border border-gray-100 p-8 md:p-10 shadow-sm overflow-x-auto">
+                    <div className="bg-white rounded-3xl border border-gray-100 p-8 md:p-10 shadow-sm overflow-x-auto" tabIndex={0} role="region" aria-label="Taj Mahal ticket prices">
                         <p className="text-[11px] sm:text-[10px] font-black uppercase tracking-[0.3em] text-maroon-600 mb-4">Quick Answer</p>
                         <h2 className="text-2xl font-display font-bold mb-6 text-gray-900">Current ticket prices (ASI, 2026)</h2>
                         <table className="w-full text-left">
                             <thead>
-                                <tr className="border-b border-gray-200 text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-400">
+                                <tr className="border-b border-gray-200 text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-500">
                                     <th className="py-3 pr-4">Category</th>
                                     <th className="py-3 pr-4">Complex entry</th>
                                     <th className="py-3 pr-4">Mausoleum</th>
@@ -80,7 +80,7 @@ export default function TajMahalTickets() {
                                 ))}
                             </tbody>
                         </table>
-                        <p className="text-xs text-gray-400 italic mt-6">Prices are set by the Archaeological Survey of India and are subject to change. Verify on the official ASI portal before your visit.</p>
+                        <p className="text-xs text-gray-500 italic mt-6">Prices are set by the Archaeological Survey of India and are subject to change. Verify on the official ASI portal before your visit.</p>
                     </div>
                 </div>
             </section>
@@ -108,7 +108,7 @@ export default function TajMahalTickets() {
                         <p>Night viewing of the Taj Mahal happens on 5 nights per month &mdash; the night of the full moon plus 2 nights either side &mdash; and is closed during the month of Ramadan. Tickets are issued by the ASI office in Agra (22 Mall Road) at least 24 hours in advance. Slots are limited to about 400 people per night, divided into 50-person batches of 30 minutes each.</p>
                     </div>
 
-                    <p className="text-sm text-gray-400 italic border-t border-gray-100 pt-6">Source: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (Archaeological Survey of India). Always verify current rates and rules on the official portal.</p>
+                    <p className="text-sm text-gray-500 italic border-t border-gray-100 pt-6">Source: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (Archaeological Survey of India). Always verify current rates and rules on the official portal.</p>
                 </div>
             </section>
 
@@ -129,11 +129,11 @@ export default function TajMahalTickets() {
                 </div>
             </section>
 
-            <section className="py-16 bg-black text-white text-center">
+            <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the queue entirely.</h2>
                     <p className="text-white/70 font-light mb-8">Book a private Taj Mahal tour and we handle tickets, the best gate, and a government-approved guide.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-black py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

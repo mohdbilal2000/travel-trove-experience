@@ -266,7 +266,7 @@ export default function GuideBookingPage() {
                         <span key={i} className="flex items-center gap-2 text-sm text-gray-700">
                             <span className="text-maroon-600 [&_svg]:w-4 [&_svg]:h-4">{item.icon}</span>
                             {item.title}
-                            <span className="text-gray-400 hidden sm:inline">· {item.desc}</span>
+                            <span className="text-gray-500 hidden sm:inline">· {item.desc}</span>
                         </span>
                     ))}
                 </div>
@@ -340,7 +340,7 @@ export default function GuideBookingPage() {
                                                     <div className="text-xs text-gray-500">{p.subtitle}</div>
                                                 </div>
                                                 <div className="text-right flex-shrink-0">
-                                                    <div className="text-[10px] uppercase tracking-wider text-gray-400">From</div>
+                                                    <div className="text-[10px] uppercase tracking-wider text-gray-500">From</div>
                                                     <div className="text-lg font-bold text-maroon-600 whitespace-nowrap">{p.price.split(" – ")[0]}</div>
                                                 </div>
                                             </div>
@@ -374,7 +374,7 @@ export default function GuideBookingPage() {
                                     return (
                                         <button key={m} type="button" onClick={() => toggle(m)} className={cn(chip(on), "flex items-center justify-between gap-2")}>
                                             <span>{m}</span>
-                                            {on ? <CheckCircle className="w-4 h-4 flex-shrink-0" /> : <Plus className="w-4 h-4 text-gray-400 flex-shrink-0" />}
+                                            {on ? <CheckCircle className="w-4 h-4 flex-shrink-0" /> : <Plus className="w-4 h-4 text-gray-500 flex-shrink-0" />}
                                         </button>
                                     );
                                 })}

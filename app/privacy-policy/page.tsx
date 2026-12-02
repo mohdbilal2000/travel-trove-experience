@@ -156,7 +156,7 @@ export default function PrivacyPolicyPage() {
                         <p className="text-xl text-gray-500 font-light leading-relaxed">
                             Your privacy matters to us. This policy explains how Guide India Tours collects, uses, and safeguards your personal information when you use our website and services.
                         </p>
-                        <p className="text-sm text-gray-400 mt-6">Last updated: January 1, 2025</p>
+                        <p className="text-sm text-gray-500 mt-6">Last updated: January 1, 2025</p>
                     </div>
                 </div>
             </section>

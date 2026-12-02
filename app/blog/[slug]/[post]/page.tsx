@@ -167,7 +167,7 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
                         <p className="text-gray-700 text-lg leading-relaxed">{t.quickAnswer}</p>
                     </div>
 
-                    <div className="bg-gray-900 text-white rounded-3xl p-6 md:p-8 mb-8">
+                    <div className="bg-royal-800 text-white rounded-3xl p-6 md:p-8 mb-8">
                         <h2 className="text-sm font-black uppercase tracking-[0.25em] text-gold-500 mb-5 flex items-center gap-2">
                             <ListChecks className="w-4 h-4" /> {t.ui.takeaways}
                         </h2>
@@ -205,16 +205,16 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
                                 </div>
                             </div>
 
-                            <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between bg-gray-900 text-white p-6 md:p-8 rounded-3xl">
+                            <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between bg-royal-800 text-white p-6 md:p-8 rounded-3xl">
                                 <div>
                                     <p className="font-bold">{t.ui.ctaHeading}</p>
                                     <p className="text-white/60 text-sm font-light">{t.ui.ctaText}</p>
                                 </div>
                                 <div className="flex gap-3 flex-shrink-0">
-                                    <Button asChild variant="outline" className="border-white/30 text-white hover:bg-white hover:text-black rounded-xl">
+                                    <Button asChild variant="outline" className="bg-transparent border-white/30 text-white hover:bg-white hover:text-maroon-700 rounded-xl">
                                         <Link href={t.ui.guideHref}>{t.ui.guideLinkLabel}</Link>
                                     </Button>
-                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-black text-white rounded-xl">
+                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-maroon-700 text-white rounded-xl">
                                         <a href={wa} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                                             <MessageCircle className="w-4 h-4" /> {t.ui.ctaBtn}
                                         </a>
@@ -232,13 +232,13 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
                                 <Link
                                     key={s.lang}
                                     href={`/blog/${s.lang}/${s.slug}`}
-                                    className={`px-4 py-2 rounded-full border text-sm font-semibold ${s.lang === t.lang ? 'bg-gold-500 text-black border-gold-500' : 'bg-white border-gray-200 hover:border-maroon-600/40 text-gray-700'}`}
+                                    className={`px-4 py-2 rounded-full border text-sm font-semibold ${s.lang === t.lang ? 'bg-gold-500 text-gray-900 border-gold-500' : 'bg-white border-gray-200 hover:border-maroon-600/40 text-gray-700'}`}
                                 >
                                     {s.label}
                                 </Link>
                             ))}
                         </div>
-                        <p className="mt-6 text-xs text-gray-400">{siteConfig.rating.value}/5 · {siteConfig.rating.count}+ Google</p>
+                        <p className="mt-6 text-xs text-gray-500">{siteConfig.rating.value}/5 · {siteConfig.rating.count}+ Google</p>
                     </div>
                 </div>
             </section>

@@ -161,7 +161,7 @@ export default function TermsOfServicePage() {
                         <p className="text-xl text-gray-500 font-light leading-relaxed">
                             Please review the following terms carefully before using our website or booking any tour with Guide India Tours. These terms govern your relationship with us.
                         </p>
-                        <p className="text-sm text-gray-400 mt-6">Last updated: January 1, 2025</p>
+                        <p className="text-sm text-gray-500 mt-6">Last updated: January 1, 2025</p>
                     </div>
                 </div>
             </section>

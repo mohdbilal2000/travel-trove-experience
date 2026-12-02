@@ -148,7 +148,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                     priority
                     sizes="100vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-maroon-600 via-black/20 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10"></div>
 
                 <div className="absolute inset-0 flex items-end">
                     <div className="container mx-auto px-4 pb-12 md:pb-24">
@@ -158,7 +158,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                 className="mb-0 text-white/80"
                             />
                             <div className="flex flex-wrap items-center gap-4 mb-6 mt-8">
-                                <Badge className="bg-gold-500 text-black border-none px-4 py-1.5 font-black uppercase tracking-widest text-[11px] sm:text-[10px]">
+                                <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-[11px] sm:text-[10px]">
                                     <Star className="w-3 h-3 mr-1.5 fill-black" /> {siteConfig.rating.value}/5 on Google · {ratingCountDisplay} reviews
                                 </Badge>
                                 <Badge className="bg-white/10 backdrop-blur-md text-white border-white/20 px-4 py-1.5 font-black uppercase tracking-widest text-[11px] sm:text-[10px]">
@@ -221,7 +221,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                             <div className="flex flex-col md:flex-row gap-8">
                                                 <div className="flex-shrink-0">
                                                     <div className="w-20 h-20 rounded-3xl bg-maroon-600 text-white flex flex-col items-center justify-center font-display shadow-lg group-hover:rotate-6 transition-transform">
-                                                        <span className="text-xs uppercase font-black opacity-60">Day</span>
+                                                        <span className="text-xs uppercase font-black opacity-80">Day</span>
                                                         <span className="text-3xl font-bold">{index + 1}</span>
                                                     </div>
                                                 </div>
@@ -269,7 +269,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                     </ul>
                                 </section>
 
-                                <section id="inclusions" className="bg-gray-900 p-10 rounded-3xl text-white">
+                                <section id="inclusions" className="bg-royal-800 p-10 rounded-3xl text-white">
                                     <h3 className="text-2xl font-bold mb-8 flex items-center gap-3">
                                         <Shield className="text-gold-500" /> What's Included
                                     </h3>
@@ -303,7 +303,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                     </div>
                                     <p className="mt-8 text-gray-600 font-light">
                                         Questions about visas, tipping, cash, safety or Taj Mahal rules?{' '}
-                                        <Link href="/faq" className="font-bold text-maroon-600 hover:text-black underline underline-offset-2">
+                                        <Link href="/faq" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">
                                             Read the full India travel FAQ
                                         </Link>.
                                     </p>
@@ -326,7 +326,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                         </span>
                                         <span className="text-gray-500 font-light">
                                             Guide India Tours is rated {siteConfig.rating.value}/5 from {ratingCountDisplay} Google reviews —{' '}
-                                            <a href={siteConfig.social.googleMaps} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-black underline underline-offset-2">read them on Google</a>
+                                            <a href={siteConfig.social.googleMaps} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">read them on Google</a>
                                         </span>
                                     </div>
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -340,7 +340,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                                 <p className="text-gray-600 font-light leading-relaxed mb-4">&ldquo;{review.reviewText}&rdquo;</p>
                                                 <div className="flex items-center justify-between text-sm">
                                                     <span className="font-bold text-gray-900">{review.name}</span>
-                                                    <span className="text-gray-400">{review.location}</span>
+                                                    <span className="text-gray-500">{review.location}</span>
                                                 </div>
                                             </div>
                                         ))}
@@ -360,22 +360,22 @@ export default async function PlanDetailPage({ params }: PageProps) {
                                         </div>
 
                                         <div className="mb-10 text-center">
-                                            <p className="text-gray-400 text-[11px] font-black uppercase tracking-widest mb-1">Transparent Pricing</p>
+                                            <p className="text-gray-500 text-[11px] font-black uppercase tracking-widest mb-1">Transparent Pricing</p>
                                             <div className="flex items-baseline justify-center gap-2">
                                                 <span className="text-3xl font-black text-gray-900">{fromPrice(plan.price)}</span>
                                             </div>
-                                            <p className="text-gray-400 text-sm font-light mt-2">Tailored to your dates, hotels &amp; group size — free quote within 2 hours.</p>
+                                            <p className="text-gray-500 text-sm font-light mt-2">Tailored to your dates, hotels &amp; group size — free quote within 2 hours.</p>
                                         </div>
 
                                         <BookingButton
                                             planTitle={plan.title}
                                             planId={plan.id}
                                             planDuration={plan.duration}
-                                            className="w-full py-5 md:py-10 h-auto rounded-2xl bg-maroon-600 hover:bg-black text-white text-lg md:text-xl font-display font-bold shadow-2xl transition-all duration-500"
+                                            className="w-full py-5 md:py-10 h-auto rounded-2xl bg-maroon-600 hover:bg-maroon-700 text-white text-lg md:text-xl font-display font-bold shadow-2xl transition-all duration-500"
                                         />
 
                                         <div className="mt-8 space-y-4">
-                                            <div className="flex items-center gap-3 text-sm font-bold text-gray-400 uppercase tracking-tighter justify-center">
+                                            <div className="flex items-center gap-3 text-sm font-bold text-gray-500 uppercase tracking-tighter justify-center">
                                                 <Shield className="w-4 h-4 text-green-500" /> No Hidden Fees
                                             </div>
                                             <Link
