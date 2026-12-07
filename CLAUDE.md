@@ -64,9 +64,10 @@ Sign the closing **"Guide India Tours"**, not an individual's name.
 
 ## Logo and platform badges
 
-- The **company logo mark** (`public/favicon.svg` — maroon rounded square, gold Mughal
-  motif) sits in the masthead to the left of the wordmark, on an ivory plate so it reads
-  against the maroon band.
+- The **company logo** is the round maroon seal ("Guide India Tours, Premium Tours in India") that the live website
+  shows: `https://www.guideindiatours.com/logo.png`. It is committed as `scripts/quote-generator/template/logo.png`
+  and `build_v2.py` places it in the masthead. **Never use `public/favicon.svg`** (the old maroon square): it is not the
+  logo and the owner rejected it (7 Dec 2026). Before any quotation, check the live site header for the current logo.
 - The **last page**, between the closing and the footer, carries an "Also find us on"
   strip: Tripadvisor (with the green `#34E0A1` circle), GetYourGuide `#FF5533`,
   Klook `#FF5722`, Viator `#328E6E` — set as wordmarks in the platforms' own colours,

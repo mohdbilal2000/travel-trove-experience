@@ -1,3 +1,4 @@
+import os
 """
 Guide India Tours quotation, theme v2 ("Taj Dawn").
 Run from this folder:  python3 build_v2.py quotes/<client>.json out.html   then  node measure.cjs out.html && node render.cjs out.html out.pdf
@@ -106,7 +107,9 @@ table.pr tr.tot td.v{font-weight:700}
 .ie li small{display:block;font-size:7.4pt;color:#7d8993;margin-top:.4mm;line-height:1.45}
 '''
 head=head.replace('</style></head>',THEME+'</style></head>')
-logo=re.search(r'<div class="logoplate">.*?</svg></div>',t,re.S).group(0)
+import base64
+_lg=base64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'logo.png'),'rb').read()).decode()
+logo=f'<div class="logoplate" style="width:19mm;height:19mm;background:none;padding:0;border-radius:50%"><img src="data:image/png;base64,{_lg}" alt="Guide India Tours" style="width:100%;height:100%;display:block"></div>'
 services='\n'.join(t.split('\n')[297:324])
 a=t.index('  <div class="sec">\n    <span class="lbl">06 &mdash;'); b=t.index('<div class="sheet">',a)
 terms=t[a:b].rstrip(); assert terms.endswith('</div>\n</div>'); terms=terms[:-len('</div>\n</div>')].rstrip()
