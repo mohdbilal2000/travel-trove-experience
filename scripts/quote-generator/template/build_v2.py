@@ -250,6 +250,10 @@ if Q.get('payment_policy'):
     terms_x=terms_x.replace(old.group(1),''.join(f'<tr><td class="pc">{p}</td><td>{t}</td></tr>' for p,t in Q['payment_policy']))
     terms_x=terms_x.replace('Pay the remaining instalments as set out below',Q['step_last'])
     terms_x=terms_x.replace('Transfer the <b>40% confirmation payment</b> to the account shown',Q['step_pay'])
+if Q.get('cancellation_policy'):
+    oc=re.search(r'(<tr><td class="pc">15%</td>.*?<td class="pc">No refund</td><td>[^<]*</td></tr>)',terms_x,re.S)
+    assert oc, 'cancellation rows not found'
+    terms_x=terms_x.replace(oc.group(1),''.join(f'<tr><td class="pc">{p}</td><td>{t}</td></tr>' for p,t in Q['cancellation_policy']))
 s6=f'''<div class="sheet">
 <div class="body">
 {terms_x.replace('<div class="sec">','<div class="sec" style="padding-top:12mm">',1)}
