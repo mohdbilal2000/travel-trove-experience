@@ -244,6 +244,10 @@ s4=f'''<div class="sheet">
 '''
 terms=terms
 terms_x=terms.replace('Reply to confirm your dates, your chosen vehicle and your preferred final drop',Q.get('step1','Reply to confirm your dates')).replace('Monument, elephant ride and government fees','Monument and government fees')
+if Q.get('vehicle_note_only'):
+    _f='Monument and government fees may be revised before travel; any change is passed on exactly, with no markup. The vehicle operates'
+    assert _f in terms_x, 'fees note not found'
+    terms_x=terms_x.replace(_f,'The vehicle operates')
 if Q.get('payment_policy'):
     old=re.search(r'(<tr><td class="pc">40%</td><td>At the time of confirmation</td></tr>\s*<tr><td class="pc">40%</td><td>One month before the tour date</td></tr>\s*<tr><td class="pc">20%</td><td>15 days before the tour date</td></tr>)',terms_x)
     assert old, 'policy rows not found'
