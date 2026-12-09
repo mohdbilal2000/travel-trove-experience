@@ -13,6 +13,12 @@ The session container is temporary: the scratchpad is wiped on a reset, and clie
 After every new or changed client quotation, itinerary or register entry, **save the PDF and the register to the owner's private Google Drive folder "GIT Clients"** (search for it by name; create it only if it is missing) and say so in one line.
 Never rely on the scratchpad as the only copy.
 
+## Owner's standing quote defaults (9 Dec 2026)
+
+- **Payment terms:** 40% advance, balance in cash on arrival (unless the owner says otherwise for a client).
+- **Currency:** USD, converted at **today's** USD/INR rate (check it live, e.g. open.er-api.com; 9 Dec 2026 = 92.67), not an old rate.
+- Profit % comes from the owner each time; apply it to the cost note (cost x (1 + profit)). Round per-person up.
+
 ---
 
 # Quotation framework
