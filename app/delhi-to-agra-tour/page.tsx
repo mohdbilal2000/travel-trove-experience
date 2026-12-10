@@ -157,7 +157,7 @@ export default function DelhiToAgraTour() {
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Book a private Delhi to Agra tour.</h2>
                     <p className="text-white/70 font-light mb-8">Car, government-approved guide, tickets and timing handled. Same day or overnight.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                         <Link href="/plans" className="flex items-center gap-3">View Delhi&ndash;Agra Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

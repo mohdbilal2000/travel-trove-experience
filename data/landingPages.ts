@@ -116,7 +116,7 @@ export const taj_sunrise: LandingConfig = {
   h1: "Taj Mahal Sunrise Tour",
   subtitle: "Be at the Taj Mahal as the gates open, with a government-approved guide, from Delhi or from your Agra hotel.",
   quick: [
-    { lead: "Gate opening:", text: "visitors are admitted from about 30 minutes before sunrise, around 06:30 in winter and as early as 05:45 in summer." },
+    { lead: "Gate opening:", text: "the gates open 30 minutes before sunrise, about 6:35 AM in January and about 4:55 AM in June." },
     { lead: "From Delhi:", text: "the Same Day Agra Sunrise Tour picks you up from anywhere in Delhi NCR so you reach Agra in time for the golden hour." },
     { lead: "Staying in Agra:", text: "an overnight in Agra avoids the long early drive and lets you see the Taj Mahal at sunrise and sunset." },
     { lead: "Entrance fees:", text: "all monument entrance fees are included in the same-day sunrise tour." },
@@ -162,7 +162,7 @@ export const taj_sunrise: LandingConfig = {
     },
   ],
   faqs: [
-    { question: "What time does the Taj Mahal open for sunrise?", answer: "Gates admit visitors from roughly 30 minutes before the official sunrise time. In peak winter that means around 06:30, and in summer as early as 05:45." },
+    { question: "What time does the Taj Mahal open for sunrise?", answer: "The gates open 30 minutes before sunrise. By that rule it is about 6:35 AM in January and about 4:55 AM in June. The Taj Mahal is closed on Fridays." },
     { question: "Can I do a Taj Mahal sunrise tour as a day trip from Delhi?", answer: "Yes. Our Same Day Agra Sunrise Tour picks you up from anywhere in Delhi NCR and returns you there the same day. The pickup is in the middle of the night so that you reach the Taj Mahal for sunrise, and we confirm your exact pickup time when you book." },
     { question: "Are entrance fees included?", answer: "Yes, all monument entrance fees are included in the same-day sunrise tour. The foreign-visitor ticket is currently ₹1,100 for the complex plus ₹200 for the main mausoleum, and children under 15 enter free." },
     { question: "Is the Taj Mahal open on Fridays?", answer: "No. The Taj Mahal is closed all day every Friday. Plan the sunrise visit for another day." },

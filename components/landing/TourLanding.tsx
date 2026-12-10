@@ -112,7 +112,7 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         {plans.map((p) => (
                             <Link key={p.id} href={`/plans/${p.id}`} className="group block bg-ivory-100 rounded-2xl border border-gray-100 p-6 hover:shadow-lg transition-shadow">
-                                <div className="flex items-start justify-between gap-4 mb-3">
+                                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-4 mb-3">
                                     <h3 className="text-lg font-bold text-gray-900 group-hover:text-maroon-600 transition-colors">{p.title}</h3>
                                     <span className="shrink-0 text-sm font-black text-maroon-600">{fromPrice(p.price)}</span>
                                 </div>

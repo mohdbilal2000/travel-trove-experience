@@ -25,14 +25,14 @@ export const metadata: Metadata = {
 const faqs = [
     { q: 'How much is a Taj Mahal ticket for foreigners?', a: 'The Archaeological Survey of India charges foreign visitors ₹1,100 for entry to the Taj Mahal complex plus an additional ₹200 to enter the central mausoleum chamber, for a total of ₹1,300. Prices are subject to change — verify on the official ASI portal before your visit.' },
     { q: 'How much is a Taj Mahal ticket for Indian citizens?', a: 'Indian citizens pay ₹50 for entry to the complex plus ₹200 for the mausoleum, totalling ₹250. SAARC and BIMSTEC nationals pay ₹540 plus ₹200.' },
-    { q: 'Are children free at the Taj Mahal?', a: 'Yes. Children under the age of 15 enter the Taj Mahal complex free of charge, regardless of nationality. They still need to be ticketed for the mausoleum chamber if you wish to enter it.' },
-    { q: 'Can I buy Taj Mahal tickets online?', a: 'Yes. Tickets can be booked through the official ASI ticketing portal (asi.payumoney.com or tickets.tajmahal.gov.in). Buying online avoids the line at the gate counters and is the recommended option, especially at sunrise.' },
-    { q: 'Is there a combo ticket for Taj Mahal and Agra Fort?', a: 'Yes. A combined Agra monuments ticket is available that includes the Taj Mahal, Agra Fort, Fatehpur Sikri, Itimad-ud-Daulah and Akbar\'s Tomb (Sikandra) within a 24-hour window — useful if you are sightseeing across two days.' },
-    { q: 'Are night viewing tickets sold at the gate?', a: 'No. Night viewing happens only on 5 nights per month around the full moon (excluded during Ramadan), and tickets must be booked at least 24 hours in advance from the ASI office in Agra. Capacity is limited and slots fill quickly.' },
+    { q: 'Are children free at the Taj Mahal?', a: 'Yes. There is no entry fee for children below the age of 15, whether Indian or foreign.' },
+    { q: 'Can I buy Taj Mahal tickets online?', a: 'Yes. The official Taj Mahal site names asi.payumoney.com and asiagracircle.in for e-tickets, for both foreign and Indian visitors. Buying online takes ₹50 off each foreign visitor ticket and ₹5 off each Indian visitor ticket, and saves the wait at the gate counters.' },
+    { q: 'Is there a combo ticket for Taj Mahal and Agra Fort?', a: 'There is no single combined ticket. The official fee table does list a lower price at the other Agra monuments after you have visited the Taj Mahal: for a foreign visitor Agra Fort is ₹600 instead of ₹650, Fatehpur Sikri ₹600 instead of ₹610, and Itimad-ud-Daulah and Akbar\'s Tomb ₹300 instead of ₹310.' },
+    { q: 'Are night viewing tickets the same as day tickets?', a: 'No. Night viewing is ticketed separately and runs on five nights a month: the full moon night and the two nights before and after it, in batches of up to 50 people. There is no night viewing on Fridays or during the month of Ramzan. Dates and booking are on the official night viewing page.' },
 ];
 
 const schema = [
-    { '@context': 'https://schema.org', '@type': 'Article', headline: 'Taj Mahal Tickets 2026', author: { '@type': 'Person', name: 'Avneesh Dixit', url: 'https://www.guideindiatours.com/about/avneesh-dixit' }, publisher: { '@id': 'https://www.guideindiatours.com/#organization' }, url: 'https://www.guideindiatours.com/taj-mahal-tickets', datePublished: '2026-06-01', dateModified: '2026-11-06', about: { '@id': 'https://www.guideindiatours.com/taj-mahal-guide#taj-mahal' } },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: 'Taj Mahal Tickets 2026', author: { '@type': 'Person', name: 'Avneesh Dixit', url: 'https://www.guideindiatours.com/about/avneesh-dixit' }, publisher: { '@id': 'https://www.guideindiatours.com/#organization' }, url: 'https://www.guideindiatours.com/taj-mahal-tickets', datePublished: '2026-06-01', dateModified: '2026-12-10', about: { '@id': 'https://www.guideindiatours.com/taj-mahal-guide#taj-mahal' } },
     { '@context': 'https://schema.org', '@type': 'FAQPage', speakable: { '@type': 'SpeakableSpecification', cssSelector: ['main h2', 'main details'] }, mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 
@@ -40,7 +40,7 @@ const prices = [
     { label: 'Foreign visitor', complex: '₹1,100', mausoleum: '₹200', total: '₹1,300' },
     { label: 'SAARC / BIMSTEC', complex: '₹540', mausoleum: '₹200', total: '₹740' },
     { label: 'Indian citizen', complex: '₹50', mausoleum: '₹200', total: '₹250' },
-    { label: 'Child under 15', complex: 'Free', mausoleum: '₹200 (optional)', total: 'Free (or ₹200)' },
+    { label: 'Child under 15', complex: 'Free', mausoleum: '—', total: 'Free' },
 ];
 
 export default function TajMahalTickets() {
@@ -59,7 +59,7 @@ export default function TajMahalTickets() {
                 <div className="container mx-auto px-4 max-w-4xl">
                     <div className="bg-white rounded-3xl border border-gray-100 p-8 md:p-10 shadow-sm overflow-x-auto" tabIndex={0} role="region" aria-label="Taj Mahal ticket prices">
                         <p className="text-[11px] sm:text-[10px] font-black uppercase tracking-[0.3em] text-maroon-600 mb-4">Quick Answer</p>
-                        <h2 className="text-2xl font-display font-bold mb-6 text-gray-900">Current ticket prices (ASI, 2026)</h2>
+                        <h2 className="text-2xl font-display font-bold mb-6 text-gray-900">Current ticket prices</h2>
                         <table className="w-full text-left">
                             <thead>
                                 <tr className="border-b border-gray-200 text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-500">
@@ -80,7 +80,7 @@ export default function TajMahalTickets() {
                                 ))}
                             </tbody>
                         </table>
-                        <p className="text-xs text-gray-500 italic mt-6">Prices are set by the Archaeological Survey of India and are subject to change. Verify on the official ASI portal before your visit.</p>
+                        <p className="text-xs text-gray-500 mt-6">Fees include ASI and ADA charges, as listed on the <a href="https://www.tajmahal.gov.in/visiting-hours.aspx" rel="noopener" className="underline">official Taj Mahal site</a> on 10 December 2026. The mausoleum fee is optional. Fees can change, so confirm before your visit.</p>
                     </div>
                 </div>
             </section>
@@ -89,8 +89,9 @@ export default function TajMahalTickets() {
                 <div className="container mx-auto px-4 max-w-3xl space-y-12 text-lg text-gray-600 font-light leading-relaxed">
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Where to buy</h2>
-                        <p>The cleanest option is to book online through the official ASI ticketing portals (<a href="https://asi.payumoney.com" rel="noopener" className="text-maroon-600 underline">asi.payumoney.com</a> or <a href="https://tickets.tajmahal.gov.in" rel="noopener" className="text-maroon-600 underline">tickets.tajmahal.gov.in</a>). You print or show the QR code at the gate and skip the cash counter line.</p>
-                        <p className="mt-4">Tickets are also sold at the East, West and South gate counters, but at sunrise these can build a 30-minute line and they only accept cash (foreign exchange is not handled).</p>
+                        <p>Online: the official Taj Mahal site names <a href="https://asi.payumoney.com" rel="noopener" className="text-maroon-600 underline">asi.payumoney.com</a> and <a href="https://www.asiagracircle.in" rel="noopener" className="text-maroon-600 underline">asiagracircle.in</a> for e-tickets, for both foreign and Indian visitors. An online ticket costs ₹50 less for a foreign visitor and ₹5 less for an Indian visitor.</p>
+                        <p className="mt-4">At the gate: counters at the East Gate and the West Gate (near Saheli Burj) sell tickets from one hour before sunrise until 45 minutes before sunset. The South Gate is exit only at present. Foreign and Indian visitors queue separately.</p>
+                        <p className="mt-4">The Taj Mahal is closed on Fridays, so no tickets are sold for that day. See <Link href="/taj-mahal-opening-hours" className="text-maroon-600 underline">opening hours for any date</Link>.</p>
                     </div>
 
                     <div>
@@ -99,16 +100,16 @@ export default function TajMahalTickets() {
                     </div>
 
                     <div>
-                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Combo ticket: Taj + Agra Fort</h2>
-                        <p>The combined Agra monuments ticket bundles the Taj Mahal with Agra Fort, Fatehpur Sikri, Itimad-ud-Daulah (the Baby Taj) and Sikandra (Akbar&apos;s Tomb). It is valid for 24 hours from the first entry, so it works best if you are sightseeing across a day or two.</p>
+                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Agra Fort and the other monuments</h2>
+                        <p>There is no single combined ticket. The official fee table lists a lower price at the other Agra monuments once you have visited the Taj Mahal: for a foreign visitor, Agra Fort is &#8377;600 instead of &#8377;650, Fatehpur Sikri &#8377;600 instead of &#8377;610, and Itimad-ud-Daulah (the Baby Taj) and Akbar&apos;s Tomb at Sikandra &#8377;300 instead of &#8377;310. Mehtab Bagh is &#8377;300. The Taj Museum inside the complex is free and opens from 10:00 AM to 5:00 PM.</p>
                     </div>
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Night viewing</h2>
-                        <p>Night viewing of the Taj Mahal happens on 5 nights per month &mdash; the night of the full moon plus 2 nights either side &mdash; and is closed during the month of Ramadan. Tickets are issued by the ASI office in Agra (22 Mall Road) at least 24 hours in advance. Slots are limited to about 400 people per night, divided into 50-person batches of 30 minutes each.</p>
+                        <p>Night viewing is ticketed separately. The official site lists it on five nights a month, the full moon night and the two nights before and after it, between 8:00 PM and 11:59 PM in eight batches of up to 50 people for half an hour each. There is no night viewing on Fridays or during the month of Ramzan. Dates and booking are on the <a href="https://www.tajmahal.gov.in/night-view.aspx" rel="noopener" className="text-maroon-600 underline">official night viewing page</a>.</p>
                     </div>
 
-                    <p className="text-sm text-gray-500 italic border-t border-gray-100 pt-6">Source: <a href="https://www.tajmahal.gov.in/" rel="noopener" className="underline">tajmahal.gov.in</a> (Archaeological Survey of India). Always verify current rates and rules on the official portal.</p>
+                    <p className="text-sm text-gray-500 border-t border-gray-100 pt-6">Source: the official Taj Mahal site of the Department of Tourism, Government of Uttar Pradesh (<a href="https://www.tajmahal.gov.in/visiting-hours.aspx" rel="noopener" className="underline">visiting hours and fees</a>, <a href="https://www.tajmahal.gov.in/ticketing.aspx" rel="noopener" className="underline">fees at Agra monuments</a>), read on 10 December 2026. Confirm current fees and rules there before you travel.</p>
                 </div>
             </section>
 
@@ -133,7 +134,7 @@ export default function TajMahalTickets() {
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the line entirely.</h2>
                     <p className="text-white/70 font-light mb-8">Book a private Taj Mahal tour and we handle tickets, the best gate, and a government-approved guide.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                         <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>
