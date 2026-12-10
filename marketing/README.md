@@ -37,8 +37,8 @@ Search Console exports (CSV files you download from Search Console) are optional
 
 ## Tasks
 
-Each task is a prompt file. Add a file to `marketing/tasks/` and add its name to the workflow's
-`task` options to give the team a new skill.
+Each task is a prompt file. To give the team a new skill, add a file to `marketing/tasks/`; it is run
+the same way as the others, by asking Claude Code for it by name.
 
 | Task | What the agents produce |
 |---|---|
@@ -56,6 +56,19 @@ Each task is a prompt file. Add a file to `marketing/tasks/` and add its name to
 | `competitor-watch` | Gaps seen on public competitor pages, as ideas we can honestly support |
 | `citations-checklist` | What each directory profile needs, using `docs/listings-kit.md` |
 | `translation-draft` | A faithful translation, flagged for a native-speaker review |
+
+## Checks that need no agent
+
+Plain scripts, no API key. The first two run in CI on every pull request; the scheduled blog task runs
+the third before it writes anything.
+
+| Command | What it catches |
+|---|---|
+| `node marketing/scripts/guard.mjs` (`--blog` for published posts) | A draft or post that breaks a rule below |
+| `npm run qa:site` | On the built site: a dead internal link or `#anchor`, a page without one `h1`, a title, a description, a matching canonical or valid JSON-LD, and any page that shows a Google rating or review count other than the one in `lib/siteConfig.ts` |
+| `node marketing/scripts/gbp-check.mjs` | The rating, review count, phone number or map pin on the site drifting from the Google Maps listing. `--write` brings `lib/siteConfig.ts` and `facts.md` back in step |
+| `node --experimental-strip-types scripts/check-taj-hours.mjs` | The sunrise and sunset times behind the Taj Mahal hours page drifting from US Naval Observatory tables |
+| `npm run qa:layout` | A page that scrolls sideways or cuts off its heading at phone, tablet or laptop width |
 
 ## What the guard does and does not do
 
@@ -89,7 +102,7 @@ would add a dependency: read its files, check its licence, pin a commit, and kee
 ## Roadmap
 
 1. Search Console API pull with a read-only service account, so the weekly report needs no manual export.
-2. A publish step: an approved draft in `marketing/drafts/blog/` becomes a `data/blogPosts.ts` entry in a normal pull request.
+2. A publish step: an approved draft in `marketing/drafts/blog/` becomes a `content/blog/<slug>.md` post in a normal pull request.
 3. Make the guard configurable per business (data sources, banned claims) so the folder can be copied to a new client.
 4. A monthly Lighthouse check and an AI-answer visibility check on a fixed prompt set.
 5. A Vercel deploy hook so IndexNow fires on the real deployment instead of after a wait.

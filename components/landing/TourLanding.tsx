@@ -8,24 +8,26 @@ import { fromPrice, numericPrice } from "@/lib/planPrice";
 import { siteConfig } from "@/lib/siteConfig";
 import { generateFAQSchema } from "@/lib/schemaGenerator";
 import type { LandingConfig } from "@/data/landingPages";
+import { fitTitle } from "@/lib/seo";
 
 const BASE = siteConfig.url;
 
 export const landingMetadata = (c: LandingConfig): Metadata => {
     const url = `${BASE}/${c.slug}`;
+    const title = fitTitle(c.metaTitle);
     return {
-        title: c.metaTitle,
+        title,
         description: c.metaDescription,
         alternates: { canonical: url, languages: { en: url, "x-default": url } },
         openGraph: {
-            title: c.metaTitle,
+            title,
             description: c.metaDescription,
             url,
             siteName: siteConfig.name,
             type: "website",
             images: [{ url: `${BASE}/images/og-default.jpg`, width: 1200, height: 630 }],
         },
-        twitter: { card: "summary_large_image", title: c.metaTitle, description: c.metaDescription },
+        twitter: { card: "summary_large_image", title, description: c.metaDescription },
     };
 };
 

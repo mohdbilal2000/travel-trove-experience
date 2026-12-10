@@ -13,6 +13,7 @@ import {
 import { fromPrice } from '@/lib/planPrice';
 import PlanningFromAbroad from '@/components/shared/PlanningFromAbroad';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
+import { fitTitle } from '@/lib/seo';
 
 const goldenTriangleFaqs = [
     {
@@ -46,7 +47,7 @@ const goldenTriangleFaqs = [
 ];
 
 export const metadata: Metadata = {
-    title: 'Golden Triangle Tours | Delhi Agra Jaipur Private Tour Packages | Guide India Tours',
+    title: fitTitle('Golden Triangle Tours | Delhi Agra Jaipur Private Tour Packages | Guide India Tours'),
     description: 'Book premium Golden Triangle tours covering Delhi, Agra & Jaipur. 4-10 day private packages with Taj Mahal, Amber Fort & Red Fort. 4.9/5 rated by 400+ travelers. Book now!',
     alternates: {
         canonical: 'https://www.guideindiatours.com/golden-triangle-tours',

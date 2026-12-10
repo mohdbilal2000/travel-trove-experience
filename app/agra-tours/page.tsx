@@ -14,9 +14,10 @@ import {
 import { fromPrice } from '@/lib/planPrice';
 import PlanningFromAbroad from '@/components/shared/PlanningFromAbroad';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
+import { fitTitle } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Agra Tours | Taj Mahal Private Guided Visits & Day Trips | Guide India Tours',
+    title: fitTitle('Agra Tours | Taj Mahal Private Guided Visits & Day Trips | Guide India Tours'),
     description: 'Visit the Taj Mahal with expert private guides. Same-day Agra tours, sunrise Taj Mahal visits, Agra Fort & Fatehpur Sikri. Book your Agra tour now!',
     alternates: {
         canonical: 'https://www.guideindiatours.com/agra-tours',

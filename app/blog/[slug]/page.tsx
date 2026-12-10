@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import { renderMarkdown, extractHeadings } from "@/lib/markdown";
 import BlogMoneyCta from "@/components/shared/BlogMoneyCta";
+import { withBrand } from '@/lib/seo';
 
 export const revalidate = 86400;
 
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         return { title: 'Post Not Found | Guide India Tours' };
     }
 
-    const title = `${post.title} | Guide India Tours`;
+    const title = withBrand(post.title);
     const description = post.excerpt || `${post.content.substring(0, 155)}...`;
     const url = `${BASE_URL}/blog/${slug}`;
 

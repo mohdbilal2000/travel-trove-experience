@@ -5,9 +5,10 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import Breadcrumbs from '@/components/shared/Breadcrumbs';
 import PageHero from '@/components/shared/PageHero';
+import { fitTitle } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Avneesh Dixit | Government-Approved Tour Guide | Guide India Tours',
+    title: fitTitle('Avneesh Dixit | Government-Approved Tour Guide | Guide India Tours'),
     description:
         'Meet Avneesh Dixit, the government-approved lead guide at Guide India Tours. A licensed expert in Mughal history and the Golden Triangle, guiding in English, Hindi, German, French, Italian and Spanish.',
     alternates: {

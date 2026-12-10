@@ -22,25 +22,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
+      # The same runtime and package manager as the production build on Vercel (Node 24, npm with
+      # package-lock.json), so CI tests the dependency tree that ships.
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          bun-version: latest
+          node-version: 24
+          cache: npm
 
       - name: Install dependencies
-        run: bun install --frozen-lockfile
+        run: npm ci
 
       - name: Blog data is current and passes the publish gate
-        run: node scripts/build-blog.mjs --check && node marketing/scripts/guard.mjs --blog
+        run: npm run blog:check
+
+      - name: Lint
+        run: npm run lint
 
       - name: Typecheck
-        run: bun run typecheck
+        run: npm run typecheck
 
       - name: Validate structured data (JSON-LD)
-        run: bun run validate:schema
+        run: npm run validate:schema
 
       - name: Build
-        run: bun run build
+        run: npm run build
         env:
           # Robust against transient Google Fonts TLS hiccups during next/font.
           NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS: '1'
+
+      # Serves the build just made and crawls it: every sitemap page answers 200, internal links and
+      # #anchors resolve, each page has one h1, a title, a description, a canonical and valid JSON-LD.
+      - name: Site check (links, headings, meta, structured data)
+        run: |
+          npm run start &
+          npm run qa:site

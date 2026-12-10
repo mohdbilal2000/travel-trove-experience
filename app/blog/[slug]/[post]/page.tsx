@@ -11,6 +11,7 @@ import Breadcrumbs from '@/components/shared/Breadcrumbs';
 import { renderMarkdown } from '@/lib/markdown';
 import { generateFAQSchema, generateBreadcrumbSchema } from '@/lib/schemaGenerator';
 import { siteConfig } from '@/lib/siteConfig';
+import { withBrand } from '@/lib/seo';
 
 /**
  * Translated blog posts at /blog/[lang]/[slug].
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { original, map } = hreflangFor(t.postSlug);
     const url = `${BASE_URL}/blog/${t.lang}/${t.slug}`;
     const image = original ? absoluteImage(original.image) : `${BASE_URL}/images/og-default.jpg`;
-    const title = `${t.title} | Guide India Tours`;
+    const title = withBrand(t.title);
     return {
         title,
         description: t.excerpt,

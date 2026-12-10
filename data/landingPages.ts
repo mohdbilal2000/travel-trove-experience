@@ -350,7 +350,7 @@ export const lastMinute: LandingConfig = {
 
 export const photographyTour: LandingConfig = {
   slug: "golden-triangle-photography-tour",
-  metaTitle: "India Photography Tour: 6-Day Golden Triangle Photography Expedition | Guide India Tours",
+  metaTitle: `India Photography Tour: ${planDays(21)}-Day Golden Triangle Expedition | Guide India Tours`,
   metaDescription:
     "A 6-day private photography tour of Delhi, Agra and Jaipur with a photography guide and workshops: Taj Mahal at dawn, Mehtab Bagh at sunset, Amber Fort at golden hour.",
   badge: "Updated 2026",

@@ -6,7 +6,7 @@
  * instead of silently shipping. No external service, no Lighthouse: pure
  * field-relevant correctness checks on the exact objects we emit.
  *
- * Run: `bun scripts/validate-schema.ts`  (wired into CI + `npm run validate:schema`)
+ * Run: `npm run validate:schema`  (wired into CI)
  */
 import {
     generateConnectedGraphSchema,

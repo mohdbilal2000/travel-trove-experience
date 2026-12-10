@@ -25,6 +25,8 @@
  * marketing/facts.md does.
  */
 
+import { fitTitle } from '@/lib/seo';
+
 export type GuideLang = {
     code: string;          // url + hreflang code
     htmlLang: string;      // <html lang> value
@@ -68,7 +70,7 @@ export function fillGuideCopy(g: GuideLang, values: GuideCopyValues): GuideLang 
         });
     return {
         ...g,
-        title: fill(g.title),
+        title: fitTitle(fill(g.title)),
         description: fill(g.description),
         badge: fill(g.badge),
         heroTitle: fill(g.heroTitle),

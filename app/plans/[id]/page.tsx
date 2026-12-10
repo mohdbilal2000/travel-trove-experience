@@ -21,6 +21,7 @@ import StickyBookingBar from "./_components/StickyBookingBar";
 import { generateTourPackageSchema, generateFAQSchema } from "@/lib/schemaGenerator";
 import { siteConfig, ratingCountDisplay } from "@/lib/siteConfig";
 import { fromPrice, numericPrice } from '@/lib/planPrice';
+import { planTitle } from '@/lib/seo';
 
 export const revalidate = 3600; // Revalidate every hour
 
@@ -45,11 +46,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
 
     const url = `https://www.guideindiatours.com/plans/${id}`;
-    const title = `${plan.title} — Private ${plan.duration} Tour | Guide India Tours`;
-    const description = truncateAtWord(
-        `${plan.description} Private AC car, government-licensed guide, ${plan.destinations?.join(', ') || 'India'}. Custom quote within 2 hours.`,
-        158
-    );
+    const title = planTitle(plan);
+    // Length and price first, so they survive when a search result cuts the description short.
+    const description = truncateAtWord(`${plan.duration}. ${fromPrice(plan.price)}. ${plan.description}`, 158);
 
     // "Customized ..." plans have no fixed itinerary or price, so they are thin pages.
     // Keep them reachable for visitors but out of Google's index.
