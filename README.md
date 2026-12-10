@@ -1,4 +1,66 @@
-# Guide India Tours - UI/UX Design & Implementation Guide
+# Guide India Tours
+
+The website of Guide India Tours, live at <https://www.guideindiatours.com>.
+
+## Working on this repository
+
+| | |
+|---|---|
+| Stack | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS |
+| Hosting | Vercel builds and deploys `main`, with npm on Node 24 |
+| Package manager | npm. `package-lock.json` is the only lockfile, so use `npm ci`, not Bun, Yarn or pnpm |
+
+```bash
+npm ci            # install exactly what the lockfile says
+npm run dev       # local site on http://localhost:3000
+npm run build     # production build (regenerates the blog data first)
+npm run start     # serve the production build
+```
+
+### Checks
+
+CI (`.github/workflows/ci.yml`) runs the first six on every pull request, in this order; `qa:site` runs
+against the build CI has just made and served. Run them yourself before you push.
+
+| Command | What it checks |
+|---|---|
+| `npm run blog:check` | `data/generatedBlogPosts.ts` matches `content/blog/*.md`, and every post passes the publish gate |
+| `npm run lint` | ESLint over the whole repository |
+| `npm run typecheck` | TypeScript, no emit |
+| `npm run validate:schema` | The JSON-LD the site emits: site graph, tour offers, reviews, FAQ shape |
+| `npm run build` | The production build |
+| `npm run qa:site` | Crawls a running build from its sitemap: every page answers 200, has one `h1`, a title, a description, a matching canonical and valid JSON-LD; every internal link and `#anchor` resolves; no page shows a Google rating or review count other than the one in `lib/siteConfig.ts` |
+| `npm run qa:layout` | Opens every sitemap page at five screen sizes and reports sideways scroll or a heading that is cut off. Needs Playwright with Chromium, so it is not part of CI |
+
+`qa:site` and `qa:layout` need a running server. They use `http://localhost:3000` unless you pass another
+address: `npm run start` in one terminal, then `npm run qa:site -- http://localhost:3000` in another.
+
+### Other tools
+
+| Command | What it does |
+|---|---|
+| `node marketing/scripts/gbp-check.mjs` | Compares the rating, review count, phone number and map pin in `lib/siteConfig.ts` with the public Google Maps listing. Add `--write` to update the rating, the count and the date checked, there and in `marketing/facts.md` |
+| `node --experimental-strip-types scripts/check-taj-hours.mjs` | Compares the sunrise and sunset times in `lib/tajHours.ts` with US Naval Observatory tables for Agra |
+| `node marketing/scripts/guard.mjs` | The rule check for marketing drafts (`--blog` for published posts). See `marketing/README.md` |
+| `node marketing/scripts/indexnow.mjs --dry-run` | Lists the URLs that `.github/workflows/indexnow.yml` sends to IndexNow after a deploy |
+| `node scripts/quote-generator/template/measure.js <quotation.html>` | Prints the height of each sheet of a client quotation at print width, and by how much any sheet overflows A4 |
+| `node scripts/quote-generator/template/render.js <quotation.html> <output.pdf>` | Writes the quotation PDF. The quotation rules are in `CLAUDE.md` |
+
+### Where things live
+
+- Prices, plans and itineraries: `data/plans/*.ts`, `data/guidePricing.ts`, `data/tourCost.ts`. Pages read
+  prices from these files; do not type a price into a page.
+- Company details (name, address, phone, rating): `lib/siteConfig.ts`.
+- Blog posts: one Markdown file per post in `content/blog/`. `scripts/build-blog.mjs` turns them into
+  `data/generatedBlogPosts.ts` (it runs before every build).
+- Marketing rules, the fact base and the draft-only agents: `marketing/` (start with `marketing/README.md`).
+
+---
+
+# UI/UX Design & Implementation Guide
+
+The rest of this file is the original design guide. It was written before the site moved to Vercel; where
+it differs from the code, the code is right.
 
 ## 📋 Table of Contents
 1. [Project Overview](#project-overview)
@@ -26,12 +88,12 @@
 - **User Engagement**: Strategic use of animations and interactive elements to guide user attention
 
 ### Technology Stack
-- **Framework**: Next.js 15 (App Router) with TypeScript
+- **Framework**: Next.js 16 (App Router), React 19, TypeScript
 - **Styling**: Tailwind CSS with custom design tokens
 - **Animations**: Framer Motion for smooth, performant animations
 - **UI Components**: shadcn/ui component library
 - **Build Tool**: Turbopack for fast production builds
-- **Infrastructure**: Standalone Node.js build for Shared/Vps hosting
+- **Infrastructure**: Vercel (npm, Node 24)
 
 ---
 

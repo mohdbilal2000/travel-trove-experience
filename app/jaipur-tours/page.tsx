@@ -13,9 +13,10 @@ import {
 } from 'lucide-react';
 import { fromPrice } from '@/lib/planPrice';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
+import { fitTitle } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Jaipur Tours | Pink City Private Guided Tours & Rajasthan Trips | Guide India Tours',
+    title: fitTitle('Jaipur Tours | Pink City Private Guided Tours & Rajasthan Trips | Guide India Tours'),
     description: 'Explore Jaipur with expert guides. Visit Amber Fort, City Palace, Hawa Mahal & Jantar Mantar. Book your Jaipur tour today!',
     alternates: {
         canonical: 'https://www.guideindiatours.com/jaipur-tours',

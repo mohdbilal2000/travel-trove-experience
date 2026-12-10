@@ -5,12 +5,13 @@ import { MessageCircle, Phone, ArrowRight, BookOpen, Search } from "lucide-react
 import PageHero from "@/components/shared/PageHero";
 import { faqCategories, allFaqs, FAQ_LAST_UPDATED } from "@/data/faqs";
 import { siteConfig } from "@/lib/siteConfig";
+import { fitTitle } from '@/lib/seo';
 
 const BASE_URL = 'https://www.guideindiatours.com';
 const PAGE_URL = `${BASE_URL}/faq`;
 
 export const metadata: Metadata = {
-    title: 'India Travel FAQ: Golden Triangle Questions Answered | Guide India Tours',
+    title: fitTitle('India Travel FAQ: Golden Triangle Questions Answered | Guide India Tours'),
     description: 'Direct answers to the questions travelers search before visiting Delhi, Agra and Jaipur — distances, visas, safety, tipping, cash vs cards, Taj Mahal rules, booking and refunds.',
     alternates: {
         canonical: PAGE_URL,

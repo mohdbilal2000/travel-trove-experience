@@ -8,7 +8,7 @@ Format: `- [ ] audience | working title | the question it answers | what makes i
 
 - [x] US | Taj Mahal in winter fog | will fog ruin my trip | honest planning, sourced reports (done: taj-mahal-winter-fog-what-to-expect)
 - [ ] US | Delhi to Agra: train, road or private tour, door to door | how do I really get there | time of day, station-to-gate reality, sourced timetables (Search Console, 10 Dec 2026: 208 impressions for train/car/bus queries, no dedicated page)
-- [ ] US | Jet lag and a first Taj morning: how to schedule day one | should I do the Taj the day I land | sleep science from public health sources plus our route logic
+- [x] US | Jet lag and a first Taj morning: how to schedule day one | should I do the Taj the day I land | sleep science from public health sources plus our route logic (done: jet-lag-india-first-day-taj-mahal-plan)
 - [ ] US | India e-Visa for American travellers: what to check on the official portal | how do I get a visa | link the official portal, no fees from memory
 - [ ] US | Packing for India as an American: what actually matters | what to bring | official health/travel advisories (CDC, State Dept)
 - [ ] US | Tipping guides and drivers in India | how much and when | needs a sourced norm or clearly marked as our practice

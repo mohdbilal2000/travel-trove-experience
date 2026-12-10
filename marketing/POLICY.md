@@ -6,8 +6,11 @@ human. That is not caution for its own sake. The research below is why.
 
 ## Hard rules
 
-1. **Nothing is published automatically.** Agents open pull requests that only touch
-   `marketing/drafts/`. A person reviews, edits and merges.
+1. **Nothing is published automatically, with one exception the owner chose.** Agents open pull
+   requests that only touch `marketing/drafts/`. A person reviews, edits and merges. The exception
+   is the scheduled blog task: while `blog.autopublish` is `true` in `marketing/config.json` it may
+   merge its own post, and only after the fact-check, `guard.mjs --blog` and CI have all passed
+   (`marketing/runbook-blog.md`). Set it to `false` and a person merges.
 2. **No invented facts.** Every claim comes from `marketing/facts.md` or the site's data files.
    Prices are never typed: they come from `data/plans/*.ts`. `marketing/scripts/guard.mjs`
    fails any draft that breaks this.
@@ -43,7 +46,7 @@ human. That is not caution for its own sake. The research below is why.
 
 | Automated, no human needed | Drafted by agents, released by a human |
 |---|---|
-| Claim and price checks on drafts | Blog posts and page updates |
+| Claim and price checks on drafts | Page updates, and blog posts whenever `blog.autopublish` is off |
 | Weekly Search Console report | Google Business Profile posts, Q&A, review replies |
 | IndexNow pings after content changes | Outreach emails and partnership pitches |
 | Internal link and schema audits | Reddit, Quora and forum replies (disclosed) |

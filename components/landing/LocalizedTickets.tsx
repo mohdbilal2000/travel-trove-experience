@@ -39,7 +39,7 @@ const de = (s: string) => s.replace(/,/g, ".");
 export const deTickets: T = {
   lang: "de",
   path: "de/taj-mahal-eintritt",
-  title: "Taj Mahal Eintritt 2026: Preise für Ausländer, Mausoleum, Tickets online",
+  title: "Taj Mahal Eintritt 2026: Preise, Mausoleum, Online-Tickets",
   description: "Ausländische Besucher zahlen ₹1.100 Eintritt plus ₹200 für das Hauptmausoleum, zusammen ₹1.300. Kinder unter 15 Jahren haben freien Eintritt, freitags ist geschlossen. Tickets online über das offizielle ASI-Portal.",
   h1: "Taj Mahal Eintritt 2026",
   subtitle: "Eintrittspreise für ausländische Besucher, das Mausoleum-Ticket und wo Sie Tickets kaufen.",
@@ -88,7 +88,7 @@ const es = (s: string) => s.replace(/,/g, ".");
 export const esTickets: T = {
   lang: "es",
   path: "es/entradas-taj-mahal",
-  title: "Entradas Taj Mahal 2026: precio para extranjeros, mausoleo y dónde comprarlas",
+  title: "Entradas Taj Mahal 2026: precio, mausoleo y dónde comprar",
   description: "Los visitantes extranjeros pagan ₹1.100 por la entrada más ₹200 por el mausoleo principal, en total ₹1.300. Los niños menores de 15 años entran gratis y el viernes está cerrado. Entradas en línea en el portal oficial de la ASI.",
   h1: "Entradas del Taj Mahal 2026",
   subtitle: "Precio de la entrada para visitantes extranjeros, la entrada al mausoleo y dónde comprarla.",

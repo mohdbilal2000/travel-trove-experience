@@ -13,9 +13,10 @@ import {
 } from 'lucide-react';
 import { fromPrice } from '@/lib/planPrice';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
+import { fitTitle } from '@/lib/seo';
 
 export const metadata: Metadata = {
-    title: 'Delhi Tours | Private Guided Sightseeing & Day Trips | Guide India Tours',
+    title: fitTitle('Delhi Tours | Private Guided Sightseeing & Day Trips | Guide India Tours'),
     description: 'Explore Delhi with expert private guides. Visit Red Fort, India Gate, Qutub Minar, Lotus Temple & Chandni Chowk. Book now!',
     alternates: {
         canonical: 'https://www.guideindiatours.com/delhi-tours',
