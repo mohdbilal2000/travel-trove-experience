@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Agra Tours | Taj Mahal Private Guided Tours',
-        description: 'Same-day Agra tours with Taj Mahal sunrise visits. Expert guides, private AC cars. 4.9/5 rated by 400+ travelers.',
+        description: `Same-day Agra tours with Taj Mahal sunrise visits. Expert guides, private AC cars. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
         url: 'https://www.guideindiatours.com/agra-tours',
         siteName: 'Guide India Tours',
         type: 'website',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Agra Tours | Taj Mahal Private Guided Tours',
-        description: 'Same-day Agra tours with Taj Mahal sunrise visits. Expert guides, private AC cars. 4.9/5 rated by 400+ travelers.',
+        description: `Same-day Agra tours with Taj Mahal sunrise visits. Expert guides, private AC cars. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
     },
 };
 
@@ -151,7 +151,7 @@ export default function AgraToursPage() {
             <section className="py-16 bg-white border-b border-gray-100">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <p className="text-lg text-gray-600 font-light leading-relaxed">
-                        <strong className="text-gray-900">Agra tours by Guide India Tours</strong> feature private, guided visits to the Taj Mahal and Agra&apos;s Mughal monuments. Our most popular option is the same-day Agra tour from Delhi, which includes a sunrise Taj Mahal visit, Agra Fort exploration, and optional Fatehpur Sikri stop — all with private AC transportation and licensed guides. The Taj Mahal is closed on Fridays. We offer {allAgraPlans.length}+ Agra-focused packages, all rated 4.9/5 by 400+ verified Google reviewers. Prefer a private licensed guide? Meet our <Link href="/agra-tour-guide" className="text-maroon-600 font-semibold hover:underline">government-licensed Agra tour guides</Link>.
+                        <strong className="text-gray-900">Agra tours by Guide India Tours</strong> feature private, guided visits to the Taj Mahal and Agra&apos;s Mughal monuments. Our most popular option is the same-day Agra tour from Delhi, which includes a sunrise Taj Mahal visit, Agra Fort exploration, and optional Fatehpur Sikri stop — all with private AC transportation and licensed guides. The Taj Mahal is closed on Fridays. We offer {allAgraPlans.length}+ Agra-focused packages, all rated {siteConfig.rating.value}/5 by {ratingCountDisplay} verified Google reviewers. Prefer a private licensed guide? Meet our <Link href="/agra-tour-guide" className="text-maroon-600 font-semibold hover:underline">government-licensed Agra tour guides</Link>.
                     </p>
                 </div>
             </section>

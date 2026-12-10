@@ -418,7 +418,7 @@ export function EeatGuides() {
                                 </div>
                                 <div>
                                     <h3 className="text-xl font-medium mb-2 text-gold-500">Top-Rated Service</h3>
-                                    <p className="text-white/70">4.9/5 average rating from travelers worldwide — book direct with the team that runs your tour.</p>
+                                    <p className="text-white/70">{siteConfig.rating.value}/5 average rating from travelers worldwide — book direct with the team that runs your tour.</p>
                                 </div>
                             </div>
                         </div>
@@ -469,7 +469,7 @@ export function ReviewsWall() {
             <div className="container mx-auto px-4">
                 <div className="text-center mb-12">
                     <h2 id="reviews-heading" className="text-3xl md:text-5xl font-display font-bold text-gray-900 mb-4">
-                        Rated 4.9/5 by <span className="text-maroon-600">400+ Travelers</span> on Google
+                        Rated {siteConfig.rating.value}/5 by <span className="text-maroon-600">{ratingCountDisplay} Travelers</span> on Google
                     </h2>
                     <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
                         Recent reviews from verified guests — read them all on Google or on our reviews page.

@@ -1,0 +1,60 @@
+name: Google listing sync
+
+# Keeps the Google rating and review count on the site equal to the public Google Maps listing of
+# Guide India Tours, once a day. Every page reads them from lib/siteConfig.ts, so changing that one
+# line (and the matching line in marketing/facts.md) updates the whole site on the next deploy.
+#
+# No API key and no secret: marketing/scripts/gbp-check.mjs reads the same public embed the contact
+# page shows. The job goes red, and GitHub emails the repository owner, when it needs a person:
+#   - Google changed the page format or refused the request (script exit 2, nothing is changed);
+#   - the rating moved by more than 0.3 or the count fell by more than a tenth (exit 2, nothing changed);
+#   - the call number, map pin or postal code on the site no longer matches the listing (exit 1).
+# Those three are never rewritten automatically: they are the company's identity on Google Maps.
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: gbp-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Compare with the Google listing and update the rating and review count
+        run: node marketing/scripts/gbp-check.mjs --write
+
+      - name: Check the fact base still parses
+        run: node marketing/scripts/guard.mjs
+
+      - name: Commit to main when something changed
+        run: |
+          if git diff --quiet; then
+            echo "Site already matches the Google listing. Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/siteConfig.ts marketing/facts.md
+          git commit -m "Sync Google rating and review count from the Maps listing" \
+                     -m "Automatic daily run of marketing/scripts/gbp-check.mjs --write."
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "Could not push after three tries." >&2
+          exit 1

@@ -48,7 +48,7 @@ const goldenTriangleFaqs = [
 
 export const metadata: Metadata = {
     title: fitTitle('Golden Triangle Tours | Delhi Agra Jaipur Private Tour Packages | Guide India Tours'),
-    description: 'Book premium Golden Triangle tours covering Delhi, Agra & Jaipur. 4-10 day private packages with Taj Mahal, Amber Fort & Red Fort. 4.9/5 rated by 400+ travelers. Book now!',
+    description: `Book premium Golden Triangle tours covering Delhi, Agra & Jaipur. 4-10 day private packages with Taj Mahal, Amber Fort & Red Fort. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers. Book now!`,
     alternates: {
         canonical: 'https://www.guideindiatours.com/golden-triangle-tours',
         languages: {
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Golden Triangle Tours India | Delhi Agra Jaipur Private Packages',
-        description: 'Premium private Golden Triangle tours. Delhi, Agra & Jaipur with expert guides. 4.9/5 rated by 400+ travelers.',
+        description: `Premium private Golden Triangle tours. Delhi, Agra & Jaipur with expert guides. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
         url: 'https://www.guideindiatours.com/golden-triangle-tours',
         siteName: 'Guide India Tours',
         type: 'website',
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Golden Triangle Tours India | Delhi Agra Jaipur Packages',
-        description: 'Premium private Golden Triangle tours. Delhi, Agra & Jaipur with expert guides. 4.9/5 rated by 400+ travelers.',
+        description: `Premium private Golden Triangle tours. Delhi, Agra & Jaipur with expert guides. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
     },
 };
 
@@ -191,7 +191,7 @@ export default function GoldenTriangleToursPage() {
             <section className="py-16 bg-white border-b border-gray-100">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <p className="text-lg text-gray-600 font-light leading-relaxed">
-                        <strong className="text-gray-900">Golden Triangle tours by Guide India Tours</strong> cover India&apos;s three most famous cities — Delhi, Agra, and Jaipur — in 4 to 10 days with private transportation and licensed guides. The circuit starts in Delhi (Red Fort, India Gate, Qutub Minar), continues to Agra (Taj Mahal sunrise, Agra Fort, Fatehpur Sikri), and ends in Jaipur (Amber Fort, City Palace, Hawa Mahal), with luxury hotel stays and all-inclusive pricing. We serve {goldenTrianglePlans.length}+ Golden Triangle packages rated 4.9/5 by 400+ verified Google reviewers.
+                        <strong className="text-gray-900">Golden Triangle tours by Guide India Tours</strong> cover India&apos;s three most famous cities — Delhi, Agra, and Jaipur — in 4 to 10 days with private transportation and licensed guides. The circuit starts in Delhi (Red Fort, India Gate, Qutub Minar), continues to Agra (Taj Mahal sunrise, Agra Fort, Fatehpur Sikri), and ends in Jaipur (Amber Fort, City Palace, Hawa Mahal), with luxury hotel stays and all-inclusive pricing. We serve {goldenTrianglePlans.length}+ Golden Triangle packages rated {siteConfig.rating.value}/5 by {ratingCountDisplay} verified Google reviewers.
                     </p>
                 </div>
             </section>

@@ -1,8 +1,9 @@
+import { siteConfig, ratingCountDisplay } from "@/lib/siteConfig";
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'About Guide India Tours | Our Story, Mission & Expert Team',
-    description: 'Learn about Guide India Tours — India\'s trusted Golden Triangle specialist since 2004. Meet our government-approved guides, discover our mission, and see why 400+ travelers rate us 4.9/5.',
+    description: `Learn about Guide India Tours — India's trusted Golden Triangle specialist since 2004. Meet our government-approved guides, discover our mission, and see why ${ratingCountDisplay} travelers rate us ${siteConfig.rating.value}/5.`,
     alternates: {
         canonical: 'https://www.guideindiatours.com/about',
         languages: {
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'About Guide India Tours | Expert Golden Triangle Specialists',
-        description: 'Agra-based private tour operator since 2004. Government-approved guides, rated 4.9/5 by 400+ travelers on Google. Meet the team.',
+        description: `Agra-based private tour operator since 2004. Government-approved guides, rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google. Meet the team.`,
         url: 'https://www.guideindiatours.com/about',
         siteName: 'Guide India Tours',
         type: 'website',
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'About Guide India Tours | Expert Team & Mission',
-        description: 'Agra-based private tour operator since 2004, with government-approved guides. Rated 4.9/5 by 400+ travelers on Google.',
+        description: `Agra-based private tour operator since 2004, with government-approved guides. Rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google.`,
     },
 };
 
