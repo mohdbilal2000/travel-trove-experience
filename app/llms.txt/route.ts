@@ -6,6 +6,7 @@ import { NextResponse } from 'next/server';
 import { siteConfig, addressOneLine } from '@/lib/siteConfig';
 import { transportOptions } from '@/data/plannerOptions';
 import { servicesProvided } from '@/data/servicesProvided';
+import { guidePrices } from '@/data/guidePricing';
 
 const BASE_URL = 'https://www.guideindiatours.com';
 
@@ -54,7 +55,8 @@ Guide India Tours is a private tour operator based in Agra, Uttar Pradesh, India
 ## What We Offer
 - ${totalPlans} private tour plans, from same-day tours to multi-week routes
 - Destinations: ${destinations.join(', ')}
-- Guide only: a government-approved licensed guide for Agra, Delhi or Jaipur, booked by the day (${BASE_URL}/guide-booking)
+- Guide only: a government-approved licensed guide for Agra, Delhi or Jaipur, without a car or hotel. Starting prices: ${guidePrices.perMonument} for one monument, ${guidePrices.halfDay} for a half day, ${guidePrices.fullDay} for a full day; monument tickets are separate (${BASE_URL}/guide-booking)
+- Guide pages by city: ${BASE_URL}/agra-tour-guide, ${BASE_URL}/delhi-tour-guide, ${BASE_URL}/jaipur-tour-guide
 - Guide languages: ${siteConfig.languages.join(', ')}; on request: ${siteConfig.languagesOnRequest.join(', ')}
 - Vehicles by group size, all private and air-conditioned: ${transportOptions.map((t) => `${t.label} (${t.desc.replace(' · ', ', ')})`).join('; ')}
 - Prices: each plan page shows a "from" price in US dollars per adult (twin-share, standard hotel tier); the lowest is USD ${lowestPrice}. The final price is a written quote in the guest's own currency that lists what is and is not included.
@@ -86,6 +88,9 @@ ${allPlans.slice(0, 10).map(p => `- ${p.title} (${p.duration}) → ${BASE_URL}/p
 - Jaipur Tours: ${BASE_URL}/jaipur-tours
 - Golden Triangle: ${BASE_URL}/golden-triangle-tours
 - All Tour Plans: ${BASE_URL}/plans
+- Private guided tours of India (Delhi, Agra, Jaipur and Rajasthan, from one day to multi-week routes): ${BASE_URL}/private-guided-tours-india
+- Golden Triangle tour cost, plan by plan (length, what is included and the starting price): ${BASE_URL}/golden-triangle-tour-cost
+- Private tour or group tour, compared: ${BASE_URL}/private-vs-group-tour
 - Same Day Agra Tour from Delhi: ${BASE_URL}/same-day-agra-tour-from-delhi
 - Last Minute Golden Triangle Tour: ${BASE_URL}/last-minute-golden-triangle-tour
 - Golden Triangle Photography Tour (6 days, photography guide and workshops): ${BASE_URL}/golden-triangle-photography-tour

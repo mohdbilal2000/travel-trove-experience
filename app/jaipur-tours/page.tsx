@@ -12,6 +12,7 @@ import {
     Users, Check, ChevronRight
 } from 'lucide-react';
 import { fromPrice } from '@/lib/planPrice';
+import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 
 export const metadata: Metadata = {
     title: 'Jaipur Tours | Pink City Private Guided Tours & Rajasthan Trips | Guide India Tours',
@@ -101,7 +102,7 @@ export default function JaipurToursPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
 
             {/* Hero */}
-            <section className="relative h-[55vh] sm:h-[60vh] md:h-[75vh] overflow-hidden bg-black">
+            <section className="relative overflow-hidden bg-black">
                 <Image
                     src="/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg"
                     alt="Hawa Mahal Palace of Winds - Private Jaipur Tours"
@@ -111,7 +112,7 @@ export default function JaipurToursPage() {
                     sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
-                <div className="absolute inset-0 flex items-end">
+                <div className="relative flex items-end min-h-[55vh] sm:min-h-[60vh] md:min-h-[75vh] pt-28 md:pt-36">
                     <div className="container mx-auto px-4 pb-16 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Jaipur Tours' }]} className="mb-6 text-white/80" />
@@ -124,9 +125,9 @@ export default function JaipurToursPage() {
                             <p className="text-xl text-white/80 font-light max-w-2xl mb-8">
                                 Step into the Pink City&apos;s royal heritage. Explore magnificent forts, ornate palaces, and vibrant bazaars with expert Rajasthan guides.
                             </p>
-                            <div className="flex items-center gap-6 text-white/70 text-sm">
-                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> 4.9/5 Rating</span>
-                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> 400+ Happy Travelers</span>
+                            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-white/70 text-sm">
+                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> {siteConfig.rating.value}/5 on Google</span>
+                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> {ratingCountDisplay} reviews</span>
                                 <span className="flex items-center gap-2"><Calendar className="w-4 h-4" /> Best: Oct-Mar</span>
                             </div>
                         </div>

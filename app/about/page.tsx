@@ -32,7 +32,7 @@ const guideNetworkStats = [
     {
         icon: Award,
         title: "Civic Honor",
-        description: "Ministry of Tourism certified & background verified."
+        description: "Licensed tourist guides, approved by the government."
     },
     {
         icon: Globe,

@@ -1062,7 +1062,7 @@ If you can, take **five days**. Four is enough to see everything; the fifth is w
     keyTakeaways: [
       "Violent crime against tourists is rare; the common problems are touts, fake guides and inflated prices.",
       "Ignore anyone who tells you a monument is closed, your hotel has burned down, or the ticket office has moved — all classic scams.",
-      "Use only government-licensed guides (they carry a Ministry of Tourism ID) and pre-booked or app-based transport.",
+      "Use only government-approved guides (ask to see the identity card) and pre-booked or app-based transport.",
       "Solo women travel the circuit constantly; a private car and guide means never negotiating a taxi or navigating alone after dark.",
       "Delhi Metro has a women-only coach, and every major monument has a tourist police post.",
     ],
@@ -1077,7 +1077,7 @@ Physical crime against tourists in Delhi, Agra and Jaipur is rare. What you will
 - **"The Taj Mahal is closed today."** It is closed on Fridays and no other day. Anyone telling you otherwise wants to take you somewhere else. Check the [official opening hours](/taj-mahal-opening-hours).
 - **"Your hotel has closed / burned down."** A taxi-stand classic in Delhi. Your hotel is fine; call it if in doubt.
 - **The fake ticket office.** Buy monument tickets only at the official gate counters or the [ASI online portal](/taj-mahal-tickets).
-- **The unlicensed "guide".** Licensed guides carry a photo ID issued by the Ministry of Tourism or the state tourism department. Ask to see it.
+- **The unlicensed "guide".** The official Taj Mahal website advises visitors to hire approved guides "who exhibit their identity cards". Ask to see the card, and read [how to check a guide's license](/blog/licensed-tourist-guide-india-how-to-verify).
 - **The shop detour.** Commission stops disguised as "handicraft demonstrations". A reputable operator never routes you through them; it is one of the reasons we run our own tours with our own drivers.
 - **Overcharging in autos and taxis.** Use Uber or Ola, or agree the fare before you get in.
 

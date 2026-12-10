@@ -1,7 +1,7 @@
 # Fact base: the only source of claims for marketing drafts
 
 Rule: if a claim is not here or in a data file named here, do not write it. Prices are never
-typed from memory: read `data/plans/*.ts` (plan price) or `app/guide-booking/page.tsx` (guide
+typed from memory: read `data/plans/*.ts` (plan price) or `data/guidePricing.ts` (guide
 prices). Update this file when the owner confirms or corrects something.
 
 Last reviewed: 2026-11-27

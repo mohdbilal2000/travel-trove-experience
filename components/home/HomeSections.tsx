@@ -151,7 +151,7 @@ const tiers = [
         title: "Guide + Cab",
         blurb: "Complete private sightseeing package",
         points: ["Everything in Guide Only", "Private luxury AC vehicle", "Fuel, parking & driver allowance"],
-        cta: { label: "Get a Quote", href: "/contact" },
+        cta: { label: "See Private Tours", href: "/private-guided-tours-india" },
         icon: BadgeCheck,
         popular: true,
     },

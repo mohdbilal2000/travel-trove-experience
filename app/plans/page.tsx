@@ -271,7 +271,7 @@ export default async function PlansPage({ searchParams }: PageProps) {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
                             <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
                                 <h4 className="font-bold text-gray-900 mb-2">Expert Local Guides</h4>
-                                <p className="text-sm">Licensed by the Ministry of Tourism, our guides provide deep historical context you won't find in guidebooks.</p>
+                                <p className="text-sm">Government-approved licensed guides who make every monument meaningful, interesting and enjoyable.</p>
                             </div>
                             <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
                                 <h4 className="font-bold text-gray-900 mb-2">Bespoke Logistics</h4>
