@@ -54,6 +54,8 @@ const routeOk = (path) => {
   if (seg === "plans" && rest) return planIds.has(rest);
   return existsSync(join("app", seg)) || landing.includes(`"${seg}"`) || landing.includes(`'${seg}'`);
 };
+// Largest measured Delhi to Taj Mahal distance (the airport start), read from the route data file.
+const airportKm = Math.max(...[...read("data/delhiAgraRoute.ts").matchAll(/expresswayKm:\s*(\d+)/g)].map((m) => Number(m[1])));
 const weekly = [];
 function checkBlog(file, fmText, body) {
   const meta = {};
@@ -126,6 +128,10 @@ for (const file of files) {
   if (/since\s+2007/i.test(body)) report(file, "ERROR", `"since 2007": the site says 2004`);
   if (/31\/84A/.test(body)) report(file, "ERROR", `old address "31/84A": use 31A/110, Shamsabad Road`);
   if (/15,000/.test(body)) report(file, "WARN", `"15,000" is an unverified figure (see facts.md)`);
+  // Delhi to Agra by road: the figures live in data/delhiAgraRoute.ts
+  if (/\b145\s*miles\b/i.test(body)) report(file, "ERROR", `"145 miles" for Delhi to Agra is not a measured figure (see "Delhi to Agra by road" in facts.md)`);
+  for (const m of body.matchAll(new RegExp(`[^.\\n]*\\b${airportKm}\\s*km\\b[^.\\n]*`, "gi"))) if (/delhi/i.test(m[0]) && !/airport/i.test(m[0])) report(file, "ERROR", `"${airportKm} km" is the distance from Delhi airport, not from Delhi (see "Delhi to Agra by road" in facts.md)`);
+  if (/\bfastest\s+(scheduled\s+)?train\b/i.test(body)) report(file, "ERROR", `"fastest train" has no official source (see "Delhi to Agra by road" in facts.md)`);
   // Taj Friday
   if (/taj mahal[^.]{0,80}\bopen\b[^.]{0,40}friday/i.test(body) && !/closed/i.test(body)) report(file, "ERROR", `says the Taj Mahal is open on Friday: it is closed every Friday`);
   // community drafts need a disclosure line

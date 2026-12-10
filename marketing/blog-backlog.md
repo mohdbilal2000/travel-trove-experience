@@ -7,7 +7,7 @@ Mark an idea `done: <slug>` when published. Add new ideas at the bottom; never r
 Format: `- [ ] audience | working title | the question it answers | what makes it better than what exists`
 
 - [x] US | Taj Mahal in winter fog | will fog ruin my trip | honest planning, sourced reports (done: taj-mahal-winter-fog-what-to-expect)
-- [ ] US | Delhi to Agra: train, road or private tour, door to door | how do I really get there | time of day, station-to-gate reality, sourced timetables (Search Console, 10 Dec 2026: 208 impressions for train/car/bus queries, no dedicated page)
+- [x] US | Delhi to Agra: train, road or private tour, door to door | how do I really get there | time of day, station-to-gate reality, sourced timetables (Search Console, 10 Dec 2026: 208 impressions for train/car/bus queries, no dedicated page) (done for now: /blog/delhi-to-agra-distance-and-travel-time was rewritten on 10 Dec 2026 from data/delhiAgraRoute.ts; write a new post only when today's rail timetable can be read from an official source)
 - [x] US | Jet lag and a first Taj morning: how to schedule day one | should I do the Taj the day I land | sleep science from public health sources plus our route logic (done: jet-lag-india-first-day-taj-mahal-plan)
 - [ ] US | India e-Visa for American travellers: what to check on the official portal | how do I get a visa | link the official portal, no fees from memory
 - [ ] US | Packing for India as an American: what actually matters | what to bring | official health/travel advisories (CDC, State Dept)
@@ -27,7 +27,7 @@ Format: `- [ ] audience | working title | the question it answers | what makes i
 - [ ] ALL | How a private tour quote is built, line by line | why do quotes differ | our payment/cancellation policy, no prices outside data
 - [x] ALL | Heat, monsoon and smog: month-by-month honest guide | when to go | IMD/air-quality sources (done, air quality only: delhi-agra-air-quality-guide-for-us-travelers; heat and monsoon are a separate idea below)
 - [ ] ALL | Heat and monsoon in Delhi, Agra and Jaipur, month by month | when is it too hot or too wet | IMD climate normals only, no promises about a given week
-- [ ] ALL | Buying Taj Mahal tickets on the official portal, step by step | how do I book the ticket online myself | Search Console, 10 Dec 2026: 309 impressions at average position 49, no dedicated page; walk through the official ASI portal as it is on the day of writing, no fees from memory
-- [ ] ALL | Yamuna Expressway from Delhi to Agra: distance, tolls and stops | what is the drive like | Search Console, 10 Dec 2026: 188 impressions; toll and speed-limit figures from the expressway authority only
+- [x] ALL | Buying Taj Mahal tickets on the official portal, step by step | how do I book the ticket online myself | Search Console, 10 Dec 2026: 309 impressions at average position 49, no dedicated page; walk through the official ASI portal as it is on the day of writing, no fees from memory (done as a page, not a post: /taj-mahal-online-ticket-booking)
+- [x] ALL | Yamuna Expressway from Delhi to Agra: distance, tolls and stops | what is the drive like | Search Console, 10 Dec 2026: 188 impressions; toll and speed-limit figures from the expressway authority only (done as a page, not a post: /delhi-to-agra-by-road)
 - [ ] ALL | How many days do you need in Agra | one day, two or three | Search Console, 10 Dec 2026: 28 impressions; built from our plans' routes and the monuments' official opening days
-- [ ] ALL | Is the Taj Mahal open today or tomorrow | can I go on this date | Search Console, 10 Dec 2026: 131 impressions; point to the hours page, Friday closure and the official notices
+- [x] ALL | Is the Taj Mahal open today or tomorrow | can I go on this date | Search Console, 10 Dec 2026: 131 impressions; point to the hours page, Friday closure and the official notices (done on the hours page: /taj-mahal-opening-hours shows today, tomorrow and any date)

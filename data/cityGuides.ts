@@ -1,4 +1,5 @@
 import type { GuideCity } from "@/data/guidePricing";
+import { centralKm, driveTime } from "@/data/delhiAgraRoute";
 
 /**
  * Copy for the three city guide pages: /agra-tour-guide, /delhi-tour-guide, /jaipur-tour-guide.
@@ -79,7 +80,7 @@ export const cityGuides: Record<GuideCity["key"], CityGuide> = {
         toursFromLabel: "a same-day tour",
         tourPlanIds: [1001, 1004],
         notes: [
-            { text: "Continuing to Agra? Delhi to Agra is about 230 km, 3.5 to 4 hours by private car.", href: "/same-day-agra-tour-from-delhi", linkLabel: "Same-day Agra tour from Delhi" },
+            { text: `Continuing to Agra? It is about ${centralKm} km from central Delhi by the Yamuna Expressway, ${driveTime} by private car.`, href: "/same-day-agra-tour-from-delhi", linkLabel: "Same-day Agra tour from Delhi" },
             { text: "Seeing Delhi, Agra and Jaipur together puts the guide, the car and the hotels in one written quote.", href: "/golden-triangle-tours", linkLabel: "Golden Triangle tours" },
         ],
         crossLinks: [

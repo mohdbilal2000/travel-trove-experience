@@ -1,4 +1,20 @@
 import { generatedBlogPosts } from "./generatedBlogPosts";
+import {
+  ROUTE_CHECKED,
+  ROUTE_CHECKED_LABEL,
+  airportKm,
+  centralKm,
+  driveTime,
+  expressway,
+  fatehpurSikriKm,
+  jaipurKm,
+  officialDriveTime,
+  officialKm,
+  roundTripDriveTime,
+  routeSources,
+  toMiles,
+  tollPlazaNames,
+} from "./delhiAgraRoute";
 
 export interface BlogPost {
   id: number;
@@ -924,58 +940,65 @@ Our **Photography-Focused Tours** are led by professional photographers who know
     id: 9,
     slug: "delhi-to-agra-distance-and-travel-time",
     title: "Delhi to Agra: Distance, Drive Time and the Best Way to Travel",
-    excerpt: "Agra is about 230 km from Delhi. Here is exactly how long the drive takes on the Yamuna Expressway, how the Gatimaan Express compares, and which option makes sense for a Taj Mahal sunrise.",
+    excerpt: `Agra is about ${centralKm} km from central Delhi by the Yamuna Expressway, ${driveTime} by car. How the train, bus and flight compare, and what suits a Taj sunrise.`,
     faqQuestion: "How far is Agra from Delhi, and how long does it take?",
-    quickAnswer: "Agra is roughly 230 km (145 miles) south of Delhi. By private car on the Yamuna Expressway the journey takes 3.5–4 hours door to door; by train, the Gatimaan Express runs Hazrat Nizamuddin (08:10) to Agra Cantt (09:50) in about 1 hour 40 minutes. There is no practical flight for this route.",
+    quickAnswer: `Agra is about ${centralKm} km (${toMiles(centralKm)} miles) from central Delhi by the Yamuna Expressway, and about ${airportKm} km from Delhi airport, measured to the Taj Mahal on OpenStreetMap road data. By private car we plan on ${driveTime} door to door. By train, the Gatimaan Express was timetabled at 1 hour 40 minutes from Hazrat Nizamuddin to Agra Cantt when it launched in 2016.`,
     keyTakeaways: [
-      "Road: ~230 km, 3.5–4 hours by private car via the Yamuna Expressway; allow extra time leaving Delhi in the morning rush.",
-      "Train: Gatimaan Express 12050 is the fastest, about 1h 40m; Shatabdi and Vande Bharat services also cover the route.",
-      "For a Taj Mahal sunrise you either leave Delhi by car around 02:30 or stay overnight in Agra — no morning train arrives early enough.",
-      "A same-day Delhi–Agra–Delhi tour is realistic by car; it is a long day (14–16 hours) but very common.",
+      `Road: about ${centralKm} km from central Delhi and about ${airportKm} km from the airport by the Yamuna Expressway. We plan on ${driveTime} by private car.`,
+      "Train: the Gatimaan Express, timetabled at 1 hour 40 minutes at launch, six days a week and not on Fridays. Check today's times on IRCTC or by calling 139.",
+      "For a Taj Mahal sunrise you either leave Delhi by car in the middle of the night or stay overnight in Agra. The Gatimaan's launch timetable reached Agra at 09:50.",
+      `A same-day Delhi to Agra and back trip by car is realistic. It is a long day, with about ${roundTripDriveTime} of it on the road.`,
     ],
-    content: `Delhi to Agra is the most traveled leg of the Golden Triangle, and the question we hear most from guests planning it is simple: how far is it, and what is the best way to get there? Here is the honest answer from guides who make the trip every week.
+    content: `Delhi to Agra is the first leg of most Golden Triangle trips, and two questions come before any other: how far is it, and how should you travel? We measured the road and read the official pages on ${ROUTE_CHECKED_LABEL}. Here is what they say.
 
 ## The distance
 
-Agra sits about **230 km (145 miles)** south-east of Delhi in the state of Uttar Pradesh. The straight-line distance is shorter, but the number that matters is the road distance from your Delhi hotel to the Taj Mahal, which is usually 220–240 km depending on where in Delhi you start.
+By the Yamuna Expressway, Agra is about **${centralKm} km (${toMiles(centralKm)} miles)** from central Delhi and about **${airportKm} km (${toMiles(airportKm)} miles)** from Delhi airport. Both figures are measured to the Taj Mahal on OpenStreetMap road data. The old highway through Mathura is roughly 10 km shorter from central Delhi.
+
+The [official Taj Mahal website](${routeSources.tajRoadDistances}) lists "Delhi - ${officialKm.delhi} km", a city-to-city figure that matches the old highway. The number that matters for your day is the one from your own hotel, and our [Delhi to Agra by road guide](/delhi-to-agra-by-road) gives it from five starting points.
 
 ## Option 1: Private car on the Yamuna Expressway
 
-The Yamuna Expressway is a six-lane, access-controlled toll road that runs from Greater Noida almost to Agra. Once you are on it the drive is smooth and fast; the slow parts are getting out of Delhi and the final stretch into Agra.
+The [Yamuna Expressway](${routeSources.expressway}) is a ${expressway.lanes}-lane toll road, ${expressway.km} km long, from ${expressway.start} to ${expressway.end}. It opened on ${expressway.opened}. The speed limit for cars is ${expressway.lightVehicleLimitKmh} km/h, and the toll plazas are at ${tollPlazaNames}. The slower parts of the trip are leaving Delhi and the last stretch into Agra.
 
-- **Time:** 3.5–4 hours door to door in normal conditions
-- **Best departure:** before 07:00 to beat Delhi traffic, or around 02:30 if you want to be at the Taj Mahal gate for sunrise
-- **Stops:** clean rest areas with cafés roughly every 40–50 km
-- **Winter note:** dense fog in December and January can slow the expressway considerably in the early hours
+- **Time:** we plan on ${driveTime} door to door. The [Agra district administration](${routeSources.agraHowToReach}) puts the drive at "${officialDriveTime}".
+- **For sunrise:** the pickup is in the middle of the night, because the Taj Mahal opens 30 minutes before sunrise.
+- **Winter:** December and January mornings can be foggy, so allow more time. More in [what winter fog means for a Taj Mahal visit](/blog/taj-mahal-winter-fog-what-to-expect).
 
-A private car is the option most of our guests choose because it gives you the flexibility to stop at Sikandra (Akbar's tomb) on the way in, add Fatehpur Sikri, or leave Agra whenever you are ready rather than at a fixed train time.
+A private car is door to door and leaves when you are ready. You can add Fatehpur Sikri, about ${fatehpurSikriKm} km beyond Agra, and set your own time to leave instead of working to a train timetable.
 
 ## Option 2: Train
 
-Several daily trains connect Delhi and Agra. The one to know is the **Gatimaan Express (12050)**, India's fastest scheduled train on this route:
+The train to know is the **Gatimaan Express (12050)**. The Ministry of Railways launched it in April 2016 as "India's first semi high-speed train", with a top speed of 160 km/h. Its [launch timetable](${routeSources.gatimaanTimes}):
 
-- Departs **Hazrat Nizamuddin (NZM)** at **08:10**
-- Arrives **Agra Cantt** at **09:50** — about 1 hour 40 minutes
-- Returns from Agra Cantt in the evening
+- Departs **Hazrat Nizamuddin** at **08:10**
+- Arrives **Agra Cantt** at **09:50**, which is 1 hour 40 minutes
+- Returns from Agra Cantt at 17:50 and reaches Hazrat Nizamuddin at 19:30
+- Six days a week, and **not on Fridays**
 
-Shatabdi and Vande Bharat services also run the route and take roughly two hours. Trains are comfortable and punctual, but note three practical points: Hazrat Nizamuddin is not central Delhi (allow 45–60 minutes to reach it in the morning), the earliest arrival is mid-morning so a sunrise visit is impossible by train, and you will still need a car and driver in Agra to move between the Taj Mahal, Agra Fort and Itimad-ud-Daulah.
+We could not open the railway timetable to confirm today's times, so check IRCTC or call 139 before you plan around them. Three practical points: Hazrat Nizamuddin is a separate station from New Delhi Railway Station, an arrival at 09:50 is hours after sunrise, and you still need a car in Agra to move between the Taj Mahal, Agra Fort and Itimad-ud-Daulah.
 
-Many of our guests combine the two: train down in the morning, our driver and guide waiting at Agra Cantt, then a private car onward to Jaipur or back to Delhi in the evening.
+## Option 3: Bus
 
-## Option 3: Flying
+The Agra district administration lists two interstate bus terminals: Idgah Bus Stand, 8 km from the Taj Mahal, and ISBT, 12 km from it, with daily buses between Agra and Delhi. We could not open the state bus operator's site to confirm timings or fares, so we do not print any. A bus is not door to door, and you need transport at both ends.
 
-Agra's airport has very limited commercial service and no useful Delhi connection, so flying is not a realistic option for this leg. By the time you have reached Delhi airport and cleared security, the car is already halfway there.
+## Option 4: Flying
+
+The district administration describes Agra's airport as "a seasonal commercial airport", with a flight from Delhi of less than an hour. That page was last updated in 2019 and airline schedules change, so confirm that a flight runs on your date before you count on it. Add the time to reach Delhi airport and check in before you compare it with the drive.
 
 ## Which should you choose?
 
-- **Want sunrise at the Taj Mahal?** Stay overnight in Agra, or leave Delhi by car around 02:30. See our [Taj Mahal sunrise guide](/taj-mahal-sunrise-guide).
-- **Only have one day?** A same-day Agra tour by car (leave Delhi 06:00, back by 21:00) is the classic choice.
-- **Prefer to skip the drive?** Take the Gatimaan Express and let us meet you at the station with a car and guide.
-- **Continuing to Jaipur?** Go by car — Agra to Jaipur is another 240 km (4–5 hours) via Fatehpur Sikri, and there is no fast direct train.
+- **Want sunrise at the Taj Mahal?** Stay overnight in Agra, or leave Delhi by car in the middle of the night. See our [Taj Mahal sunrise guide](/taj-mahal-sunrise-guide).
+- **Only have one day?** A same-day Agra tour by car is the usual choice. It is a long day, with about ${roundTripDriveTime} of it on the road.
+- **Prefer the train?** Check that it runs on your date. We also list a [Same Day Agra Tour by Train](/plans/126), with the train tickets, a car in Agra and a guide included.
+- **Continuing to Jaipur?** Go by car. Agra to Jaipur is about ${jaipurKm} km by road, and Fatehpur Sikri is a short detour on the way.
 
-Remember that the Taj Mahal is [closed every Friday](/taj-mahal-opening-hours), so plan your Agra day around it whichever way you travel.
+Remember that the Taj Mahal is [closed every Friday](/taj-mahal-opening-hours), so plan your Agra day around it whichever way you travel. If you are buying the ticket yourself, see [how to book the official e-ticket online](/taj-mahal-online-ticket-booking).
 
-If you would rather leave the driving to us, our [same day Agra tour from Delhi](/same-day-agra-tour-from-delhi) is a private car, an English-speaking guide and the monument entrance fees, and the [Taj Mahal sunrise tour](/taj-mahal-sunrise-tour) starts in the middle of the night so you reach the gates as they open.`,
+If you would rather leave the driving to us, our [same day Agra tour from Delhi](/same-day-agra-tour-from-delhi) is a private car, an English-speaking guide and the monument entrance fees, and the [Taj Mahal sunrise tour](/taj-mahal-sunrise-tour) starts in the middle of the night so you reach Agra in time for sunrise.
+
+Sources, read on ${ROUTE_CHECKED_LABEL}: the [Yamuna Expressway authority](${routeSources.expressway}), the [official Taj Mahal website](${routeSources.tajRoadDistances}), the [Agra district administration](${routeSources.agraHowToReach}) and the [Ministry of Railways release of April 2016](${routeSources.gatimaanTimes}). Road distances are measured on map data from OpenStreetMap contributors.`,
+    updatedDate: ROUTE_CHECKED,
     author: "Avneesh Dixit",
     publishedDate: "2026-09-11",
     image: "/images/agra/getty-images-WQ6WY27_uhQ-unsplash.jpg",
@@ -992,7 +1015,7 @@ If you would rather leave the driving to us, our [same day Agra tour from Delhi]
     faqQuestion: "How many days do you need for the Golden Triangle?",
     quickAnswer: "Plan a minimum of four days for the Golden Triangle. That covers Delhi, a Taj Mahal visit in Agra and the main sights of Jaipur without rushing between cities. Five to seven days lets you add a Taj sunrise, Fatehpur Sikri and a slower pace; anything under four days means cutting sights or spending most of the trip in the car.",
     keyTakeaways: [
-      "The three cities form a triangle of roughly 230–270 km per side, so every city change is a half day of driving.",
+      `The three cities form a triangle of roughly ${centralKm} to 270 km per side, so every city change is a half day of driving.`,
       "4 days: the classic circuit — Delhi (1), Agra (1), Jaipur (1), plus a transit day.",
       "5–6 days: adds a second Delhi day or a relaxed Agra sunrise and Fatehpur Sikri.",
       "7+ days: room for Ranthambore tigers, Udaipur or Varanasi as an extension.",
@@ -1002,10 +1025,10 @@ If you would rather leave the driving to us, our [same day Agra tour from Delhi]
 
 ## The geography that decides it
 
-Delhi, Agra and Jaipur form a rough triangle with sides of 230–270 km:
+Delhi, Agra and Jaipur form a rough triangle with sides of ${centralKm} to 270 km:
 
-- **Delhi to Agra:** ~230 km, 3.5–4 hours by car
-- **Agra to Jaipur:** ~240 km, 4–5 hours by car, via Fatehpur Sikri
+- **Delhi to Agra:** about ${centralKm} km from central Delhi by the Yamuna Expressway, ${driveTime} by car
+- **Agra to Jaipur:** about ${jaipurKm} km, 4–5 hours by car, with Fatehpur Sikri a short detour on the way
 - **Jaipur to Delhi:** ~270 km, 5–5.5 hours by car
 
 Every change of city is therefore half a day on the road. That is the constraint that shapes every itinerary below.
@@ -1364,7 +1387,7 @@ Autos are everywhere and fine for short hops such as Agra Fort to the Baby Taj. 
 
 ## Agra Cantt to the Taj Mahal
 
-Most trains from Delhi, including the [Gatimaan Express](/blog/delhi-to-agra-distance-and-travel-time), arrive at **Agra Cantt**, about 6–7 km from the Taj. A taxi or Uber takes 20–30 minutes; the prepaid taxi counter at the station is a reliable option if your phone data is not yet working. If you have booked a tour with us, your driver and guide meet you on the platform.
+Most trains from Delhi, including the [Gatimaan Express](/blog/delhi-to-agra-distance-and-travel-time), arrive at **Agra Cantt**, about 6–7 km from the Taj. A taxi or Uber takes 20–30 minutes; the prepaid taxi counter at the station is a reliable option if your phone data is not yet working. If your tour with us includes station transfers, your driver meets you at the station.
 
 ## The metro
 

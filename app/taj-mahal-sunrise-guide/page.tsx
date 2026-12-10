@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import PageHero from '@/components/shared/PageHero';
 import TajTourLinks from '@/components/shared/TajTourLinks';
 import { agraToday, clock12, monthSummaries } from '@/lib/tajHours';
+import { driveTime } from '@/data/delhiAgraRoute';
 
 export const metadata: Metadata = {
     title: 'Taj Mahal at Sunrise: Best Gate, Arrival Time and What to Bring',
@@ -25,7 +26,7 @@ const faqs = [
     { q: 'Why is sunrise the best time at the Taj Mahal?', a: 'Three reasons: the marble shifts color from soft pink to gold to white during the first hour of light, the crowds are a tiny fraction of the mid-day load, and the temperature is cool enough to walk the gardens in comfort. Photographers, especially, get their best shots in this window.' },
     { q: 'What time does the Taj Mahal open for sunrise?', a: 'The gates open 30 minutes before sunrise. By that rule it is about 6:35 AM in January and about 4:55 AM in June. Buy tickets online the night before so you can walk straight to the security line.' },
     { q: 'Which gate is best for sunrise?', a: 'The East gate. It is the closest to the high-end hotels on Taj East Gate Road, and it stays calm at sunrise because most tour groups concentrate at the West gate. Clearing security at East takes a fraction of the time.' },
-    { q: 'How do I get to Agra for sunrise from Delhi?', a: 'Either leave Delhi by private car around 02:30 and drive the Yamuna Expressway in 3.5–4 hours, or take the Gatimaan Express train from Hazrat Nizamuddin at 08:10 (this gets you to Agra mid-morning, too late for true sunrise — so for sunrise, a private car or overnight in Agra is essentially required).' },
+    { q: 'How do I get to Agra for sunrise from Delhi?', a: `Leave Delhi by private car in the middle of the night and drive the Yamuna Expressway, which we plan at ${driveTime}, or stay the night before in Agra. The Gatimaan Express does not work for sunrise: its launch timetable left Hazrat Nizamuddin at 08:10 and reached Agra Cantt at 09:50.` },
     { q: 'Should I stay overnight in Agra for sunrise?', a: 'Yes, if you want the easiest version. Overnight stays at the East-gate hotels (Oberoi Amarvilas, ITC Mughal, Trident) let you walk to the gate before the cars even arrive. It is the difference between a relaxed visit and a pre-dawn drive.' },
 ];
 
@@ -68,7 +69,7 @@ export default function SunriseGuide() {
                             <li><strong className="text-gray-900">Arrive:</strong> 30 minutes before sunrise</li>
                             <li><strong className="text-gray-900">Gate:</strong> East</li>
                             <li><strong className="text-gray-900">Tickets:</strong> Online the night before</li>
-                            <li><strong className="text-gray-900">From Delhi:</strong> Leave by 02:30 in a private car, or stay overnight in Agra</li>
+                            <li><strong className="text-gray-900">From Delhi:</strong> Leave in the middle of the night in a private car, or stay overnight in Agra</li>
                             <li><strong className="text-gray-900">Time inside:</strong> 90&ndash;120 minutes</li>
                         </ul>
                     </div>
@@ -98,7 +99,7 @@ export default function SunriseGuide() {
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Getting there from Delhi</h2>
-                        <p>The Gatimaan Express train (08:10 from Hazrat Nizamuddin) is fast and comfortable but lands you in Agra around 09:50 &mdash; too late for a true sunrise visit. To make sunrise, you either drive overnight (leave Delhi ~02:30, arrive Agra ~06:00) or stay the night before in Agra. We recommend the overnight option for anyone who values their sleep. See our <Link href="/delhi-to-agra-tour" className="text-maroon-600 underline">Delhi to Agra tour</Link> page for route details.</p>
+                        <p>The Gatimaan Express does not work for sunrise: its launch timetable left Hazrat Nizamuddin at 08:10 and reached Agra Cantt at 09:50. To make sunrise, you either drive through the night ({driveTime} by the Yamuna Expressway) or stay the night before in Agra, which is the easier of the two. See <Link href="/delhi-to-agra-by-road" className="text-maroon-600 underline">Delhi to Agra by road</Link> for the distance from your part of Delhi, and our <Link href="/delhi-to-agra-tour" className="text-maroon-600 underline">Delhi to Agra tour</Link> page for the options.</p>
                     </div>
 
                     <div>

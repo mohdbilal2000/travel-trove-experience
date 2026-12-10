@@ -301,7 +301,7 @@ export const delhiPlans: TravelPlan[] = [
       {
         day: 1,
         title: "Delhi & Agra in One Day",
-        description: "Early morning Delhi city tour covering Red Fort, Qutub Minar, and India Gate. Drive to Agra (3-4 hours). Visit the magnificent Taj Mahal. Explore Agra Fort. Enjoy traditional lunch. Return to Delhi in the evening with drop-off at your location.",
+        description: "Early morning Delhi city tour covering Red Fort, Qutub Minar, and India Gate. Drive to Agra (3.5 to 4 hours). Visit the magnificent Taj Mahal. Explore Agra Fort. Enjoy traditional lunch. Return to Delhi in the evening with drop-off at your location.",
         accommodation: "Not included (same day tour)",
         meals: "Breakfast, Traditional lunch"
       }
@@ -337,7 +337,7 @@ export const delhiPlans: TravelPlan[] = [
       {
         day: 1,
         title: "Delhi Tour & Drive to Agra",
-        description: "Full day Delhi tour covering Red Fort, Jama Masjid, Qutub Minar, Humayun's Tomb, India Gate, and Lotus Temple. After lunch, drive to Agra (3-4 hours). Check into hotel. Evening at leisure.",
+        description: "Full day Delhi tour covering Red Fort, Jama Masjid, Qutub Minar, Humayun's Tomb, India Gate, and Lotus Temple. After lunch, drive to Agra (3.5 to 4 hours). Check into hotel. Evening at leisure.",
         accommodation: "3-star hotel in Agra",
         meals: "Breakfast, Lunch"
       },

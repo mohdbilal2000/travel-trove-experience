@@ -52,7 +52,7 @@ const tripSchema = {
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', speakable: { '@type': 'SpeakableSpecification', cssSelector: ['main h2', 'main details'] }, mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 
 const stops = [
-    { name: 'Fatehpur Sikri', distance: '35 km from Agra', what: 'UNESCO-listed abandoned Mughal capital. Red sandstone, mostly intact, fascinating. Allow 2 hours.' },
+    { name: 'Fatehpur Sikri', distance: 'about 40 km from Agra', what: 'UNESCO-listed abandoned Mughal capital. Red sandstone, mostly intact, fascinating. Allow 2 hours.' },
     { name: 'Bharatpur (Keoladeo Bird Sanctuary)', distance: '55 km from Agra', what: 'UNESCO bird sanctuary, world-class for winter migrations. Worth a stop October–February if you have time.' },
     { name: 'Abhaneri Stepwell (Chand Baori)', distance: '95 km from Jaipur (detour)', what: 'One of the deepest and most ornate stepwells in India. A short detour off the Jaipur side of the route.' },
 ];

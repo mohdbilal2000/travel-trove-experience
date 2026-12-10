@@ -168,6 +168,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.85,
         },
         {
+            url: `${BASE_URL}/taj-mahal-online-ticket-booking`,
+            lastModified: now,
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
             url: `${BASE_URL}/taj-mahal-opening-hours`,
             lastModified: now,
             changeFrequency: 'monthly',
@@ -203,6 +209,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: now,
             changeFrequency: 'weekly',
             priority: 0.9,
+        },
+        {
+            url: `${BASE_URL}/delhi-to-agra-by-road`,
+            lastModified: now,
+            changeFrequency: 'monthly',
+            priority: 0.8,
         },
         {
             url: `${BASE_URL}/jaipur-to-agra-tour`,

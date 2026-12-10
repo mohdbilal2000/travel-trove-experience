@@ -42,7 +42,7 @@ export const agraPlans: TravelPlan[] = [
     faqs: [
       {
         question: "What time does the tour start?",
-        answer: "The tour starts very early (around 4:00-5:00 AM) to ensure you reach Agra in time for sunrise at the Taj Mahal. Pickup time depends on your location in Delhi NCR."
+        answer: "Pickup is in the middle of the night so that you reach Agra in time for sunrise at the Taj Mahal. The exact time depends on the date and on your location in Delhi NCR, and is confirmed when you book."
       },
       {
         question: "Can I be picked up from anywhere in Delhi NCR?",
@@ -98,7 +98,7 @@ export const agraPlans: TravelPlan[] = [
     faqs: [
       {
         question: "What time does the tour start?",
-        answer: "The tour starts very early (around 4:00-5:00 AM) to ensure you reach Agra in time for sunrise at the Taj Mahal. Pickup time depends on your location in Delhi NCR."
+        answer: "Pickup is in the middle of the night so that you reach Agra in time for sunrise at the Taj Mahal. The exact time depends on the date and on your location in Delhi NCR, and is confirmed when you book."
       },
       {
         question: "Can I be picked up from anywhere in Delhi NCR?",
@@ -207,7 +207,7 @@ export const agraPlans: TravelPlan[] = [
     faqs: [
       {
         question: "What time does the tour start?",
-        answer: "The tour typically starts at 6:00 AM from Delhi to reach Agra by 9:00 AM for the best Taj Mahal experience."
+        answer: "The tour typically starts at 6:00 AM from Delhi and reaches Agra mid-morning, after a drive of about 3.5 to 4 hours."
       },
       {
         question: "Is the Taj Mahal open on Fridays?",
