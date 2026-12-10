@@ -47,8 +47,8 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "is-it-safe",
                 question: "Is the Golden Triangle safe for tourists and solo female travelers?",
-                answer: "Yes. Delhi, Agra and Jaipur are India's most visited tourist circuit and are well policed, with dedicated tourist police at major monuments. The common issues are touts and small scams rather than violent crime; a private tour with a licensed guide and your own driver removes almost all of them.",
-                guide: { href: "/blog/is-the-golden-triangle-safe-for-tourists", label: "Is the Golden Triangle safe? Scams to know and how a private tour helps" },
+                answer: "No tour company can promise safety, and we do not. The US State Department rates India Level 2, \"Exercise increased caution\", because of crime and terrorism, and says violent crimes, including sexual assault, happen at tourist sites. The UK and Canada advise against travel to Jammu and Kashmir and the strip within 10 km of the Pakistan border, and against non-essential travel to Manipur; neither names Delhi, Agra or Jaipur as an area to avoid, though Canada asks women to be particularly vigilant in Delhi. We read these advisories on 10 December 2026; read your own government's before you book.",
+                guide: { href: "/blog/is-the-golden-triangle-safe-for-tourists", label: "Safety in Delhi, Agra and Jaipur: what the US, UK and Canadian advisories say" },
             },
             {
                 id: "india-visa",
@@ -170,7 +170,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "languages",
                 question: "What languages do your guides speak?",
-                answer: "English and Hindi as standard, with German, French, Italian and Spanish-speaking guides available on request and other languages by prior arrangement. Tell us your preferred language when you enquire, as language-specific guides book up early in peak season.",
+                answer: "English, French, German, Spanish, Italian and Russian, as well as Hindi. Japanese, Chinese, Portuguese, Korean and Malay are on request. Tell us your preferred language when you enquire, so we can confirm a guide for your dates.",
             },
             {
                 id: "local-vs-escort",
@@ -187,8 +187,8 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "solo-female",
                 question: "Is a private tour safe for solo female travelers?",
-                answer: "Yes. On a private tour you are accompanied by a government-authorized guide and a professional chauffeur in your own vehicle at all times, which removes the situations where travelers most often feel uncomfortable — negotiating taxis, touts at monument gates and navigating alone after dark.",
-                guide: { href: "/blog/is-the-golden-triangle-safe-for-tourists", label: "Our full safety guide" },
+                answer: "No tour makes a trip risk-free, and official advice to women is direct. Canada's travel advice says foreign women are often the target of unwanted attention and tells them to avoid travelling alone, particularly at night; the UK's says female travellers often experience verbal and physical harassment. A private tour changes some of the logistics those pages warn about: on our tours a government-approved licensed guide accompanies you at the monuments and a professional driver takes you between them in a private vehicle, so you are not hailing taxis on the street or finding your own way between sights. Tell us before you book what would make you more comfortable.",
+                guide: { href: "/blog/is-the-golden-triangle-safe-for-tourists", label: "What official advisories say, and what a private tour changes" },
             },
             {
                 id: "vehicle-hygiene",

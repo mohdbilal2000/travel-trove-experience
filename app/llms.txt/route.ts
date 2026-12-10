@@ -7,6 +7,8 @@ import { siteConfig, addressOneLine } from '@/lib/siteConfig';
 import { transportOptions } from '@/data/plannerOptions';
 import { servicesProvided } from '@/data/servicesProvided';
 import { guidePrices } from '@/data/guidePricing';
+import { landingPages, privateGuidedIndia } from '@/data/landingPages';
+import { planById } from '@/lib/planLookup';
 
 const BASE_URL = 'https://www.guideindiatours.com';
 
@@ -26,6 +28,9 @@ export async function GET() {
             }),
         ].join('\n'))
         .join('\n\n');
+
+    // The plans the site's own landing pages lead with, not the first ten in file order.
+    const startPlans = Array.from(new Set([...landingPages.map((l) => l.planIds[0]), ...privateGuidedIndia.planIds])).map(planById);
 
     const prices = allPlans.map((p) => parseInt(p.price.replace(/[^0-9]/g, ''), 10)).filter((n) => !isNaN(n));
     const lowestPrice = Math.min(...prices);
@@ -79,8 +84,8 @@ Guide India Tours is a private tour operator based in Agra, Uttar Pradesh, India
 - Availability, weather and a clear sunrise view of the Taj Mahal cannot be promised by anyone; bookings are confirmed in writing.
 - Services provided on tours (standard list): ${servicesProvided.items.map((s) => s.title).join('; ')}. Details: ${BASE_URL}/services
 
-## Popular Tours
-${allPlans.slice(0, 10).map(p => `- ${p.title} (${p.duration}) → ${BASE_URL}/plans/${p.id}`).join('\n')}
+## Tour Plans to Start With
+${startPlans.map(p => `- ${p.title} (${p.duration}), ${p.price.startsWith('$') ? `from ${p.price}` : 'price on request'} → ${BASE_URL}/plans/${p.id}`).join('\n')}
 
 ## Destination Pages
 - Delhi Tours: ${BASE_URL}/delhi-tours

@@ -22,7 +22,7 @@ const goldenTriangleFaqs = [
     },
     {
         question: "Is Delhi, Agra and Jaipur safe for American and European travelers?",
-        answer: "The Golden Triangle is India's most visited tourist circuit. On a private tour with a government-licensed guide and your own driver you are never navigating taxis, tickets or monument lines alone, and our team is on WhatsApp throughout your trip. Our travel safety guide covers the practical advice in more detail."
+        answer: "No one can promise safety. The US State Department rates India Level 2, \"Exercise increased caution\", and the UK and Canadian advisories do not list Delhi, Agra or Jaipur among the areas to avoid. On a private tour with a government-approved licensed guide and your own driver you are not arranging taxis, tickets or monument lines alone, and our team is on WhatsApp throughout your trip. Our safety guide quotes all three advisories."
     },
     {
         question: "What is the Golden Triangle tour in India?",
@@ -42,7 +42,7 @@ const goldenTriangleFaqs = [
     },
     {
         question: "Is the Golden Triangle tour safe for solo travelers?",
-        answer: "Absolutely! Many of our guests are solo travelers, couples, and families. All our tours include a private car with driver and a licensed guide who stays with you throughout the trip. We provide 24/7 WhatsApp support and can customize the tour to your comfort level."
+        answer: "No tour can promise safety, and official travel advice for India tells visitors to take care, especially when travelling alone or at night. What a private tour changes is practical: a private vehicle with a professional driver and a government-approved licensed guide at the monuments, so you are not arranging taxis or finding your way alone. Our team is reachable on WhatsApp during your trip. Our safety guide quotes the US, UK and Canadian advisories."
     }
 ];
 

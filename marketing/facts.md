@@ -52,6 +52,17 @@ Every page reads these from the data file. Say which kind of figure you are quot
 - Never state: toll amounts as current or as a total, a winter speed limit, rest-stop spacing, bus timings or fares, flight schedules, other train names or times, "fastest train", or that there is a Delhi to Agra metro (there is none).
 - Source pages: `/delhi-to-agra-by-road`, `/delhi-to-agra-tour`, `/blog/delhi-to-agra-distance-and-travel-time`.
 
+## Safety (sources read 10 Dec 2026; advisories change, so re-read before quoting)
+
+- Never say a place, a tour or a trip is safe, and never say crime is rare. Say what official advisories say and what we do. The guard blocks both.
+- US Department of State: India is "Level 2: Exercise Increased Caution" (entry dated 16 June 2025), "due to crime and terrorism"; "Violent crimes, including sexual assault, happen at tourist sites and other locations." Read from the department's advisory feed, https://travel.state.gov/_res/rss/TAsTWs.xml (its web pages refuse automated readers).
+- Canada (https://travel.gc.ca/destinations/india, last updated 6 Nov 2026): "Exercise a high degree of caution"; avoid all travel to Jammu and Kashmir and within 10 km of the border with Pakistan (Gujarat, Punjab, Rajasthan); avoid non-essential travel to Manipur; women to be "particularly vigilant" in Delhi.
+- UK (https://www.gov.uk/foreign-travel-advice/india, updated 7 Oct 2026; the same text as JSON at https://www.gov.uk/api/content/foreign-travel-advice/india): against all travel within 10 km of the India-Pakistan border (the Wagah-Attari crossing excepted) and to Jammu and Kashmir; against all but essential travel to Manipur.
+- Neither the UK nor Canada names Delhi, Agra or Jaipur as an area to avoid.
+- Numbers: 112 national emergency number, 100 police helpline, 1091 women's helpline (UK page); tourist helpline 1363 or 1800 111 363, around the clock in 12 languages (https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200328).
+- What we may say we do: a private air-conditioned vehicle with a professional driver, a government-approved licensed guide, no unnecessary stops, a team available from arrival to departure. Not: "with you at all times", "tourist police at every monument", "touts do not approach guided groups".
+- The page that quotes all of this: `/blog/is-the-golden-triangle-safe-for-tourists`.
+
 ## Pages that exist (link to these)
 
 `/same-day-agra-tour-from-delhi`, `/taj-mahal-sunrise-tour`, `/rajasthan-golden-triangle-tour`,
@@ -63,6 +74,7 @@ Every page reads these from the data file. Say which kind of figure you are quot
 ## Never claim
 
 - A guarantee of availability, weather, sunrise views or any outcome.
+- That a place, a tour or a trip is safe, or that crime is rare (see "Safety").
 - "Best", "number one", "cheapest", "lowest price" or any ranking without evidence.
 - A photographer for hire on any tour. We offer a photography tour (plan 21); we do not sell a photographer add-on.
 - Prices that are not in the data files. Discounts, offers or surcharges that the owner has not stated.
@@ -77,3 +89,4 @@ Every page reads these from the data file. Say which kind of figure you are quot
 - Founding year: the site says 2004; an older itinerary document said 2007.
 - Exact name of the licensing ministry ("Ministry of Tourism" is what the site uses).
 - Plan 2000 and 2001 start times: descriptions and FAQs disagree.
+- The Amritsar extension lists the Wagah border ceremony. Canada's advisory (read 10 Dec 2026) advises against all travel within 10 km of the Pakistan border in Punjab; the UK excepts the ceremony. Say so to Canadian guests until the owner decides.

@@ -45,7 +45,7 @@ export const destinations: Destination[] = [
       },
       {
         question: "Is Delhi safe for tourists?",
-        answer: "Yes, Delhi is generally safe for tourists. We recommend using our professional guides and private transportation for the best and safest experience."
+        answer: "No one can promise that. Official travel advice asks visitors to take care in Delhi as in the rest of India, and Canada's advisory asks women to be particularly vigilant there. On our Delhi tours you have a government-approved licensed guide and a private vehicle with a professional driver. Our safety guide quotes the US, UK and Canadian advisories."
       }
     ]
   },

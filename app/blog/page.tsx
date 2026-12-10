@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import Link from "next/link";
 import OptimizedImage from "@/components/shared/OptimizedImage";
 import { blogPosts as allPosts, estimateReadTime } from "@/data/blogPosts";
+import { blogAuthor } from "@/lib/blogAuthor";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import {
@@ -86,12 +87,8 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                 "url": `https://www.guideindiatours.com/blog/${post.slug}`,
                 "image": post.image.startsWith('http') ? post.image : `https://www.guideindiatours.com${post.image}`,
                 "datePublished": post.publishedDate,
-                "dateModified": post.publishedDate,
-                "author": {
-                    "@type": "Person",
-                    "name": post.author || "Avneesh Dixit",
-                    "url": "https://www.guideindiatours.com/about/avneesh-dixit"
-                },
+                "dateModified": post.updatedDate || post.publishedDate,
+                "author": blogAuthor(post.author).schema,
                 "publisher": { "@id": "https://www.guideindiatours.com/#organization" }
             }
         }))

@@ -999,7 +999,7 @@ If you would rather leave the driving to us, our [same day Agra tour from Delhi]
 
 Sources, read on ${ROUTE_CHECKED_LABEL}: the [Yamuna Expressway authority](${routeSources.expressway}), the [official Taj Mahal website](${routeSources.tajRoadDistances}), the [Agra district administration](${routeSources.agraHowToReach}) and the [Ministry of Railways release of April 2016](${routeSources.gatimaanTimes}). Road distances are measured on map data from OpenStreetMap contributors.`,
     updatedDate: ROUTE_CHECKED,
-    author: "Avneesh Dixit",
+    author: "Guide India Tours",
     publishedDate: "2026-09-11",
     image: "/images/agra/getty-images-WQ6WY27_uhQ-unsplash.jpg",
     category: "Travel FAQs",
@@ -1078,56 +1078,135 @@ If you can, take **five days**. Four is enough to see everything; the fifth is w
   {
     id: 11,
     slug: "is-the-golden-triangle-safe-for-tourists",
-    title: "Is the Golden Triangle Safe for Tourists? An Honest Guide from Agra",
-    excerpt: "Delhi, Agra and Jaipur are safe for visitors, including solo women, when you know the handful of scams to expect. Here is what actually happens on the ground and how to avoid it.",
+    title: "Is the Golden Triangle Safe for Tourists? What Advisories Say",
+    excerpt: "What the US, UK and Canadian governments tell travelers about safety in India, where Delhi, Agra and Jaipur sit in that advice, and what a private tour changes.",
     faqQuestion: "Is the Golden Triangle safe for tourists and solo female travelers?",
-    quickAnswer: "Yes. Delhi, Agra and Jaipur are India's most visited circuit, with tourist police at the major monuments and millions of international visitors each year. The realistic risks are touts, overcharging and small scams rather than violent crime — and a private tour with a licensed guide and your own driver removes almost all of them.",
+    quickAnswer: "No tour company can promise safety, and we do not. The US State Department rates India Level 2, \"Exercise increased caution\", because of crime and terrorism, and says violent crimes, including sexual assault, happen at tourist sites. The UK and Canada advise against travel to Jammu and Kashmir and the strip within 10 km of the Pakistan border, and against non-essential travel to Manipur; neither names Delhi, Agra or Jaipur as an area to avoid. All three tell visitors to take care with transport, strangers and travel after dark.",
     keyTakeaways: [
-      "Violent crime against tourists is rare; the common problems are touts, fake guides and inflated prices.",
-      "Ignore anyone who tells you a monument is closed, your hotel has burned down, or the ticket office has moved — all classic scams.",
-      "Use only government-approved guides (ask to see the identity card) and pre-booked or app-based transport.",
-      "Solo women travel the circuit constantly; a private car and guide means never negotiating a taxi or navigating alone after dark.",
-      "Delhi Metro has a women-only coach, and every major monument has a tourist police post.",
+      "The US State Department rates India Level 2, \"Exercise increased caution\", citing crime and terrorism (entry dated 16 June 2025).",
+      "The UK and Canada advise against travel to Jammu and Kashmir and the 10 km strip along the Pakistan border, and against non-essential travel to Manipur. Neither names Delhi, Agra or Jaipur.",
+      "All three governments warn women directly: they say harassment happens often and sexual assault is a risk, including at tourist sites.",
+      "Their repeated advice: do not travel alone at night, use hotel, pre-paid or app-based transport, and avoid road travel after dark.",
+      "Numbers to save: 112 for emergencies, 1091 for the women's helpline, 1363 for the Ministry of Tourism tourist helpline.",
     ],
-    content: `We are asked this by almost every guest before they book, and the honest answer from people who work at these monuments every day is: yes, the Golden Triangle is safe. But "safe" comes with a short list of things worth knowing, because the problems visitors run into are predictable and easy to avoid once you can recognize them.
+    content: `Nobody can promise you a safe trip, and a tour company that does is selling something. What we can do is show you what governments tell their own citizens about India, where Delhi, Agra and Jaipur sit in that advice, and which of the usual problems a private tour takes off your hands. We read the three advisories below on 10 December 2026. They change without notice, so open your own government's page before you book.
 
-## What the real risks are
+## What official travel advisories say
 
-Physical crime against tourists in Delhi, Agra and Jaipur is rare. What you will meet instead is persistence: touts at monument gates, drivers who "know a better shop", and a handful of well-worn scams aimed at first-time visitors. None are dangerous. All are avoidable.
+| Government | Its advice for India | Page dated |
+|---|---|---|
+| United States | Level 2: "Exercise increased caution in India due to crime and terrorism. Some areas have increased risk." | 16 June 2025 |
+| Canada | "Exercise a high degree of caution in India due to the threat of terrorist attacks throughout the country." | 6 November 2026 |
+| United Kingdom | Advises against all travel to parts of India, listed below, and gives safety advice for the rest. | 7 October 2026 |
 
-## The scams to recognize
+Level 2 is the second of the State Department's four levels. On the day we read its advisory feed, 82 destinations were at Level 2, among them France, Germany, Italy, Spain and the United Kingdom. The level is the same; the reasons are not, so read the text and not only the number.
 
-- **"The Taj Mahal is closed today."** It is closed on Fridays and no other day. Anyone telling you otherwise wants to take you somewhere else. Check the [official opening hours](/taj-mahal-opening-hours).
-- **"Your hotel has closed / burned down."** A taxi-stand classic in Delhi. Your hotel is fine; call it if in doubt.
-- **The fake ticket office.** Buy monument tickets only at the official gate counters or the [ASI online portal](/taj-mahal-tickets).
-- **The unlicensed "guide".** The official Taj Mahal website advises visitors to hire approved guides "who exhibit their identity cards". Ask to see the card, and read [how to check a guide's license](/blog/licensed-tourist-guide-india-how-to-verify).
-- **The shop detour.** Commission stops disguised as "handicraft demonstrations". A reputable operator never routes you through them; it is one of the reasons we run our own tours with our own drivers.
-- **Overcharging in autos and taxis.** Use Uber or Ola, or agree the fare before you get in.
+The US text is blunt about crime:
 
-## Solo female travelers
+- "Violent crime and terrorism occur in India."
+- "Rape is one of the fastest growing crimes in India."
+- "Violent crimes, including sexual assault, happen at tourist sites and other locations."
 
-Solo women travel the Golden Triangle every day of the year, and the circuit is far more comfortable than its reputation. The situations where women most often report feeling uneasy — negotiating transport late at night, being followed by touts at gates, navigating a crowded bazaar alone — are precisely the situations a private tour removes. Some practical points:
+It adds that terrorists "may attack with little or no warning" and lists tourist locations, transportation hubs, markets and shopping malls among the targets.
 
-- Delhi Metro reserves the first coach of every train for women.
-- Dressing modestly (shoulders and knees covered) noticeably reduces attention.
-- A firm, polite "no" once is enough; you do not owe anyone conversation.
-- Evening plans are easier with a driver who waits, rather than finding a taxi at 22:00.
+Canada's page describes everyday crime this way:
 
-## How a private tour changes the picture
+- "Petty crime, such as pickpocketing and purse snatching, is common."
+- "Criminals may target foreigners, especially in major cities and tourist areas."
+- "Serious crime against foreigners is less frequent, but incidents do occur."
 
-On a private tour you are met at the airport, driven in a car that is yours for the trip, and walked into every monument by a guide who is known at the gate. Touts do not approach guided groups, you never buy a ticket from a stranger, and the only shopping you do is shopping you asked for. Our guests routinely tell us the trip felt easier than they expected — that is the difference.
+## Where Delhi, Agra and Jaipur sit in that advice
 
-## Practical safety checklist
+The UK and Canada name the places they want travelers to stay away from:
 
-1. Keep a photo of your passport and visa on your phone and leave the original in the hotel safe when you can.
-2. Drink sealed bottled water only.
-3. Register the tourist police helpline (1363) in your phone.
-4. Use hotel or app-based transport after dark.
-5. Tell your guide about any allergies or medical conditions on day one.
+- **Jammu and Kashmir.** Both advise against all travel to the union territory. The UK excepts flights to and from the city of Jammu and travel within it.
+- **The border with Pakistan.** Both advise against all travel within 10 km of it. Canada spells this out as the border areas of Gujarat, Punjab and Rajasthan.
+- **Manipur.** Both advise against non-essential travel.
 
-If you are weighing a group tour against a private one, our guide to [booking direct versus marketplaces](/faq#direct-vs-marketplace) explains what you actually get. And if you have a specific concern about your trip, ask us on WhatsApp — we would rather answer it now than have you worry about it.`,
-    author: "Avneesh Dixit",
+Neither list names Delhi, Agra or Jaipur. Three details are still worth knowing:
+
+- Canada asks women to be "particularly vigilant" in Delhi.
+- Canada includes Uttar Pradesh, the state Agra is in, in a list of states with what the Indian government calls zones of concern for Maoist insurgents. The same passage says these groups "are usually based in rural and forested areas" and that "tourists are not usually specifically targeted".
+- In Rajasthan the warning covers the border strip in the far west of the state, not Jaipur. It matters if you extend your route toward the desert border. The two governments also differ on the Wagah border ceremony near Amritsar: the UK excepts the Wagah-Attari crossing and says visitors can still attend the daily ceremony, while Canada's 10 km advice covers Punjab's border areas without that exception.
+
+## What the advisories say to women
+
+None of the three softens this, so we will not either.
+
+- **United States:** "Violent crimes, including sexual assault, happen at tourist sites and other locations."
+- **United Kingdom:** "There is a risk of sexual assault, including attacks on female foreign national visitors in tourist areas and cities."
+- **United Kingdom:** "Female travellers often experience verbal and physical harassment by individuals or groups of men."
+- **Canada:** "Crimes committed against women frequently occur in India. Foreign women are often the target of unwanted attention."
+- **Canada:** "Staring, verbal abuse, groping, and other forms of sexual harassment can occur anywhere, including in tourist sites and areas."
+
+The advice that follows is practical. Canada lists "Avoid travelling alone, particularly at night", "Be extremely vigilant on public transportation, taxis and auto-rickshaws" and "Avoid less populous and unlit areas". The UK says: "Avoid travelling alone and hailing taxis on the street, especially at night." Canada also warns: "Local authorities may not always respond adequately to reports of sexual violence and harassment."
+
+## Scams and touts
+
+Both countries warn about scams in tourist areas. The UK: "Be cautious in tourist areas, where scammers, pickpockets and ticket touts target foreign nationals." Canada: "Exercise caution in tourist areas and airports where scammers particularly target foreigners." Canada adds a warning about "offers for cheap transportation or accommodation, extended taxi rides and unsolicited guided tours".
+
+Four checks cover the monuments:
+
+- **Opening days.** The Taj Mahal is closed every Friday. If someone tells you it is closed on another day, look at the [official opening hours](/taj-mahal-opening-hours) before you change your plan.
+- **Tickets.** Buy them at the official counters or on the [official ASI portal](/taj-mahal-online-ticket-booking), not from a person who approaches you.
+- **Guides.** The official Taj Mahal website advises visitors to hire approved guides "who exhibit their identity cards". Ask to see the card; here is [how to check a guide's license](/blog/licensed-tourist-guide-india-how-to-verify).
+- **Food and drink.** The UK: "Be wary of accepting drinks or food from strangers or leaving drinks unattended." Canada: "Never leave food or drinks unattended or in the care of strangers."
+
+## Getting around
+
+The transport advice is consistent.
+
+- Canada: "If you use a taxi, get it from a reputable hotel, an official taxi stand, or a trusted ride-sharing app."
+- Canada, on arrival: "At the airport, use officially marked taxis or pre-paid transport services."
+- The UK: "App-based taxis like Uber and Ola are widely available, including in all airport terminal buildings. Pre-paid taxi services are also available and many hotels offer transfers."
+- Canada, on fares: "Negotiate fares in advance, or insist that the driver use the meter, as you may be overcharged".
+
+Roads get their own warning. The UK: "India has a high death rate from road accidents." It advises: "Avoid travelling at night and in fog as accidents are common due to low visibility and there is a higher risk of crime at night." Canada: "Road conditions and road safety are poor throughout the country." It tells travelers to "Avoid travelling outside urban centres after dark".
+
+That bears on one of our own tours. Our [sunrise day tour from Delhi](/taj-mahal-sunrise-tour) picks you up in the middle of the night, which means a drive in the dark, and in December and January there can be fog on the way. If you would rather follow the advice above, sleep in Agra the night before. Our [Delhi to Agra guide](/delhi-to-agra-tour) compares the day trip with an overnight stay, and our [winter fog guide](/blog/taj-mahal-winter-fog-what-to-expect) covers the season.
+
+## What a private tour changes, and what it does not
+
+A private tour is not a safety guarantee. It changes some of the logistics the advisories warn about:
+
+- **Transport.** You are not hailing taxis on the street or bargaining over fares. Our tours use a private air-conditioned vehicle with a professional driver.
+- **Guides.** You are not sorting approved guides from unapproved ones at the gate. Our guides are government-approved and licensed, and you can ask to see the card.
+- **Detours.** Our service standard is no unnecessary stops.
+- **Someone to call.** From arrival to departure, our team is available to help with travel arrangements and practical needs.
+
+It does not change the general risks the advisories describe, the need to look after your own drinks, documents and valuables, or the judgment calls about going out alone after dark. Tell us before you book what would make you more comfortable, for example [a guide who speaks your language](/guide-booking).
+
+## Numbers to save before you land
+
+| Number | What it is |
+|---|---|
+| 112 | India's national emergency number |
+| 100 | Police helpline |
+| 1091 | Women's helpline |
+| 1363 or 1800 111 363 | Ministry of Tourism tourist helpline, which India's government says runs around the clock in 12 languages |
+
+Keep copies of your documents too. The UK's wording: "Keep a copy of your passport complete with your emergency contact details, visa and flight ticket separately from originals when travelling."
+
+## Sources
+
+Read on 10 December 2026.
+
+- US Department of State, [travel advisories](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html): India entry dated 16 June 2025, read from the department's [advisory feed](https://travel.state.gov/_res/rss/TAsTWs.xml)
+- Government of Canada, [travel advice for India](https://travel.gc.ca/destinations/india), last updated 6 November 2026
+- UK Foreign, Commonwealth & Development Office, [India travel advice](https://www.gov.uk/foreign-travel-advice/india), updated 7 October 2026
+- Press Information Bureau, Government of India, on the [tourist helpline](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200328)
+- Official Taj Mahal website, [do's and don'ts](https://www.tajmahal.gov.in/dos-and-donts.aspx)
+
+If you have a specific concern about your trip, [ask us on WhatsApp](https://wa.me/918979810991) before you book.`,
+    faqs: [
+      { q: "What is the US travel advisory level for India?", a: "Level 2, \"Exercise increased caution\", in the entry dated 16 June 2025 that we read on 10 December 2026. The State Department cites crime and terrorism. Level 2 is the second of its four levels." },
+      { q: "Do official advisories tell travelers to avoid Delhi, Agra or Jaipur?", a: "No. The UK and Canadian pages we read advise against travel to Jammu and Kashmir and the strip within 10 km of the Pakistan border, and against non-essential travel to Manipur. Neither names Delhi, Agra or Jaipur as an area to avoid, though Canada asks women to be particularly vigilant in Delhi." },
+      { q: "Is it safe for a woman to travel alone in the Golden Triangle?", a: "No one can promise that. The UK says female travellers often experience verbal and physical harassment, and Canada advises women to avoid travelling alone, particularly at night. A private tour changes the transport and guiding arrangements; it does not remove the risks those pages describe." },
+      { q: "Which emergency numbers should a tourist save in India?", a: "112 is the national emergency number, 100 the police helpline and 1091 the women's helpline. The Ministry of Tourism's tourist helpline is 1363 or 1800 111 363." },
+    ],
+    author: "Guide India Tours",
     publishedDate: "2026-09-11",
+    updatedDate: "2026-12-10",
     image: "/images/delhi/getty-images-DVSUA1uZ6Mo-unsplash.jpg",
     category: "Travel FAQs",
     tags: ["Safety", "Solo Travel", "Scams", "Delhi", "Agra", "Jaipur", "Golden Triangle"],

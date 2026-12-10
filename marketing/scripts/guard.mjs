@@ -4,6 +4,8 @@
  *
  *   node marketing/scripts/guard.mjs                 # every .md under marketing/drafts
  *   node marketing/scripts/guard.mjs path/to/a.md    # specific files
+ *   node marketing/scripts/guard.mjs --blog          # published posts in content/blog
+ *   node marketing/scripts/guard.mjs --blog --cap    # may the scheduled run write a post today? exit 3 = no
  *
  * Exit code 1 when any ERROR is found. This is the gate that stops an agent from
  * inventing prices, guarantees or review counts.
@@ -134,6 +136,12 @@ for (const file of files) {
   if (/\bfastest\s+(scheduled\s+)?train\b/i.test(body)) report(file, "ERROR", `"fastest train" has no official source (see "Delhi to Agra by road" in facts.md)`);
   // Taj Friday
   if (/taj mahal[^.]{0,80}\bopen\b[^.]{0,40}friday/i.test(body) && !/closed/i.test(body)) report(file, "ERROR", `says the Taj Mahal is open on Friday: it is closed every Friday`);
+  // Safety is never promised and crime is never called rare: quote an official advisory (facts.md, "Safety")
+  for (const m of body.matchAll(/[^.\n?!]*\b(?:is|are|it'?s|feels?)\s+(?:\w+ly\s+)?safe\b[^.\n?!]*/gi)) {
+    const sent = m[0];
+    if (/\b(India|Delhi|Agra|Jaipur|Rajasthan|Golden Triangle|city|cities|country|tours?|trips?|circuit|destinations?|solo|wom[ae]n)\b/i.test(sent) && !/\b(no|not|never|nobody|cannot|can't|isn't|aren't)\b/i.test(sent)) report(file, "ERROR", `safety claim near "${sent.trim().slice(0, 80)}": nobody can promise safety; quote an official advisory (see "Safety" in facts.md)`);
+  }
+  if (/\bcrime[^.\n]{0,40}\b(is|are)\s+(very\s+)?(rare|uncommon|low)\b/i.test(body)) report(file, "ERROR", `says crime is rare: official advisories say otherwise (see "Safety" in facts.md)`);
   // community drafts need a disclosure line
   if (/(^|\/)community(\/|-)/.test(file) && !/^Disclosure:/m.test(body)) report(file, "ERROR", `community draft without a "Disclosure:" line`);
 }
@@ -144,6 +152,15 @@ if (blogMode) {
     const inWindow = weekly.filter((o) => o.d <= d && d - o.d < 7 * 86400000).length;
     if (inWindow > cap) report(file, "ERROR", `${inWindow} posts in the 7 days ending on its date; cap is ${cap} per week`);
   }
+}
+if (blogMode && process.argv.includes("--cap")) {
+  // The scheduled run asks this before it writes: how many counted posts fall in the 7 days ending today (UTC)?
+  const cap = config.maxPostsPerWeek || 2;
+  const todayText = new Date().toISOString().slice(0, 10);
+  const today = Date.parse(todayText);
+  const n = weekly.filter((o) => o.d <= today && today - o.d < 7 * 86400000).length;
+  console.log(`\nWeekly cap: ${n} of ${cap} post(s) in the 7 days ending today (${todayText} UTC). ${n >= cap ? "Cap reached: write nothing." : "A post may be written."}`);
+  process.exit(n >= cap ? 3 : 0);
 }
 console.log(`\nChecked ${files.length} file(s): ${errors} error(s), ${warnings} warning(s). Allowed price points: ${allowedPrices.size}.`);
 process.exit(errors ? 1 : 0);
