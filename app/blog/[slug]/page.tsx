@@ -14,6 +14,7 @@ import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import { renderMarkdown, extractHeadings } from "@/lib/markdown";
 import BlogMoneyCta from "@/components/shared/BlogMoneyCta";
 import { withBrand } from '@/lib/seo';
+import { blogAuthor } from '@/lib/blogAuthor';
 
 export const revalidate = 86400;
 
@@ -94,6 +95,8 @@ export default async function BlogDetailPage({ params }: PageProps) {
         })
         .slice(0, 3);
 
+    const author = blogAuthor(post.author);
+
     const articleSchema = {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -107,13 +110,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
         "dateModified": dateModified,
         "wordCount": post.content.split(/\s+/).length,
         "inLanguage": "en",
-        "author": {
-            "@type": "Person",
-            "name": post.author || "Avneesh Dixit",
-            "url": `${BASE_URL}/about/avneesh-dixit`,
-            "jobTitle": "Government-Approved Tour Guide",
-            "worksFor": { "@id": `${BASE_URL}/#organization` }
-        },
+        "author": author.schema,
         "publisher": { "@id": `${BASE_URL}/#organization` },
         "description": post.excerpt || post.content.substring(0, 160),
         "keywords": post.tags?.join(", ") || "India tours, Golden Triangle, travel guide",
@@ -170,10 +167,10 @@ export default async function BlogDetailPage({ params }: PageProps) {
                             </div>
                             <div>
                                 <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-0.5">Written by</p>
-                                <Link href="/about/avneesh-dixit" className="font-bold text-gray-900 hover:text-maroon-600 transition-colors">
-                                    {post.author || "Avneesh Dixit"}
+                                <Link href={author.href} className="font-bold text-gray-900 hover:text-maroon-600 transition-colors">
+                                    {author.name}
                                 </Link>
-                                <span className="text-gray-500 text-sm"> · Government-approved guide, Agra</span>
+                                {author.role && <span className="text-gray-500 text-sm"> · {author.role}</span>}
                             </div>
                         </div>
                     </div>

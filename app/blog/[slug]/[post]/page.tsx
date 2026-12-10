@@ -12,6 +12,7 @@ import { renderMarkdown } from '@/lib/markdown';
 import { generateFAQSchema, generateBreadcrumbSchema } from '@/lib/schemaGenerator';
 import { siteConfig } from '@/lib/siteConfig';
 import { withBrand } from '@/lib/seo';
+import { blogAuthor } from '@/lib/blogAuthor';
 
 /**
  * Translated blog posts at /blog/[lang]/[slug].
@@ -79,6 +80,7 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
     const siblings = getTranslationsFor(t.postSlug);
     const dateLabel = new Date(original.publishedDate).toLocaleDateString(t.htmlLang, { year: 'numeric', month: 'long', day: 'numeric' });
     const wa = `https://wa.me/918979810991?text=${encodeURIComponent(t.ui.whatsappText)}`;
+    const author = blogAuthor(original.author);
 
     const articleSchema = {
         '@context': 'https://schema.org',
@@ -93,13 +95,7 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
         datePublished: original.publishedDate,
         dateModified,
         wordCount: t.content.split(/\s+/).length,
-        author: {
-            '@type': 'Person',
-            name: original.author || 'Avneesh Dixit',
-            url: `${BASE_URL}/about/avneesh-dixit`,
-            jobTitle: 'Government-Approved Tour Guide',
-            worksFor: { '@id': `${BASE_URL}/#organization` },
-        },
+        author: author.schema,
         publisher: { '@id': `${BASE_URL}/#organization` },
         description: t.excerpt,
         abstract: t.quickAnswer,
@@ -150,10 +146,11 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
                             </div>
                             <div>
                                 <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-0.5">{t.ui.writtenBy}</p>
-                                <Link href="/about/avneesh-dixit" className="font-bold text-gray-900 hover:text-maroon-600 transition-colors">
-                                    {original.author || 'Avneesh Dixit'}
+                                <Link href={author.href} className="font-bold text-gray-900 hover:text-maroon-600 transition-colors">
+                                    {author.name}
                                 </Link>
-                                <span className="text-gray-500 text-sm"> · {t.ui.role}</span>
+                                {/* The translated role line describes the lead guide; a company byline shows no role. */}
+                                {author.isPerson && author.role && <span className="text-gray-500 text-sm"> · {t.ui.role}</span>}
                             </div>
                         </div>
                     </div>
