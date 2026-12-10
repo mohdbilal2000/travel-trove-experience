@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Jaipur Tours | Pink City Private Guided Tours',
-        description: 'Private Jaipur tours visiting Amber Fort, City Palace, Hawa Mahal. Expert guides, luxury transport. 4.9/5 rated by 400+ travelers.',
+        description: `Private Jaipur tours visiting Amber Fort, City Palace, Hawa Mahal. Expert guides, luxury transport. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
         url: 'https://www.guideindiatours.com/jaipur-tours',
         siteName: 'Guide India Tours',
         type: 'website',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Jaipur Tours | Pink City Private Guided Tours',
-        description: 'Private Jaipur tours visiting Amber Fort, City Palace, Hawa Mahal. Expert guides, luxury transport. 4.9/5 rated by 400+ travelers.',
+        description: `Private Jaipur tours visiting Amber Fort, City Palace, Hawa Mahal. Expert guides, luxury transport. ${siteConfig.rating.value}/5 rated by ${ratingCountDisplay} travelers.`,
     },
 };
 
@@ -140,7 +140,7 @@ export default function JaipurToursPage() {
             <section className="py-16 bg-white border-b border-gray-100">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <p className="text-lg text-gray-600 font-light leading-relaxed">
-                        <strong className="text-gray-900">Jaipur tours by Guide India Tours</strong> offer immersive private experiences through Rajasthan&apos;s royal capital. Our guided tours cover Amber Fort (with optional elephant/jeep ride), City Palace, Hawa Mahal (Palace of Winds), and Jantar Mantar astronomical observatory. We also offer Jaipur shopping tours for jewelry, textiles, and handicrafts with visits to trusted artisan workshops. We offer {allJaipurPlans.length}+ Jaipur packages, all rated 4.9/5 by 400+ verified Google reviewers. Prefer a private licensed guide? Meet our <Link href="/jaipur-tour-guide" className="text-maroon-600 font-semibold hover:underline">Jaipur tour guides</Link>.
+                        <strong className="text-gray-900">Jaipur tours by Guide India Tours</strong> offer immersive private experiences through Rajasthan&apos;s royal capital. Our guided tours cover Amber Fort (with optional elephant/jeep ride), City Palace, Hawa Mahal (Palace of Winds), and Jantar Mantar astronomical observatory. We also offer Jaipur shopping tours for jewelry, textiles, and handicrafts with visits to trusted artisan workshops. We offer {allJaipurPlans.length}+ Jaipur packages, all rated {siteConfig.rating.value}/5 by {ratingCountDisplay} verified Google reviewers. Prefer a private licensed guide? Meet our <Link href="/jaipur-tour-guide" className="text-maroon-600 font-semibold hover:underline">Jaipur tour guides</Link>.
                     </p>
                 </div>
             </section>

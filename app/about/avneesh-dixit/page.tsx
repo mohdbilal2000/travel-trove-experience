@@ -1,3 +1,4 @@
+import { siteConfig } from "@/lib/siteConfig";
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Award, Globe, Landmark, ShieldCheck, ArrowRight, MapPin } from 'lucide-react';
@@ -122,7 +123,7 @@ export default function AvneeshDixitPage() {
                     <p>
                         Fluent in English, Hindi, German, French, Italian and Spanish, he tailors every tour to the
                         interests and pace of his guests. It is this combination of credentials, language skills, and
-                        warmth that has earned Guide India Tours a 4.9/5 rating from hundreds of travelers.
+                        warmth that has earned Guide India Tours a {siteConfig.rating.value}/5 rating from hundreds of travelers.
                     </p>
                 </div>
             </section>
