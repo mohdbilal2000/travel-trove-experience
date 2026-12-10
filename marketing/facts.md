@@ -31,7 +31,10 @@ Last reviewed: 2026-11-27
 
 ## Taj Mahal facts already published on the site
 
-- Closed every Friday. Gates admit visitors from about 30 minutes before sunrise: around 06:30 in winter, as early as 05:45 in summer.
+- Closed every Friday for general viewing; open the other six days, public holidays included. Official rule (tajmahal.gov.in, read 10 Dec 2026): opens 30 minutes before sunrise, closes 30 minutes before sunset; gate ticket counters from one hour before sunrise to 45 minutes before sunset. Worked out from sunrise and sunset in Agra (`lib/tajHours.ts`, checked against US Naval Observatory tables), the gates open between about 4:55 AM in June and about 6:40 AM in January, and close between about 4:55 PM in late November and December and about 6:45 PM in June and July. Always say 'about'; never give a fixed clock time without a date.
+- Tickets are sold at the East and West gates; the South Gate is exit only. Buying online takes 50 rupees off a foreign visitor ticket. Official booking sites named by tajmahal.gov.in: asi.payumoney.com and asiagracircle.in.
+- Other Agra monuments stay open on Fridays. Foreign visitor fees (official table): Agra Fort 650 (600 on Fridays or after visiting the Taj), Fatehpur Sikri 610 (600), Itimad-ud-Daulah 310 (300), Akbar's Tomb Sikandra 310 (300), Mehtab Bagh 300.
+- Night viewing (official page): five nights a month around the full moon, 8:00 PM to 11:59 PM, batches of up to 50 people for 30 minutes, not on Fridays or during Ramzan. Do not quote night ticket prices.
 - Foreign visitor ticket: 1,100 rupees plus 200 rupees for the main mausoleum chamber. Children under 15 enter free of charge.
 - Photography allowed in the gardens, platform and mosque area; banned only inside the central mausoleum chamber. Tripods, monopods, gimbals and drones are not allowed.
 - Source pages: `/taj-mahal-opening-hours`, `/taj-mahal-tickets`, `/taj-mahal-photography-guide`, `/taj-mahal-dress-code`.

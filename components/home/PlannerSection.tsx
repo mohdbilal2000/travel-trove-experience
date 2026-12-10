@@ -149,7 +149,7 @@ export default function PlannerSection({ plans }: { plans: PlannerPlan[] }) {
                             <Button
                                 size="lg"
                                 variant="outline"
-                                className="border-2 border-maroon-600 text-maroon-600 hover:bg-maroon-600 hover:text-white px-8 py-3"
+                                className="border-2 border-maroon-600 text-maroon-600 hover:bg-maroon-600 hover:text-white px-6 sm:px-8 py-3 h-auto min-h-12 max-w-full whitespace-normal text-center"
                                 asChild
                             >
                                 <Link href="/plans">View All Tour Packages With Prices</Link>

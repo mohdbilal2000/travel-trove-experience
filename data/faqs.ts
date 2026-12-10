@@ -87,7 +87,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "taj-sunrise-time",
                 question: "What time does the Taj Mahal open for sunrise?",
-                answer: "Gates open roughly 30 minutes before sunrise — around 06:30 in winter and as early as 05:45 in summer. Arrive at the East gate 30 minutes before opening with tickets bought online the night before, and you will be inside with the first visitors of the day.",
+                answer: "The gates open 30 minutes before sunrise: about 6:35 AM in January and about 4:55 AM in June. Ticket counters at the gates open one hour before sunrise, and tickets can be bought online in advance. The Taj Mahal is closed on Fridays.",
                 guide: { href: "/taj-mahal-sunrise-guide", label: "Taj Mahal sunrise guide" },
             },
             {

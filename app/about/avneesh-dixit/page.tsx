@@ -160,10 +160,10 @@ export default function AvneeshDixitPage() {
                         with government-approved guides like Avneesh Dixit.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                             <Link href="/guide-booking" className="flex items-center gap-3">Book a Guide <ArrowRight className="w-5 h-5" /></Link>
                         </Button>
-                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                             <Link href="/plans">Explore Tour Plans</Link>
                         </Button>
                     </div>

@@ -6,10 +6,11 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import PageHero from '@/components/shared/PageHero';
 import TajTourLinks from '@/components/shared/TajTourLinks';
+import { agraToday, clock12, monthSummaries } from '@/lib/tajHours';
 
 export const metadata: Metadata = {
     title: 'Taj Mahal at Sunrise: Best Gate, Arrival Time and What to Bring',
-    description: 'Gates admit visitors from about 30 minutes before sunrise, around 06:30 in winter. Which gate to use, month-by-month sunrise times, how to get there from Delhi and what to bring.',
+    description: 'The gates open 30 minutes before sunrise, about 6:35 AM in January and 4:55 AM in June. Sunrise times by month, which gate to use, how to get there from Delhi and what to bring.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-sunrise-guide',
         languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 
 const faqs = [
     { q: 'Why is sunrise the best time at the Taj Mahal?', a: 'Three reasons: the marble shifts color from soft pink to gold to white during the first hour of light, the crowds are a tiny fraction of the mid-day load, and the temperature is cool enough to walk the gardens in comfort. Photographers, especially, get their best shots in this window.' },
-    { q: 'What time does the Taj Mahal open for sunrise?', a: 'Gates accept visitors from roughly 30 minutes before sunrise. That means around 06:30 in winter and as early as 05:45 in peak summer. Buy tickets online the night before so you can walk straight to the security line.' },
+    { q: 'What time does the Taj Mahal open for sunrise?', a: 'The gates open 30 minutes before sunrise. By that rule it is about 6:35 AM in January and about 4:55 AM in June. Buy tickets online the night before so you can walk straight to the security line.' },
     { q: 'Which gate is best for sunrise?', a: 'The East gate. It is the closest to the high-end hotels on Taj East Gate Road, and it stays calm at sunrise because most tour groups concentrate at the West gate. Clearing security at East takes a fraction of the time.' },
     { q: 'How do I get to Agra for sunrise from Delhi?', a: 'Either leave Delhi by private car around 02:30 and drive the Yamuna Expressway in 3.5–4 hours, or take the Gatimaan Express train from Hazrat Nizamuddin at 08:10 (this gets you to Agra mid-morning, too late for true sunrise — so for sunrise, a private car or overnight in Agra is essentially required).' },
     { q: 'Should I stay overnight in Agra for sunrise?', a: 'Yes, if you want the easiest version. Overnight stays at the East-gate hotels (Oberoi Amarvilas, ITC Mughal, Trident) let you walk to the gate before the cars even arrive. It is the difference between a relaxed visit and a pre-dawn drive.' },
@@ -39,20 +40,12 @@ const schema = [
     { '@context': 'https://schema.org', '@type': 'FAQPage', speakable: { '@type': 'SpeakableSpecification', cssSelector: ['main h2', 'main details'] }, mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 
-const sunriseTimes = [
-    { month: 'January', time: '~07:10' },
-    { month: 'February', time: '~06:50' },
-    { month: 'March', time: '~06:25' },
-    { month: 'April', time: '~05:55' },
-    { month: 'May', time: '~05:30' },
-    { month: 'June', time: '~05:20' },
-    { month: 'July', time: '~05:30' },
-    { month: 'August', time: '~05:50' },
-    { month: 'September', time: '~06:10' },
-    { month: 'October', time: '~06:25' },
-    { month: 'November', time: '~06:45' },
-    { month: 'December', time: '~07:05' },
-];
+// Sunrise on the 15th of each month at the Taj Mahal, worked out in lib/tajHours.ts.
+const sunriseTimes = monthSummaries({ y: agraToday().y, m: 1, d: 1 }).map((m) => ({
+    month: m.month,
+    time: clock12(m.midSunriseMin),
+    gates: clock12(Math.round((m.midSunriseMin - 30) / 5) * 5),
+}));
 
 export default function SunriseGuide() {
     return (
@@ -90,16 +83,17 @@ export default function SunriseGuide() {
                     </div>
 
                     <div>
-                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Approximate sunrise times by month</h2>
+                        <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Sunrise times by month</h2>
                         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                             {sunriseTimes.map((s) => (
                                 <div key={s.month} className="bg-white border border-gray-100 rounded-xl p-4">
                                     <span className="block text-[11px] sm:text-[10px] font-black uppercase tracking-widest text-gray-500">{s.month}</span>
                                     <span className="text-xl font-display font-bold text-gray-900">{s.time}</span>
+                                    <span className="block text-sm text-gray-500 mt-1">Gates about {s.gates}</span>
                                 </div>
                             ))}
                         </div>
-                        <p className="text-sm text-gray-500 mt-4 italic">Times are local IST. Aim to be at the East gate roughly 30 minutes before these times.</p>
+                        <p className="text-sm text-gray-500 mt-4">Sunrise on the 15th of each month, India time. The gates open 30 minutes before sunrise; see <Link href="/taj-mahal-opening-hours" className="underline">opening hours for any date</Link>.</p>
                     </div>
 
                     <div>
@@ -142,7 +136,7 @@ export default function SunriseGuide() {
                 <div className="container mx-auto px-4 max-w-3xl">
                     <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the logistics. Book a private sunrise tour.</h2>
                     <p className="text-white/70 font-light mb-8">We pick you up before dawn, handle tickets and the East-gate entry, and put a government-approved guide beside you.</p>
-                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                         <Link href="/taj-mahal-sunrise-tour" className="flex items-center gap-3">Book a Sunrise Tour <ArrowRight className="w-5 h-5" /></Link>
                     </Button>
                 </div>

@@ -210,11 +210,11 @@ export default async function TranslatedBlogPage({ params }: PageProps) {
                                     <p className="font-bold">{t.ui.ctaHeading}</p>
                                     <p className="text-white/60 text-sm font-light">{t.ui.ctaText}</p>
                                 </div>
-                                <div className="flex gap-3 flex-shrink-0">
-                                    <Button asChild variant="outline" className="bg-transparent border-white/30 text-white hover:bg-white hover:text-maroon-700 rounded-xl">
+                                <div className="flex flex-col sm:flex-row gap-3 sm:flex-shrink-0">
+                                    <Button asChild variant="outline" className="bg-transparent border-white/30 text-white hover:bg-white hover:text-maroon-700 rounded-xl h-auto min-h-10 whitespace-normal text-center">
                                         <Link href={t.ui.guideHref}>{t.ui.guideLinkLabel}</Link>
                                     </Button>
-                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-maroon-700 text-white rounded-xl">
+                                    <Button asChild className="bg-maroon-600 hover:bg-white hover:text-maroon-700 text-white rounded-xl h-auto min-h-10 whitespace-normal text-center">
                                         <a href={wa} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                                             <MessageCircle className="w-4 h-4" /> {t.ui.ctaBtn}
                                         </a>

@@ -202,10 +202,10 @@ export default function TajMahalGuide() {
                         Private Taj Mahal tours by government-approved guides &mdash; no markup, no group buses, fully customizable.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                             <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>
                         </Button>
-                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
+                        <Button asChild variant="outline" className="border-white/30 bg-transparent text-white hover:bg-white hover:text-maroon-700 py-7 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
                             <Link href="/about/avneesh-dixit" className="flex items-center gap-3"><Award className="w-5 h-5" /> Meet your guide</Link>
                         </Button>
                     </div>
