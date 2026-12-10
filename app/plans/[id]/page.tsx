@@ -139,7 +139,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
             )}
 
             {/* Hero Section */}
-            <section className="relative h-[58vh] sm:h-[65vh] md:h-[80vh] overflow-hidden bg-black">
+            <section className="relative overflow-hidden bg-black">
                 <Image
                     src={plan.image}
                     alt={`${plan.title} - Private India Tour`}
@@ -150,7 +150,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10"></div>
 
-                <div className="absolute inset-0 flex items-end">
+                <div className="relative flex items-end min-h-[58vh] sm:min-h-[65vh] md:min-h-[80vh] pt-28 md:pt-36">
                     <div className="container mx-auto px-4 pb-12 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs

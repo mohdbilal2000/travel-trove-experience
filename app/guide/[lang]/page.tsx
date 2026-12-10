@@ -7,12 +7,30 @@ import { Button } from '@/components/ui/button';
 import Breadcrumbs from '@/components/shared/Breadcrumbs';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
 import { generateFAQSchema, generateBreadcrumbSchema } from '@/lib/schemaGenerator';
-import { siteConfig } from '@/lib/siteConfig';
-import { guideLangs, getGuideLang } from '@/data/multilingualGuide';
+import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
+import { planById, planUsdNumber } from '@/lib/planLookup';
+import { guideLangs, getGuideLang, fillGuideCopy, type GuideLang } from '@/data/multilingualGuide';
 import { MapPin, Star, ArrowRight, ShieldCheck, Check } from 'lucide-react';
 
 const BASE = 'https://www.guideindiatours.com';
 const EN_URL = `${BASE}/agra-tour-guide`;
+
+// The price the copy quotes is the Same Day Agra Tour's own starting price, read from data/plans.
+const AGRA_DAY_PLAN_ID = 2001;
+
+/**
+ * The language block with its placeholders filled: the tour price from the plan data, the
+ * Google rating and review count from siteConfig. Nothing here is typed by hand.
+ */
+const copyFor = (g: GuideLang): GuideLang =>
+    fillGuideCopy(g, {
+        agraDay: String(planUsdNumber(AGRA_DAY_PLAN_ID)),
+        // "4,9" in French or German, "4.9" in Japanese or Malay.
+        rating: Number(siteConfig.rating.value).toLocaleString(g.htmlLang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
+        // "400" from "400+": the review count rounded down to the hundred, for "more than N" wording.
+        reviewsFloor: ratingCountDisplay.replace(/\D/g, ''),
+        count: siteConfig.rating.count,
+    });
 
 type PageProps = { params: Promise<{ lang: string }> };
 
@@ -29,8 +47,9 @@ const hreflangLanguages: Record<string, string> = {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const g = getGuideLang(lang);
-    if (!g) return {};
+    const raw = getGuideLang(lang);
+    if (!raw) return {};
+    const g = copyFor(raw);
     const url = `${BASE}/guide/${g.code}`;
     return {
         title: g.title,
@@ -51,13 +70,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function MultilingualGuidePage({ params }: PageProps) {
     const { lang } = await params;
-    const g = getGuideLang(lang);
-    if (!g) notFound();
+    const raw = getGuideLang(lang);
+    if (!raw) notFound();
+    const g = copyFor(raw);
 
-    const count = siteConfig.rating.count;
-    const fill = (s: string) => s.replace(/\{count\}/g, count);
+    const agraDayPlan = planById(AGRA_DAY_PLAN_ID);
 
-    const faqSchema = generateFAQSchema(g.faq.map((f) => ({ question: f.q, answer: fill(f.a) })));
+    // The questions and answers are in the page's language, so the FAQ node says which one.
+    const faqSchema = {
+        ...generateFAQSchema(g.faq.map((f) => ({ question: f.q, answer: f.a }))),
+        'inLanguage': g.htmlLang,
+    };
     const breadcrumbSchema = generateBreadcrumbSchema([
         { name: 'Home', url: BASE },
         { name: g.title, url: `${BASE}/guide/${g.code}` },
@@ -68,11 +91,20 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
         '@id': `${BASE}/guide/${g.code}#service`,
         'name': g.title,
         'serviceType': 'Private tour guide',
-        'inLanguage': g.htmlLang,
         'provider': { '@id': `${BASE}/#organization` },
         'areaServed': { '@type': 'City', 'name': 'Agra' },
-        'aggregateRating': { '@type': 'AggregateRating', 'ratingValue': siteConfig.rating.value, 'reviewCount': count, 'bestRating': '5' },
-        'offers': { '@type': 'Offer', 'priceCurrency': 'USD', 'price': '49', 'availability': 'https://schema.org/InStock', 'url': `${BASE}/contact` },
+        // The languages guides normally work in. A language arranged on request is not listed.
+        'availableLanguage': siteConfig.languages,
+        'aggregateRating': { '@type': 'AggregateRating', 'ratingValue': siteConfig.rating.value, 'reviewCount': siteConfig.rating.count, 'bestRating': '5' },
+        // The offer is the plan whose starting price the copy quotes.
+        'offers': {
+            '@type': 'Offer',
+            'name': agraDayPlan.title,
+            'priceCurrency': 'USD',
+            'price': String(planUsdNumber(AGRA_DAY_PLAN_ID)),
+            'availability': 'https://schema.org/InStock',
+            'url': `${BASE}/plans/${AGRA_DAY_PLAN_ID}`,
+        },
     };
 
     const whatsappHref = siteConfig.whatsappHref;
@@ -84,23 +116,23 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
 
             {/* Hero */}
-            <section className="relative h-[50vh] sm:h-[55vh] md:h-[65vh] overflow-hidden bg-black">
+            <section className="relative overflow-hidden bg-black">
                 <Image src="/images/agra/getty-images-x83xvTdlITo-unsplash.jpg" alt={g.heroTitle} fill className="object-cover opacity-70" priority sizes="100vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
-                <div className="absolute inset-0 flex items-end">
+                <div className="relative flex items-end min-h-[50vh] sm:min-h-[55vh] md:min-h-[65vh] pt-28 md:pt-36">
                     <div className="container mx-auto px-4 pb-14 md:pb-20">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: g.badge }]} className="mb-6 text-white/80" />
                             <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
                                 <MapPin className="w-3 h-3 mr-1.5" /> {g.badge}
                             </Badge>
-                            <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-bold text-white mb-5 leading-tight">
+                            <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-bold text-white mb-5 leading-tight break-keep">
                                 {g.heroTitle} <span className="text-gold-500">{g.heroHighlight}</span>
                             </h1>
                             <p className="text-lg text-white/80 font-light max-w-2xl mb-6">{g.heroSub}</p>
                             <div className="flex flex-wrap items-center gap-5 text-white/70 text-sm">
-                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> {fill(g.ratingLabel)}</span>
-                                <span className="flex items-center gap-2"><ShieldCheck className="w-4 h-4" /> Ministry of Tourism licensed</span>
+                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> {g.ratingLabel}</span>
+                                <span className="flex items-center gap-2" lang="en"><ShieldCheck className="w-4 h-4" /> Government-approved guides</span>
                             </div>
                         </div>
                     </div>
@@ -110,7 +142,7 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
             {/* Direct answer */}
             <section className="py-14 bg-white border-b border-gray-100">
                 <div className="container mx-auto px-4 max-w-4xl">
-                    <p className="text-lg text-gray-700 font-light leading-relaxed">{fill(g.directAnswer)}</p>
+                    <p className="text-lg text-gray-700 font-light leading-relaxed">{g.directAnswer}</p>
                 </div>
             </section>
 
@@ -143,7 +175,7 @@ export default async function MultilingualGuidePage({ params }: PageProps) {
                         {g.faq.map((f, i) => (
                             <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100">
                                 <h3 className="text-xl font-bold text-gray-900 mb-4">{f.q}</h3>
-                                <p className="text-gray-500 font-light leading-relaxed">{fill(f.a)}</p>
+                                <p className="text-gray-500 font-light leading-relaxed">{f.a}</p>
                             </div>
                         ))}
                     </div>

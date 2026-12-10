@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { fromPrice } from '@/lib/planPrice';
 import PlanningFromAbroad from '@/components/shared/PlanningFromAbroad';
-import { siteConfig } from '@/lib/siteConfig';
+import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 
 export const metadata: Metadata = {
     title: 'Agra Tours | Taj Mahal Private Guided Visits & Day Trips | Guide India Tours',
@@ -113,7 +113,7 @@ export default function AgraToursPage() {
     }) }} />
 
             {/* Hero */}
-            <section className="relative h-[55vh] sm:h-[60vh] md:h-[75vh] overflow-hidden bg-black">
+            <section className="relative overflow-hidden bg-black">
                 <Image
                     src="/images/agra/getty-images-x83xvTdlITo-unsplash.jpg"
                     alt="Taj Mahal at sunrise - Private Agra Tours"
@@ -123,7 +123,7 @@ export default function AgraToursPage() {
                     sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
-                <div className="absolute inset-0 flex items-end">
+                <div className="relative flex items-end min-h-[55vh] sm:min-h-[60vh] md:min-h-[75vh] pt-28 md:pt-36">
                     <div className="container mx-auto px-4 pb-16 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Agra Tours' }]} className="mb-6 text-white/80" />
@@ -136,9 +136,9 @@ export default function AgraToursPage() {
                             <p className="text-xl text-white/80 font-light max-w-2xl mb-8">
                                 Experience the Taj Mahal at sunrise with expert guides. Explore Agra Fort, Fatehpur Sikri, and the hidden gems of Mughal heritage.
                             </p>
-                            <div className="flex items-center gap-6 text-white/70 text-sm">
-                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> 4.9/5 Rating</span>
-                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> 400+ Happy Travelers</span>
+                            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-white/70 text-sm">
+                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> {siteConfig.rating.value}/5 on Google</span>
+                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> {ratingCountDisplay} reviews</span>
                                 <span className="flex items-center gap-2"><Calendar className="w-4 h-4" /> Best: Oct-Mar</span>
                             </div>
                         </div>

@@ -1,7 +1,7 @@
 # Onboarding another business or a marketing team
 
 The pieces that belong to Guide India Tours are `facts.md`, the page list inside it, and the data
-sources the guard reads (`data/plans`, `lib/siteConfig.ts`, `app/guide-booking/page.tsx`). Everything
+sources the guard reads (`data/plans`, `lib/siteConfig.ts`, `data/guidePricing.ts`). Everything
 else (policy, agents, tasks, workflows) is business-neutral.
 
 ## Access to ask for, and nothing more

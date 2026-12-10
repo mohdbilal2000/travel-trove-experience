@@ -55,7 +55,7 @@ export const siteConfig = {
   stats: { travellersGuided: "15,000+" },
 
   /** Date the prices and practical information on the site were last reviewed (ISO). */
-  contentUpdated: "2026-11-25",
+  contentUpdated: "2026-12-10",
 
   // Guide languages we can normally provide, and those arranged on request (marketing/facts.md).
   languages: ["English", "Hindi", "French", "German", "Spanish", "Italian", "Russian"],

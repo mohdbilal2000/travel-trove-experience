@@ -84,6 +84,9 @@ const Footer = () => {
                 <Link href="/golden-triangle-tours" className="text-gray-600 hover:text-maroon-700 transition-colors">Golden Triangle Package</Link>
               </li>
               <li>
+                <Link href="/private-guided-tours-india" className="text-gray-600 hover:text-maroon-700 transition-colors">Private Guided Tours</Link>
+              </li>
+              <li>
                 <Link href="/same-day-agra-tour-from-delhi" className="text-gray-600 hover:text-maroon-700 transition-colors">Same Day Agra Tour</Link>
               </li>
               <li>

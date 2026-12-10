@@ -1,12 +1,28 @@
 /**
  * Hand-written landing-page copy for multilingual tour-guide pages.
  * Targets "[language]-speaking guide in Agra / Golden Triangle" searches —
- * a real differentiator (our guides speak French, German, Italian & Spanish;
- * Japanese & Mandarin are arranged on request). Rendered by app/guide/[lang].
+ * a real differentiator (guides in French, German, Italian, Spanish and Russian;
+ * Japanese, Chinese, Portuguese, Korean and Malay are arranged on request).
+ * Rendered by app/guide/[lang].
  *
  * Keep translations natural and truthful. fr/de/it/es/ru = guides available;
  * ja/zh/pt/ko/ms = arranged on request / interpreter. Have a native speaker
  * check headings and CTAs before relying on a language for paid traffic.
+ *
+ * No price, rating or review count is typed into this file. Write a placeholder and the
+ * page fills it (fillGuideCopy below, called by app/guide/[lang]/page.tsx); a placeholder
+ * the page does not know stops the build.
+ *
+ *   {agraDay}       Starting price of the Same Day Agra Tour (plan 2001 in data/plans), in
+ *                   US dollars per adult, as a bare number. Write the currency around it in
+ *                   the language's own style: "{agraDay} $", "US$ {agraDay}", "{agraDay}ドル".
+ *   {rating}        Google rating with the language's decimal mark: "4,9" or "4.9".
+ *   {reviewsFloor}  Google review count rounded down to the hundred (442 gives 400). Use it
+ *                   wherever the wording is "more than N".
+ *   {count}         Exact Google review count. Never after "more than".
+ *
+ * The licensing body is not named: say government-approved or state-licensed, as
+ * marketing/facts.md does.
  */
 
 export type GuideLang = {
@@ -30,8 +46,46 @@ export type GuideLang = {
     ctaText: string;
     ctaBtn: string;
     altBtn: string;
-    ratingLabel: string;   // "{count}" is replaced with the live review count
+    ratingLabel: string;   // chip under the hero, e.g. "{rating}/5 · more than {reviewsFloor} Google reviews"
 };
+
+/** The figures behind the placeholders. The page reads each from its own source. */
+export type GuideCopyValues = {
+    agraDay: string;
+    rating: string;
+    reviewsFloor: string;
+    count: string;
+};
+
+/** One language block with every placeholder filled. Throws on a placeholder it does not know. */
+export function fillGuideCopy(g: GuideLang, values: GuideCopyValues): GuideLang {
+    const fill = (text: string) =>
+        text.replace(/\{(\w+)\}/g, (whole, key: string) => {
+            if (!Object.prototype.hasOwnProperty.call(values, key)) {
+                throw new Error(`Unknown placeholder ${whole} in the "${g.code}" guide copy`);
+            }
+            return values[key as keyof GuideCopyValues];
+        });
+    return {
+        ...g,
+        title: fill(g.title),
+        description: fill(g.description),
+        badge: fill(g.badge),
+        heroTitle: fill(g.heroTitle),
+        heroHighlight: fill(g.heroHighlight),
+        heroSub: fill(g.heroSub),
+        directAnswer: fill(g.directAnswer),
+        includedHeading: fill(g.includedHeading),
+        included: g.included.map(fill),
+        faqHeading: fill(g.faqHeading),
+        faq: g.faq.map(({ q, a }) => ({ q: fill(q), a: fill(a) })),
+        ctaHeading: fill(g.ctaHeading),
+        ctaText: fill(g.ctaText),
+        ctaBtn: fill(g.ctaBtn),
+        altBtn: fill(g.altBtn),
+        ratingLabel: fill(g.ratingLabel),
+    };
+}
 
 export const guideLangs: GuideLang[] = [
     {
@@ -40,12 +94,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'available',
         label: 'Français',
         title: "Guide francophone à Agra & Triangle d'Or | Guide India Tours",
-        description: "Guide touristique francophone agréé à Agra et pour le Triangle d'Or (Delhi, Agra, Jaipur). Taj Mahal, Fort d'Agra, visites privées. Noté 4,9/5 par plus de 400 voyageurs.",
+        description: "Guide touristique francophone agréé à Agra et pour le Triangle d'Or (Delhi, Agra, Jaipur). Taj Mahal, Fort d'Agra, visites privées. Noté {rating}/5 par plus de {reviewsFloor} voyageurs.",
         badge: 'Agra, Inde',
         heroTitle: 'Guide touristique',
         heroHighlight: 'francophone',
         heroSub: "Un guide privé agréé par l'État, parlant français, pour le Taj Mahal, le Fort d'Agra et tout le Triangle d'Or.",
-        directAnswer: "Guide India Tours propose des guides privés francophones et agréés par le ministère du Tourisme à Agra et pour tout le Triangle d'Or (Delhi, Agra, Jaipur). Vous visitez le Taj Mahal, le Fort d'Agra et Fatehpur Sikri avec des explications claires en français, une voiture privée climatisée et un chauffeur. Noté 4,9/5 par plus de {count} voyageurs sur Google. Les circuits privés commencent à partir de 49 $ par personne. Le Taj Mahal est fermé le vendredi.",
+        directAnswer: "Guide India Tours propose des guides privés francophones, agréés par l'État, à Agra et pour tout le Triangle d'Or (Delhi, Agra, Jaipur). Vous visitez le Taj Mahal, le Fort d'Agra et Fatehpur Sikri avec des explications claires en français, une voiture privée climatisée et un chauffeur. Noté {rating}/5 par plus de {reviewsFloor} voyageurs sur Google. Une visite privée d'une journée à Agra commence à partir de {agraDay} $ par adulte. Le Taj Mahal est fermé le vendredi.",
         includedHeading: 'Ce qui est inclus',
         included: [
             'Guide privé agréé parlant français',
@@ -56,13 +110,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Questions fréquentes',
         faq: [
             { q: 'Proposez-vous un guide parlant français à Agra ?', a: "Oui. Nous proposons des guides privés agréés parlant français pour le Taj Mahal, le Fort d'Agra et le Triangle d'Or. Précisez vos dates lors de votre demande." },
-            { q: 'Combien coûte une visite privée ?', a: 'Une visite privée d’une journée à Agra commence à partir de 49 $ par personne. Contactez-nous sur WhatsApp pour un devis personnalisé.' },
+            { q: 'Combien coûte une visite privée ?', a: 'Une visite privée d’une journée à Agra commence à partir de {agraDay} $ par adulte. Contactez-nous sur WhatsApp pour un devis personnalisé.' },
         ],
         ctaHeading: 'Réservez un guide francophone',
         ctaText: "Indiquez-nous vos dates et vos centres d'intérêt — nous créerons un itinéraire privé sur mesure.",
         ctaBtn: 'Demander un devis',
         altBtn: 'Voir les circuits',
-        ratingLabel: '4,9/5 · plus de {count} avis Google',
+        ratingLabel: '{rating}/5 · plus de {reviewsFloor} avis Google',
     },
     {
         code: 'es',
@@ -70,12 +124,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'available',
         label: 'Español',
         title: 'Guía en español en Agra y el Triángulo de Oro | Guide India Tours',
-        description: 'Guía turístico privado en español en Agra y el Triángulo de Oro (Delhi, Agra, Jaipur). Taj Mahal, Fuerte de Agra, visitas privadas. Valorado 4,9/5 por más de 400 viajeros.',
+        description: 'Guía turístico privado en español en Agra y el Triángulo de Oro (Delhi, Agra, Jaipur). Taj Mahal, Fuerte de Agra, visitas privadas. Valorado {rating}/5 por más de {reviewsFloor} viajeros.',
         badge: 'Agra, India',
         heroTitle: 'Guía turístico',
         heroHighlight: 'en español',
         heroSub: 'Un guía privado con licencia oficial, que habla español, para el Taj Mahal, el Fuerte de Agra y todo el Triángulo de Oro.',
-        directAnswer: 'Guide India Tours ofrece guías privados en español con licencia del Ministerio de Turismo en Agra y en todo el Triángulo de Oro (Delhi, Agra, Jaipur). Visitarás el Taj Mahal, el Fuerte de Agra y Fatehpur Sikri con explicaciones claras en español, un coche privado con aire acondicionado y chófer. Valorado 4,9/5 por más de {count} viajeros en Google. Las visitas privadas empiezan desde 49 $ por persona. El Taj Mahal cierra los viernes.',
+        directAnswer: 'Guide India Tours ofrece guías privados en español con licencia oficial en Agra y en todo el Triángulo de Oro (Delhi, Agra, Jaipur). Visitarás el Taj Mahal, el Fuerte de Agra y Fatehpur Sikri con explicaciones claras en español, un coche privado con aire acondicionado y chófer. Valorado {rating}/5 por más de {reviewsFloor} viajeros en Google. Una visita privada de un día en Agra empieza desde {agraDay} $ por adulto. El Taj Mahal cierra los viernes.',
         includedHeading: 'Qué incluye',
         included: [
             'Guía privado con licencia que habla español',
@@ -86,13 +140,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Preguntas frecuentes',
         faq: [
             { q: '¿Tienen guía que hable español en Agra?', a: 'Sí. Ofrecemos guías privados con licencia que hablan español para el Taj Mahal, el Fuerte de Agra y el Triángulo de Oro. Indícanos tus fechas al reservar.' },
-            { q: '¿Cuánto cuesta una visita privada?', a: 'Una visita privada de un día en Agra empieza desde 49 $ por persona. Escríbenos por WhatsApp para un presupuesto personalizado.' },
+            { q: '¿Cuánto cuesta una visita privada?', a: 'Una visita privada de un día en Agra empieza desde {agraDay} $ por adulto. Escríbenos por WhatsApp para un presupuesto personalizado.' },
         ],
         ctaHeading: 'Reserva un guía en español',
         ctaText: 'Dinos tus fechas e intereses y crearemos un itinerario privado a tu medida.',
         ctaBtn: 'Pedir presupuesto',
         altBtn: 'Ver los tours',
-        ratingLabel: '4,9/5 · más de {count} reseñas en Google',
+        ratingLabel: '{rating}/5 · más de {reviewsFloor} reseñas en Google',
     },
     {
         code: 'de',
@@ -100,12 +154,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'available',
         label: 'Deutsch',
         title: 'Deutschsprachiger Reiseführer in Agra & Goldenes Dreieck | Guide India Tours',
-        description: 'Privater, lizenzierter deutschsprachiger Reiseführer in Agra und für das Goldene Dreieck (Delhi, Agra, Jaipur). Taj Mahal, Agra Fort, private Touren. 4,9/5 von über 400 Reisenden.',
+        description: 'Privater, lizenzierter deutschsprachiger Reiseführer in Agra und für das Goldene Dreieck (Delhi, Agra, Jaipur). Taj Mahal, Agra Fort, private Touren. {rating}/5 von über {reviewsFloor} Reisenden.',
         badge: 'Agra, Indien',
         heroTitle: 'Reiseführer auf',
         heroHighlight: 'Deutsch',
         heroSub: 'Ein privater, staatlich lizenzierter Guide, der Deutsch spricht, für das Taj Mahal, Agra Fort und das gesamte Goldene Dreieck.',
-        directAnswer: 'Guide India Tours bietet private, vom Tourismusministerium lizenzierte deutschsprachige Reiseführer in Agra und im gesamten Goldenen Dreieck (Delhi, Agra, Jaipur). Sie besuchen das Taj Mahal, Agra Fort und Fatehpur Sikri mit klaren Erklärungen auf Deutsch, einem privaten klimatisierten Auto und Fahrer. Mit 4,9/5 von über {count} Reisenden auf Google bewertet. Private Touren ab 49 $ pro Person. Das Taj Mahal ist freitags geschlossen.',
+        directAnswer: 'Guide India Tours bietet private, staatlich lizenzierte deutschsprachige Reiseführer in Agra und im gesamten Goldenen Dreieck (Delhi, Agra, Jaipur). Sie besuchen das Taj Mahal, Agra Fort und Fatehpur Sikri mit klaren Erklärungen auf Deutsch, einem privaten klimatisierten Auto und Fahrer. Mit {rating}/5 von über {reviewsFloor} Reisenden auf Google bewertet. Eine private Tagestour in Agra beginnt ab {agraDay} $ pro Erwachsenen. Das Taj Mahal ist freitags geschlossen.',
         includedHeading: 'Inklusivleistungen',
         included: [
             'Privater lizenzierter Guide, der Deutsch spricht',
@@ -116,13 +170,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Häufige Fragen',
         faq: [
             { q: 'Bieten Sie einen deutschsprachigen Guide in Agra an?', a: 'Ja. Wir bieten private, lizenzierte deutschsprachige Guides für das Taj Mahal, Agra Fort und das Goldene Dreieck. Nennen Sie uns bei der Anfrage Ihre Reisedaten.' },
-            { q: 'Was kostet eine private Tour?', a: 'Eine private Tagestour in Agra beginnt ab 49 $ pro Person. Schreiben Sie uns über WhatsApp für ein individuelles Angebot.' },
+            { q: 'Was kostet eine private Tour?', a: 'Eine private Tagestour in Agra beginnt ab {agraDay} $ pro Erwachsenen. Schreiben Sie uns über WhatsApp für ein individuelles Angebot.' },
         ],
         ctaHeading: 'Buchen Sie einen deutschsprachigen Guide',
         ctaText: 'Nennen Sie uns Ihre Reisedaten und Interessen — wir erstellen eine private, maßgeschneiderte Route.',
         ctaBtn: 'Angebot anfordern',
         altBtn: 'Touren ansehen',
-        ratingLabel: '4,9/5 · über {count} Google-Bewertungen',
+        ratingLabel: '{rating}/5 · über {reviewsFloor} Google-Bewertungen',
     },
     {
         code: 'it',
@@ -130,12 +184,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'available',
         label: 'Italiano',
         title: "Guida in italiano ad Agra e Triangolo d'Oro | Guide India Tours",
-        description: "Guida turistica privata in italiano ad Agra e per il Triangolo d'Oro (Delhi, Agra, Jaipur). Taj Mahal, Forte di Agra, tour privati. Valutata 4,9/5 da oltre 400 viaggiatori.",
+        description: "Guida turistica privata in italiano ad Agra e per il Triangolo d'Oro (Delhi, Agra, Jaipur). Taj Mahal, Forte di Agra, tour privati. Valutata {rating}/5 da oltre {reviewsFloor} viaggiatori.",
         badge: 'Agra, India',
         heroTitle: 'Guida turistica in',
         heroHighlight: 'italiano',
         heroSub: "Una guida privata con licenza statale, che parla italiano, per il Taj Mahal, il Forte di Agra e tutto il Triangolo d'Oro.",
-        directAnswer: "Guide India Tours offre guide private in italiano con licenza del Ministero del Turismo ad Agra e in tutto il Triangolo d'Oro (Delhi, Agra, Jaipur). Visiterai il Taj Mahal, il Forte di Agra e Fatehpur Sikri con spiegazioni chiare in italiano, un'auto privata con aria condizionata e autista. Valutata 4,9/5 da oltre {count} viaggiatori su Google. I tour privati partono da 49 $ a persona. Il Taj Mahal è chiuso il venerdì.",
+        directAnswer: "Guide India Tours offre guide private in italiano con licenza statale ad Agra e in tutto il Triangolo d'Oro (Delhi, Agra, Jaipur). Visiterai il Taj Mahal, il Forte di Agra e Fatehpur Sikri con spiegazioni chiare in italiano, un'auto privata con aria condizionata e autista. Valutata {rating}/5 da oltre {reviewsFloor} viaggiatori su Google. Un tour privato di un giorno ad Agra parte da {agraDay} $ per adulto. Il Taj Mahal è chiuso il venerdì.",
         includedHeading: 'Cosa è incluso',
         included: [
             'Guida privata con licenza che parla italiano',
@@ -146,13 +200,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Domande frequenti',
         faq: [
             { q: 'Avete una guida che parla italiano ad Agra?', a: 'Sì. Offriamo guide private con licenza che parlano italiano per il Taj Mahal, il Forte di Agra e il Triangolo d’Oro. Indicaci le tue date al momento della richiesta.' },
-            { q: 'Quanto costa un tour privato?', a: 'Un tour privato di un giorno ad Agra parte da 49 $ a persona. Scrivici su WhatsApp per un preventivo personalizzato.' },
+            { q: 'Quanto costa un tour privato?', a: 'Un tour privato di un giorno ad Agra parte da {agraDay} $ per adulto. Scrivici su WhatsApp per un preventivo personalizzato.' },
         ],
         ctaHeading: 'Prenota una guida in italiano',
         ctaText: 'Dicci le tue date e i tuoi interessi: creeremo un itinerario privato su misura.',
         ctaBtn: 'Richiedi un preventivo',
         altBtn: 'Vedi i tour',
-        ratingLabel: '4,9/5 · oltre {count} recensioni Google',
+        ratingLabel: '{rating}/5 · oltre {reviewsFloor} recensioni Google',
     },
     {
         code: 'ja',
@@ -160,12 +214,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'on-request',
         label: '日本語',
         title: 'アグラ・ゴールデントライアングルの日本語ガイド | Guide India Tours',
-        description: 'アグラとゴールデントライアングル（デリー・アグラ・ジャイプル）の日本語対応プライベートガイド。タージ・マハル、アグラ城。4.9/5、400人以上の口コミ。',
+        description: 'アグラとゴールデントライアングル（デリー・アグラ・ジャイプル）の政府公認プライベートガイド。日本語対応のガイドまたは通訳はリクエストに応じて手配。タージ・マハル、アグラ城。{rating}/5、{reviewsFloor}人以上の口コミ。',
         badge: 'インド・アグラ',
         heroTitle: 'アグラの',
         heroHighlight: '日本語ガイド',
         heroSub: 'タージ・マハル、アグラ城、ゴールデントライアングルを巡る、政府公認のプライベートガイド（日本語対応はリクエストに応じて手配）。',
-        directAnswer: 'Guide India Toursは、アグラおよびゴールデントライアングル（デリー・アグラ・ジャイプル）で、政府公認のプライベートガイドをご用意します。日本語対応のガイドまたは通訳はリクエストに応じて手配いたします。専用のエアコン付き車両とドライバーで、タージ・マハル、アグラ城、ファテープル・シークリーを巡ります。Googleで{count}人以上から4.9/5の評価。プライベートツアーは1人あたり49ドルから。タージ・マハルは金曜定休です。',
+        directAnswer: 'Guide India Toursは、アグラおよびゴールデントライアングル（デリー・アグラ・ジャイプル）で、政府公認のプライベートガイドをご用意します。日本語対応のガイドまたは通訳はリクエストに応じて手配いたします。専用のエアコン付き車両とドライバーで、タージ・マハル、アグラ城、ファテープル・シークリーを巡ります。Googleで{reviewsFloor}人以上から{rating}/5の評価。アグラの1日プライベートツアーは大人1名あたり{agraDay}ドルからです。タージ・マハルは金曜定休です。',
         includedHeading: '含まれるもの',
         included: [
             '政府公認のプライベートガイド（日本語はリクエストで手配）',
@@ -176,13 +230,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'よくある質問',
         faq: [
             { q: 'アグラで日本語ガイドをお願いできますか？', a: 'はい。リクエストに応じて、日本語対応のガイドまたは通訳を手配します。ご予約時に日程をお知らせください。' },
-            { q: 'プライベートツアーの料金は？', a: 'アグラの1日プライベートツアーは1人あたり49ドルからです。WhatsAppでお見積もりをご依頼ください。' },
+            { q: 'プライベートツアーの料金は？', a: 'アグラの1日プライベートツアーは大人1名あたり{agraDay}ドルからです。WhatsAppでお見積もりをご依頼ください。' },
         ],
         ctaHeading: '日本語ガイドを予約',
         ctaText: 'ご希望の日程と関心をお知らせください。専用のプライベート旅程をお作りします。',
         ctaBtn: '見積もりを依頼',
         altBtn: 'ツアーを見る',
-        ratingLabel: '4.9/5 · Google口コミ{count}件以上',
+        ratingLabel: '{rating}/5 · Google口コミ{reviewsFloor}件以上',
     },
     {
         code: 'zh',
@@ -191,12 +245,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'on-request',
         label: '中文',
         title: '阿格拉及金三角中文导游 | Guide India Tours',
-        description: '阿格拉及金三角（德里、阿格拉、斋浦尔）中文私人导游。泰姬陵、阿格拉堡、私人游览。谷歌4.9/5，400多名旅客好评。',
+        description: '阿格拉及金三角（德里、阿格拉、斋浦尔）政府持证私人导游，中文导游或翻译可应要求安排。泰姬陵、阿格拉堡、私人游览。谷歌{rating}/5，{reviewsFloor}多名旅客好评。',
         badge: '印度·阿格拉',
         heroTitle: '阿格拉',
         heroHighlight: '中文导游',
         heroSub: '政府持证私人导游，带您游览泰姬陵、阿格拉堡和整个金三角（中文导游或翻译可应要求安排）。',
-        directAnswer: 'Guide India Tours 在阿格拉及整个金三角（德里、阿格拉、斋浦尔）提供政府持证的私人导游。中文导游或翻译可应要求安排。您将乘坐专属空调车辆，由司机陪同，游览泰姬陵、阿格拉堡和法塔赫布尔西格里。谷歌评分4.9/5，获{count}多名旅客好评。私人游览每人49美元起。泰姬陵每周五闭馆。',
+        directAnswer: 'Guide India Tours 在阿格拉及整个金三角（德里、阿格拉、斋浦尔）提供政府持证的私人导游。中文导游或翻译可应要求安排。您将乘坐专属空调车辆，由司机陪同，游览泰姬陵、阿格拉堡和法塔赫布尔西格里。谷歌评分{rating}/5，获{reviewsFloor}多名旅客好评。阿格拉一日私人游览每位成人{agraDay}美元起。泰姬陵每周五闭馆。',
         includedHeading: '包含内容',
         included: [
             '政府持证私人导游（中文可应要求安排）',
@@ -207,13 +261,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: '常见问题',
         faq: [
             { q: '在阿格拉可以安排中文导游吗？', a: '可以。我们可应要求安排中文导游或翻译。预订时请告知您的日期。' },
-            { q: '私人游览费用是多少？', a: '阿格拉一日私人游览每人49美元起。请通过 WhatsApp 联系我们获取报价。' },
+            { q: '私人游览费用是多少？', a: '阿格拉一日私人游览每位成人{agraDay}美元起。请通过 WhatsApp 联系我们获取报价。' },
         ],
         ctaHeading: '预订中文导游',
         ctaText: '告诉我们您的日期和兴趣，我们将为您定制专属行程。',
         ctaBtn: '获取报价',
         altBtn: '查看行程',
-        ratingLabel: '4.9/5 · 超过 {count} 条谷歌评价',
+        ratingLabel: '{rating}/5 · 超过 {reviewsFloor} 条谷歌评价',
     },
     {
         code: 'ru',
@@ -221,12 +275,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'available',
         label: 'Русский',
         title: 'Русскоязычный гид в Агре и Золотом треугольнике | Guide India Tours',
-        description: 'Лицензированный русскоязычный частный гид в Агре и по Золотому треугольнику (Дели, Агра, Джайпур). Тадж-Махал, форт Агра, частные туры. Рейтинг 4,9/5, более 400 путешественников.',
+        description: 'Лицензированный русскоязычный частный гид в Агре и по Золотому треугольнику (Дели, Агра, Джайпур). Тадж-Махал, форт Агра, частные туры. Рейтинг {rating}/5, более {reviewsFloor} путешественников.',
         badge: 'Агра, Индия',
         heroTitle: 'Гид в Агре на',
         heroHighlight: 'русском языке',
         heroSub: 'Частный гид с государственной лицензией, говорящий по-русски, для Тадж-Махала, форта Агра и всего Золотого треугольника.',
-        directAnswer: 'Guide India Tours предоставляет частных русскоязычных гидов с лицензией Министерства туризма в Агре и по всему Золотому треугольнику (Дели, Агра, Джайпур). Вы осмотрите Тадж-Махал, форт Агра и Фатехпур-Сикри с понятными объяснениями на русском языке, на частном автомобиле с кондиционером и с водителем. Рейтинг 4,9/5 по отзывам более {count} путешественников в Google. Частные туры — от 49 $ на человека. Тадж-Махал закрыт по пятницам.',
+        directAnswer: 'Guide India Tours предоставляет частных русскоязычных гидов с государственной лицензией в Агре и по всему Золотому треугольнику (Дели, Агра, Джайпур). Вы осмотрите Тадж-Махал, форт Агра и Фатехпур-Сикри с понятными объяснениями на русском языке, на частном автомобиле с кондиционером и с водителем. Рейтинг {rating}/5 по отзывам более {reviewsFloor} путешественников в Google. Частная однодневная экскурсия по Агре стоит от {agraDay} $ на взрослого. Тадж-Махал закрыт по пятницам.',
         includedHeading: 'Что включено',
         included: [
             'Частный лицензированный гид, говорящий по-русски',
@@ -237,13 +291,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Часто задаваемые вопросы',
         faq: [
             { q: 'Есть ли у вас русскоговорящий гид в Агре?', a: 'Да. Мы предоставляем частных лицензированных гидов, говорящих по-русски, для Тадж-Махала, форта Агра и Золотого треугольника. Укажите даты при запросе.' },
-            { q: 'Сколько стоит частная экскурсия?', a: 'Частная однодневная экскурсия по Агре стоит от 49 $ на человека. Напишите нам в WhatsApp для индивидуального расчёта.' },
+            { q: 'Сколько стоит частная экскурсия?', a: 'Частная однодневная экскурсия по Агре стоит от {agraDay} $ на взрослого. Напишите нам в WhatsApp для индивидуального расчёта.' },
         ],
         ctaHeading: 'Закажите гида на русском языке',
         ctaText: 'Сообщите нам даты и интересы — мы составим индивидуальный частный маршрут.',
         ctaBtn: 'Запросить расчёт',
         altBtn: 'Смотреть туры',
-        ratingLabel: '4,9/5 · более {count} отзывов в Google',
+        ratingLabel: '{rating}/5 · более {reviewsFloor} отзывов в Google',
     },
     {
         code: 'pt',
@@ -252,12 +306,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'on-request',
         label: 'Português',
         title: 'Guia em português em Agra e no Triângulo Dourado | Guide India Tours',
-        description: 'Guia turístico privado licenciado em Agra e no Triângulo Dourado (Délhi, Agra, Jaipur). Taj Mahal, Forte de Agra, passeios privados. Nota 4,9/5 de mais de 400 viajantes. Guia em português sob solicitação.',
+        description: 'Guia turístico privado licenciado em Agra e no Triângulo Dourado (Délhi, Agra, Jaipur). Taj Mahal, Forte de Agra, passeios privados. Nota {rating}/5 de mais de {reviewsFloor} viajantes. Guia em português sob solicitação.',
         badge: 'Agra, Índia',
         heroTitle: 'Guia turístico em',
         heroHighlight: 'português',
         heroSub: 'Um guia privado licenciado pelo governo para o Taj Mahal, o Forte de Agra e todo o Triângulo Dourado (guia ou intérprete em português organizado sob solicitação).',
-        directAnswer: 'A Guide India Tours oferece guias privados licenciados pelo Ministério do Turismo em Agra e em todo o Triângulo Dourado (Délhi, Agra, Jaipur). Um guia ou intérprete em português é organizado sob solicitação. Você visita o Taj Mahal, o Forte de Agra e Fatehpur Sikri com carro privado com ar-condicionado e motorista. Nota 4,9/5 de mais de {count} viajantes no Google. Os passeios privados começam em US$ 49 por pessoa. O Taj Mahal fecha às sextas-feiras.',
+        directAnswer: 'A Guide India Tours oferece guias privados licenciados pelo governo em Agra e em todo o Triângulo Dourado (Délhi, Agra, Jaipur). Um guia ou intérprete em português é organizado sob solicitação. Você visita o Taj Mahal, o Forte de Agra e Fatehpur Sikri com carro privado com ar-condicionado e motorista. Nota {rating}/5 de mais de {reviewsFloor} viajantes no Google. Um passeio privado de um dia em Agra começa em US$ {agraDay} por adulto. O Taj Mahal fecha às sextas-feiras.',
         includedHeading: 'O que está incluído',
         included: [
             'Guia privado licenciado (português sob solicitação)',
@@ -268,13 +322,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Perguntas frequentes',
         faq: [
             { q: 'Vocês têm guia que fala português em Agra?', a: 'Organizamos um guia ou intérprete em português sob solicitação. Informe suas datas ao fazer o pedido.' },
-            { q: 'Quanto custa um passeio privado?', a: 'Um passeio privado de um dia em Agra começa em US$ 49 por pessoa. Fale conosco pelo WhatsApp para um orçamento personalizado.' },
+            { q: 'Quanto custa um passeio privado?', a: 'Um passeio privado de um dia em Agra começa em US$ {agraDay} por adulto. Fale conosco pelo WhatsApp para um orçamento personalizado.' },
         ],
         ctaHeading: 'Reserve um guia em português',
         ctaText: 'Diga-nos suas datas e seus interesses — criaremos um roteiro privado sob medida.',
         ctaBtn: 'Pedir orçamento',
         altBtn: 'Ver passeios',
-        ratingLabel: '4,9/5 · mais de {count} avaliações no Google',
+        ratingLabel: '{rating}/5 · mais de {reviewsFloor} avaliações no Google',
     },
     {
         code: 'ko',
@@ -282,12 +336,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'on-request',
         label: '한국어',
         title: '아그라 및 골든 트라이앵글 한국어 가이드 | Guide India Tours',
-        description: '아그라와 골든 트라이앵글(델리·아그라·자이푸르) 한국어 프라이빗 가이드. 타지마할, 아그라 성, 프라이빗 투어. 구글 4.9/5, 400명 이상의 후기. 한국어 가이드·통역은 요청 시 준비해 드립니다.',
+        description: '아그라와 골든 트라이앵글(델리·아그라·자이푸르) 한국어 프라이빗 가이드. 타지마할, 아그라 성, 프라이빗 투어. 구글 {rating}/5, {reviewsFloor}명 이상의 후기. 한국어 가이드·통역은 요청 시 준비해 드립니다.',
         badge: '인도·아그라',
         heroTitle: '아그라',
         heroHighlight: '한국어 가이드',
         heroSub: '타지마할, 아그라 성, 골든 트라이앵글을 함께하는 정부 공인 프라이빗 가이드 (한국어 가이드 또는 통역은 요청 시 준비).',
-        directAnswer: 'Guide India Tours는 아그라와 골든 트라이앵글(델리·아그라·자이푸르)에서 정부 공인 프라이빗 가이드를 제공합니다. 한국어 가이드 또는 통역은 요청 시 준비해 드립니다. 전용 에어컨 차량과 기사와 함께 타지마할, 아그라 성, 파테푸르 시크리를 둘러보실 수 있습니다. 구글에서 {count}명 이상의 여행자로부터 4.9/5 평점을 받았습니다. 프라이빗 투어는 1인당 49달러부터입니다. 타지마할은 금요일에 휴관합니다.',
+        directAnswer: 'Guide India Tours는 아그라와 골든 트라이앵글(델리·아그라·자이푸르)에서 정부 공인 프라이빗 가이드를 제공합니다. 한국어 가이드 또는 통역은 요청 시 준비해 드립니다. 전용 에어컨 차량과 기사와 함께 타지마할, 아그라 성, 파테푸르 시크리를 둘러보실 수 있습니다. 구글에서 {reviewsFloor}명 이상의 여행자로부터 {rating}/5 평점을 받았습니다. 아그라 1일 프라이빗 투어는 성인 1인당 {agraDay}달러부터입니다. 타지마할은 금요일에 휴관합니다.',
         includedHeading: '포함 사항',
         included: [
             '정부 공인 프라이빗 가이드 (한국어는 요청 시 준비)',
@@ -298,13 +352,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: '자주 묻는 질문',
         faq: [
             { q: '아그라에서 한국어 가이드를 이용할 수 있나요?', a: '네. 요청 시 한국어 가이드 또는 통역을 준비해 드립니다. 예약 시 일정을 알려 주세요.' },
-            { q: '프라이빗 투어 요금은 얼마인가요?', a: '아그라 1일 프라이빗 투어는 1인당 49달러부터입니다. WhatsApp으로 맞춤 견적을 문의해 주세요.' },
+            { q: '프라이빗 투어 요금은 얼마인가요?', a: '아그라 1일 프라이빗 투어는 성인 1인당 {agraDay}달러부터입니다. WhatsApp으로 맞춤 견적을 문의해 주세요.' },
         ],
         ctaHeading: '한국어 가이드 예약',
         ctaText: '원하는 일정과 관심사를 알려 주세요. 맞춤 프라이빗 일정을 만들어 드립니다.',
         ctaBtn: '견적 요청',
         altBtn: '투어 보기',
-        ratingLabel: '4.9/5 · 구글 후기 {count}개 이상',
+        ratingLabel: '{rating}/5 · 구글 후기 {reviewsFloor}개 이상',
     },
     {
         code: 'ms',
@@ -312,12 +366,12 @@ export const guideLangs: GuideLang[] = [
         guides: 'on-request',
         label: 'Bahasa Melayu',
         title: 'Pemandu pelancong Bahasa Melayu di Agra & Segi Tiga Emas | Guide India Tours',
-        description: 'Pemandu pelancong peribadi berlesen di Agra dan Segi Tiga Emas (Delhi, Agra, Jaipur). Taj Mahal, Kubu Agra, lawatan persendirian. Penilaian 4.9/5 daripada 400+ pelancong. Pemandu atau jurubahasa Bahasa Melayu diatur atas permintaan.',
+        description: 'Pemandu pelancong peribadi berlesen di Agra dan Segi Tiga Emas (Delhi, Agra, Jaipur). Taj Mahal, Kubu Agra, lawatan persendirian. Penilaian {rating}/5 daripada {reviewsFloor}+ pelancong. Pemandu atau jurubahasa Bahasa Melayu diatur atas permintaan.',
         badge: 'Agra, India',
         heroTitle: 'Pemandu pelancong',
         heroHighlight: 'Bahasa Melayu',
         heroSub: 'Pemandu peribadi berlesen kerajaan untuk Taj Mahal, Kubu Agra dan seluruh Segi Tiga Emas (pemandu atau jurubahasa Bahasa Melayu diatur atas permintaan).',
-        directAnswer: 'Guide India Tours menyediakan pemandu peribadi berlesen Kementerian Pelancongan di Agra dan seluruh Segi Tiga Emas (Delhi, Agra, Jaipur). Pemandu atau jurubahasa Bahasa Melayu diatur atas permintaan. Anda akan melawat Taj Mahal, Kubu Agra dan Fatehpur Sikri dengan kenderaan persendirian berhawa dingin dan pemandu. Dinilai 4.9/5 oleh lebih {count} pelancong di Google. Lawatan persendirian bermula dari USD 49 seorang. Taj Mahal ditutup pada hari Jumaat.',
+        directAnswer: 'Guide India Tours menyediakan pemandu peribadi berlesen kerajaan di Agra dan seluruh Segi Tiga Emas (Delhi, Agra, Jaipur). Pemandu atau jurubahasa Bahasa Melayu diatur atas permintaan. Anda akan melawat Taj Mahal, Kubu Agra dan Fatehpur Sikri dengan kenderaan persendirian berhawa dingin dan pemandu. Dinilai {rating}/5 oleh lebih {reviewsFloor} pelancong di Google. Lawatan persendirian sehari di Agra bermula dari USD {agraDay} bagi setiap orang dewasa. Taj Mahal ditutup pada hari Jumaat.',
         includedHeading: 'Apa yang termasuk',
         included: [
             'Pemandu peribadi berlesen (Bahasa Melayu atas permintaan)',
@@ -328,13 +382,13 @@ export const guideLangs: GuideLang[] = [
         faqHeading: 'Soalan lazim',
         faq: [
             { q: 'Adakah anda ada pemandu Bahasa Melayu di Agra?', a: 'Kami mengatur pemandu atau jurubahasa Bahasa Melayu atas permintaan. Sila nyatakan tarikh anda semasa membuat permintaan.' },
-            { q: 'Berapakah kos lawatan persendirian?', a: 'Lawatan persendirian sehari di Agra bermula dari USD 49 seorang. Hubungi kami melalui WhatsApp untuk sebut harga yang disesuaikan.' },
+            { q: 'Berapakah kos lawatan persendirian?', a: 'Lawatan persendirian sehari di Agra bermula dari USD {agraDay} bagi setiap orang dewasa. Hubungi kami melalui WhatsApp untuk sebut harga yang disesuaikan.' },
         ],
         ctaHeading: 'Tempah pemandu Bahasa Melayu',
         ctaText: 'Beritahu kami tarikh dan minat anda — kami akan sediakan itinerari persendirian mengikut citarasa anda.',
         ctaBtn: 'Minta sebut harga',
         altBtn: 'Lihat lawatan',
-        ratingLabel: '4.9/5 · lebih {count} ulasan Google',
+        ratingLabel: '{rating}/5 · lebih {reviewsFloor} ulasan Google',
     },
 ];
 

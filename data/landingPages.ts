@@ -5,11 +5,25 @@
  * Every fact here comes from this site's own plan data, its Taj Mahal guides,
  * its blog or the company's itinerary documents. Prices are NOT typed in the
  * copy: the options table reads them from the plan records so the page can
- * never disagree with /plans.
+ * never disagree with /plans. Where a sentence or a title does state a price or a
+ * trip length, it reads it from the plan record through lib/planLookup.ts.
  */
 
+import { servicesProvided } from "@/data/servicesProvided";
+import { guideLanguagesAnd, onRequestLanguagesAnd } from "@/lib/guideLanguages";
+import { planById, planDays, planUsd } from "@/lib/planLookup";
+
 export type LandingFaq = { question: string; answer: string };
-export type LandingSection = { heading: string; paragraphs?: string[]; bullets?: string[]; table?: { head: string[]; rows: string[][] } };
+export type LandingSection = {
+  heading: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  /** A list of named items: the term is set in bold, the text follows it. */
+  terms?: { term: string; text: string }[];
+  table?: { head: string[]; rows: string[][] };
+  /** Internal links shown under the section. */
+  links?: { href: string; label: string }[];
+};
 
 export type LandingConfig = {
   slug: string;
@@ -35,7 +49,7 @@ export type LandingConfig = {
 
 export const sameDayAgra: LandingConfig = {
   slug: "same-day-agra-tour-from-delhi",
-  metaTitle: "Same Day Agra Tour from Delhi by Private Car, From $149 | Guide India Tours",
+  metaTitle: `Same Day Agra Tour from Delhi by Private Car, From ${planUsd(2001)} | Guide India Tours`,
   metaDescription:
     "Private same-day Taj Mahal tour from Delhi with an English-speaking guide, air-conditioned car and all monument entrance fees. Delhi to Agra is about 230 km, 3.5 to 4 hours each way.",
   badge: "Updated 2026",
@@ -419,4 +433,140 @@ export const photographyTour: LandingConfig = {
   whatsappText: "Hi Guide India Tours! I'd like a quote for the Golden Triangle Photography Tour.",
 };
 
-export const landingPages = [sameDayAgra, taj_sunrise, rajasthan10, lastMinute, photographyTour];
+/* ------------------------------------------------------------------ */
+/* Private guided tours of India: the hub for "india guided tours",    */
+/* "india private tours" and their variants.                           */
+/* ------------------------------------------------------------------ */
+
+/** The private tours shown on the hub, shortest first. All are private: no shared transport. */
+const HUB = { delhiDay: 1001, agraDay: 2001, goldenTriangle: 1, withUdaipur: 4009, withJodhpur: 4005, withRanthambore: 4017, withJaisalmer: 4013, rajasthan: 9, allRajasthan: 4035, custom: 6 } as const;
+
+const perAdult = (id: number): string => `${planUsd(id)} per adult`;
+const tripRow = (time: string, route: string, id: number): string[] => [time, `${route} (${planById(id).title})`, planUsd(id)];
+
+export const privateGuidedIndia: LandingConfig = {
+  slug: "private-guided-tours-india",
+  metaTitle: `Private Guided Tours of India, From ${planUsd(HUB.delhiDay)} | Guide India Tours`,
+  metaDescription: `Private guided tours of India: Delhi, Agra, Jaipur and Rajasthan with a government-approved guide, car and driver. Day tours from ${planUsd(HUB.delhiDay)}, ${planDays(HUB.goldenTriangle)} days from ${planUsd(HUB.goldenTriangle)}.`,
+  badge: "Updated 2026",
+  h1: "Private Guided Tours of India",
+  subtitle: "Delhi, Agra, Jaipur and Rajasthan with a government-approved guide, a private air-conditioned vehicle and a professional driver.",
+  quick: [
+    { lead: "Where we take you:", text: "the Golden Triangle of Delhi, Agra and Jaipur, and on into Rajasthan: Udaipur, Jodhpur, Jaisalmer, Ranthambore and other cities." },
+    { lead: "What private means:", text: "the guide, the vehicle and the driver are for your party only. You are not joined to other travelers." },
+    { lead: "How long:", text: `from a single day to the ${planDays(HUB.allRajasthan)}-day route through Rajasthan. Our private Golden Triangle tours start at ${planDays(HUB.goldenTriangle)} days.` },
+    { lead: "Starting prices:", text: `${perAdult(HUB.delhiDay)} for a day tour and ${perAdult(HUB.goldenTriangle)} for the ${planDays(HUB.goldenTriangle)}-day ${planById(HUB.goldenTriangle).title}. Your written quote gives the exact figure.` },
+    { lead: "Booking:", text: "25% advance to confirm, and the balance on arrival on the first day of the tour." },
+    { lead: "Not on Fridays:", text: "the Taj Mahal is closed every Friday, so we plan your Agra day around it." },
+  ],
+  optionsHeading: "Private guided tours to start with",
+  optionsIntro: "From a day in Delhi to the main cities of Rajasthan. Prices are per adult and a starting price; for tours with hotels they assume a typical twin-share booking in the standard hotel tier. We confirm the exact figure in a written quote.",
+  planIds: Object.values(HUB),
+  sections: [
+    {
+      heading: "What a private guided tour with us includes",
+      paragraphs: [
+        servicesProvided.intro,
+        "Hotels, meals and monument entrance fees depend on the tour you choose. Each tour page lists what is and is not included.",
+      ],
+      terms: servicesProvided.items.map((i) => ({ term: i.title, text: i.text })),
+      links: [{ href: "/services", label: "Our services in full" }],
+    },
+    {
+      heading: "How many days do you need?",
+      paragraphs: [
+        `One day covers Delhi's main monuments, or the Taj Mahal and Agra from Delhi and back. Our private Golden Triangle tours of Delhi, Agra and Jaipur start at ${planDays(HUB.goldenTriangle)} days. Adding one Rajasthan city makes it ${planDays(HUB.withUdaipur)} or ${planDays(HUB.withJaisalmer)} days, and the route through the main cities of Rajasthan takes ${planDays(HUB.allRajasthan)}.`,
+      ],
+      table: {
+        head: ["Time you have", "Route and example tour", "From, per adult"],
+        rows: [
+          tripRow("1 day in Delhi", "Delhi's monuments", HUB.delhiDay),
+          tripRow("1 day for Agra", "Delhi to the Taj Mahal and Agra, and back", HUB.agraDay),
+          tripRow(`${planDays(HUB.goldenTriangle)} days`, "Delhi, Agra and Jaipur", HUB.goldenTriangle),
+          tripRow(`${planDays(HUB.withUdaipur)} days`, "Delhi, Agra, Jaipur and Udaipur", HUB.withUdaipur),
+          tripRow(`${planDays(HUB.withJaisalmer)} days`, "Delhi, Agra, Jaipur and Jaisalmer", HUB.withJaisalmer),
+          tripRow(`${planDays(HUB.rajasthan)} days`, "Delhi, Agra, Jaipur, Jodhpur and Udaipur", HUB.rajasthan),
+          tripRow(`${planDays(HUB.allRajasthan)} days`, "The Golden Triangle and the main cities of Rajasthan", HUB.allRajasthan),
+        ],
+      },
+      links: [
+        { href: "/golden-triangle-tours", label: "Golden Triangle tours" },
+        { href: "/rajasthan-golden-triangle-tour", label: "Rajasthan and Golden Triangle route" },
+        { href: "/same-day-agra-tour-from-delhi", label: "Same day Agra tour from Delhi" },
+      ],
+    },
+    {
+      heading: "Private tour or group tour?",
+      paragraphs: [
+        "On a private tour you travel only with the people you came with. The guide, the car and the driver are yours for the trip, so you can start early for the Taj Mahal at sunrise, stay longer where you like and leave out what does not interest you.",
+        "A group tour puts you on a fixed timetable with other travelers. Which one suits you depends on your budget, how much you want to set your own pace and how many of you are traveling.",
+      ],
+      links: [
+        { href: "/private-vs-group-tour", label: "Private tour vs group tour, compared" },
+        { href: "/golden-triangle-tour-cost", label: "What a Golden Triangle tour costs" },
+      ],
+    },
+    {
+      heading: "Your guide, and the language you speak",
+      paragraphs: [
+        `Our guides are government-approved and licensed. Tours are guided in ${guideLanguagesAnd}. A guide or interpreter for ${onRequestLanguagesAnd} is arranged on request.`,
+        "The official Taj Mahal website advises visitors to hire approved guides who show their identity cards. You are welcome to ask your guide for theirs when you meet.",
+      ],
+      links: [
+        { href: "/guide-booking", label: "Book a guide only" },
+        { href: "/blog/licensed-tourist-guide-india-how-to-verify", label: "How to check a guide's license" },
+      ],
+    },
+    {
+      heading: "How booking works",
+      bullets: [
+        "Tell us your dates, how many of you are traveling and the hotel category you prefer.",
+        "We send a written quote in your own currency. It lists what is included and what is not.",
+        "You confirm with a 25% advance. The balance is paid on arrival, on the first day of the tour.",
+        "At short notice, we take bookings even one or two days before the start date, as per availability. Nothing is confirmed until we confirm it in writing.",
+      ],
+      links: [
+        { href: "/contact", label: "Send an inquiry" },
+        { href: "/refund-policy", label: "Cancellation and refunds" },
+        { href: "/last-minute-golden-triangle-tour", label: "Last minute Golden Triangle tour" },
+      ],
+    },
+    {
+      heading: "Planning around the Taj Mahal",
+      paragraphs: [
+        "The Taj Mahal is closed every Friday and opens 30 minutes before sunrise on the other six days, so the day you reach Agra matters. We plan each route so that your Taj Mahal visit does not fall on a Friday.",
+        "Children under 15 enter the Taj Mahal and the other ASI monuments free of charge. Tell us their ages when you ask for a quote.",
+      ],
+      links: [
+        { href: "/taj-mahal-opening-hours", label: "Taj Mahal opening hours" },
+        { href: "/taj-mahal-tickets", label: "Taj Mahal ticket prices" },
+        { href: "/taj-mahal-sunrise-tour", label: "Taj Mahal sunrise tour" },
+      ],
+    },
+  ],
+  faqs: [
+    { question: "What is a private guided tour of India?", answer: "A tour run for your party alone. With Guide India Tours that means a government-approved licensed guide, a private air-conditioned vehicle and a professional driver, on a route agreed with you before you travel." },
+    { question: "How much does a private guided tour of India cost?", answer: `Our private day tours start from ${perAdult(HUB.delhiDay)} in Delhi and ${perAdult(HUB.agraDay)} for Agra from Delhi. The ${planDays(HUB.goldenTriangle)}-day ${planById(HUB.goldenTriangle).title} starts from ${perAdult(HUB.goldenTriangle)}, and the ${planDays(HUB.rajasthan)}-day ${planById(HUB.rajasthan).title} from ${perAdult(HUB.rajasthan)}. These are starting prices; for tours with hotels they assume a typical twin-share booking in the standard hotel tier. Your written quote gives the exact figure.` },
+    { question: "How many days do I need for a guided tour of India?", answer: `One day covers Delhi, or the Taj Mahal and Agra from Delhi. Our private Golden Triangle tours of Delhi, Agra and Jaipur start at ${planDays(HUB.goldenTriangle)} days, adding one Rajasthan city makes it ${planDays(HUB.withUdaipur)} or ${planDays(HUB.withJaisalmer)} days, and the route through the main cities of Rajasthan takes ${planDays(HUB.allRajasthan)} days.` },
+    { question: "Are guided tours of India worth the cost?", answer: "It depends on how you like to travel. A private guide and driver take the practical side off you: monument visits, routes, timings and getting between cities. That matters most on a first visit or a short trip. Travelers who are comfortable arranging their own trains, cars and monument tickets can spend less on their own. Our pages comparing private and group tours and setting out Golden Triangle costs go through the differences." },
+    { question: "Are your guides licensed?", answer: "Yes. Our guides are government-approved licensed tourist guides. The official Taj Mahal website advises visitors to hire approved guides who show their identity cards, and you are welcome to ask to see your guide's card." },
+    { question: "Which languages do your guides speak?", answer: `${guideLanguagesAnd}. A guide or interpreter for ${onRequestLanguagesAnd} is arranged on request.` },
+    { question: "Can I book a private tour at short notice?", answer: "Yes. We take guide and transport bookings, and can arrange hotels, even one or two days before the start date. Everything is as per availability and nothing is confirmed until we confirm it in writing. In practice we usually have what guests need." },
+    { question: "How do I pay for the tour?", answer: "25% in advance to confirm the booking, and the balance on arrival on the first day of the tour. Your quote is written in your own currency." },
+    { question: "Can you change the route for us?", answer: "Yes. Customized tours are built around your interests, including photography. Tell us what you would like and we send a written quote." },
+    { question: "Is the Taj Mahal open every day?", answer: "No. The Taj Mahal is closed every Friday. We plan your Agra day around it." },
+  ],
+  related: [
+    { href: "/golden-triangle-tours", label: "Golden Triangle tours" },
+    { href: "/rajasthan-golden-triangle-tour", label: "Rajasthan and Golden Triangle tour" },
+    { href: "/same-day-agra-tour-from-delhi", label: "Same day Agra tour from Delhi" },
+    { href: "/taj-mahal-sunrise-tour", label: "Taj Mahal sunrise tour" },
+    { href: "/guide-booking", label: "Private tour guide only" },
+    { href: "/private-vs-group-tour", label: "Private tour vs group tour" },
+    { href: "/plan-your-trip", label: "Planning your trip from abroad" },
+    { href: "/plans", label: "All tour plans" },
+  ],
+  whatsappText: "Hi Guide India Tours! I'd like a quote for a private guided tour of India. Dates: ... Travelers: ... Cities: ...",
+};
+
+export const landingPages = [sameDayAgra, taj_sunrise, rajasthan10, lastMinute, photographyTour, privateGuidedIndia];

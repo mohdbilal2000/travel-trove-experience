@@ -19,7 +19,8 @@ const allowedPrices = new Set();
 for (const f of readdirSync("data/plans")) {
   for (const line of read(join("data/plans", f)).split("\n")) if (/^\s*price:/.test(line)) money(line).forEach((n) => allowedPrices.add(n));
 }
-for (const line of read("app/guide-booking/page.tsx").split("\n")) if (/price:/.test(line)) money(line).forEach((n) => allowedPrices.add(n));
+// Guide prices live in one data file; the booking form, the price table and the FAQ all read it.
+for (const line of read("data/guidePricing.ts").split("\n")) if (/^\s*(price|halfDay|fullDay):/.test(line)) money(line).forEach((n) => allowedPrices.add(n));
 const extra = read("marketing/facts.md").match(/^Allowed amounts:\s*(.+)$/m);
 if (extra) money(extra[1]).forEach((n) => allowedPrices.add(n));
 

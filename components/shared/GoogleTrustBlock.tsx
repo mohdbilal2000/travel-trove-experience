@@ -65,7 +65,7 @@ export default function GoogleTrustBlock() {
                             Government-Licensed Guides
                         </div>
                         <p className="text-sm text-gray-500 font-light mt-1">
-                            Ministry of Tourism approved · Agra specialists since {foundingDate}
+                            Based in Agra since {foundingDate} · Delhi, Agra and Jaipur
                         </p>
                         <p className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-gray-600">
                             <Clock className="w-3.5 h-3.5 text-maroon-600" /> Open 24 hours · 24/7 support

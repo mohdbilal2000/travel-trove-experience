@@ -153,6 +153,11 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                             {s.bullets && (
                                 <ul className="space-y-2 list-disc pl-6">{s.bullets.map((b) => (<li key={b}>{b}</li>))}</ul>
                             )}
+                            {s.terms && (
+                                <ul className="space-y-2.5 list-disc pl-6">
+                                    {s.terms.map((t) => (<li key={t.term}><strong className="font-semibold text-gray-900">{t.term}:</strong> {t.text}</li>))}
+                                </ul>
+                            )}
                             {s.table && (
                                 <div className="bg-white border border-gray-100 rounded-2xl p-4 md:p-6 overflow-x-auto mt-4" tabIndex={0} role="region" aria-label={s.heading}>
                                     <table className="w-full text-left text-base">
@@ -170,6 +175,17 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                                         </tbody>
                                     </table>
                                 </div>
+                            )}
+                            {s.links && (
+                                <ul className="mt-5 flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-2 text-base">
+                                    {s.links.map((l) => (
+                                        <li key={l.href}>
+                                            <Link href={l.href} className="inline-flex items-center gap-1.5 font-semibold text-maroon-600 underline underline-offset-4 hover:text-maroon-700">
+                                                {l.label} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                                            </Link>
+                                        </li>
+                                    ))}
+                                </ul>
                             )}
                         </div>
                     ))}

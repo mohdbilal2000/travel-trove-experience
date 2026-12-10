@@ -1,444 +1,273 @@
-"use client";
-
-import { useState, useEffect, useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-    MapPin,
-    Star,
-    CheckCircle,
-    Phone,
-    Shield,
-    Award,
-    Globe,
-    Languages,
-    Calendar,
-    ArrowRight,
-    Check,
-    Clock,
-    Package,
-    Plus,
-    Info,
-    ChevronRight,
-    Zap,
-    Droplets,
-    Footprints,
-    Car
-} from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import OptimizedImage from "@/components/shared/OptimizedImage";
-import RelatedPages from "@/components/shared/RelatedPages";
+import type { Metadata } from "next";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
+import { ArrowRight, Award, Languages, Shield } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import RelatedPages from "@/components/shared/RelatedPages";
+import GuideBookingForm from "@/components/guide/GuideBookingForm";
+import GuidePriceTable from "@/components/guide/GuidePriceTable";
+import { generateFAQSchema } from "@/lib/schemaGenerator";
+import { siteConfig } from "@/lib/siteConfig";
+import { servicesProvided } from "@/data/servicesProvided";
 import { guideBookingFaqs } from "@/data/guideBookingFaqs";
+import { guideCities, guideLevels, guidePrices, priceNumber } from "@/data/guidePricing";
+import { guideLangs } from "@/data/multilingualGuide";
+import { guideLanguagesAnd, guideLanguagesOr } from "@/lib/guideLanguages";
 
-// Tour Packages Data
-const tourPackages = [
-    {
-        id: 1,
-        name: "Basic",
-        price: "$11.99",
-        subtitle: "Licensed Guide – Per Monument",
-        description: "Ideal for groups of 1–10 looking for expert historical context at a specific site.",
-        popular: false,
-        badge: "Best Value",
-        features: [
-            "Govt-authorized licensed guide",
-            "Clear English explanations",
-            "Photo assistance",
-            "Key history & hidden stories",
-            "Entry guidance & directions"
-        ],
-        icon: <Globe className="w-6 h-6" />
-    },
-    {
-        id: 2,
-        name: "Standard",
-        price: "$28.99 – $38.99",
-        subtitle: "Half Day / Full Day Tour",
-        description: "Our most popular choice for a comprehensive city experience.",
-        popular: true,
-        badge: "Most Popular",
-        features: [
-            "Licensed government guide",
-            "Skip-the-line assistance",
-            "Cultural storytelling",
-            "Photo help & local tips",
-            "Flexible itinerary"
-        ],
-        icon: <Star className="w-6 h-6" />
-    },
-    {
-        id: 3,
-        name: "Luxury",
-        price: "$55.99 – $111.99",
-        subtitle: "VIP Expert Guide Experience",
-        description: "A premium, private experience with our most senior academic guides.",
-        popular: false,
-        badge: "👑 VIP Experience",
-        features: [
-            "Senior expert govt guide",
-            "Deep academic storytelling",
-            "Personalized private experience",
-            "Priority handling",
-            "Restaurant & photography concierge"
-        ],
-        icon: <Award className="w-6 h-6" />
-    },
-    {
-        id: 16,
-        name: "Golden Triangle",
-        price: "$299",
-        subtitle: "Multi-City Tour - Delhi, Agra, Jaipur",
-        description: "The complete Indian experience across three iconic cities.",
-        popular: false,
-        features: [
-            "Dedicated multi-city guide",
-            "All monument entry tickets",
-            "Premium private transportation",
-            "Luxury hotel accommodations",
-            "Local cultural immersions"
-        ],
-        icon: <Package className="w-6 h-6" />,
-        citySpecific: ["agra", "delhi", "jaipur"]
-    }
-];
+const URL = `${siteConfig.url}/guide-booking`;
+/** The day this page's copy was last revised (ISO). */
+const PAGE_MODIFIED = "2026-12-10";
 
-const guideServices: any = {
-    agra: {
-        city: "Agra",
-        image: "/images/agra/getty-images-ge82SKhuwCA-unsplash.jpg",
-        description: "Explore the eternal city of love. Home to the Taj Mahal and a legacy of Mughal grandeur.",
-        highlights: ["Taj Mahal", "Agra Fort", "Fatehpur Sikri"],
-        monuments: [
-            "Taj Mahal", "Agra Fort", "Fatehpur Sikri", "Itimad-ud-Daulah", "Mehtab Garden", "Akbar Tomb", "Taj View Point"
-        ]
+const title = `Private Tour Guide in India: Agra, Delhi, Jaipur From ${guidePrices.perMonument}`;
+const description = `Book a government-approved private tour guide in India for Agra, Delhi or Jaipur, in ${guideLanguagesOr}. From ${guidePrices.perMonument}.`;
+
+export const metadata: Metadata = {
+    title,
+    description,
+    alternates: {
+        canonical: URL,
+        languages: { en: URL, "x-default": URL },
     },
-    delhi: {
-        city: "Delhi",
-        image: "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
-        description: "Where ancient heritage meets modern pulse. The vibrant heart of India's capital.",
-        highlights: ["Red Fort", "Qutub Minar", "Humayun's Tomb"],
-        monuments: [
-            "Red Fort", "India Gate", "Qutub Minar", "Lotus Temple", "Jama Masjid", "Humayun's Tomb", "Akshardham Temple"
-        ]
+    openGraph: {
+        title,
+        description,
+        url: URL,
+        siteName: siteConfig.name,
+        type: "website",
+        images: [{ url: `${siteConfig.url}${siteConfig.ogImage}`, width: 1200, height: 630 }],
     },
-    jaipur: {
-        city: "Jaipur",
-        image: "/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg",
-        description: "The Pink City. A realm of royal palaces, desert forts, and vibrant Rajasthani culture.",
-        highlights: ["Amber Fort", "City Palace", "Hawa Mahal"],
-        monuments: [
-            "Amber Fort", "City Palace", "Hawa Mahal", "Jantar Mantar", "Nahargarh Fort", "Jal Mahal", "Albert Hall Museum"
-        ]
-    }
+    twitter: { card: "summary_large_image", title, description },
 };
 
-const freeInclusions = [
-    { icon: <Car className="w-5 h-5" />, title: "Golf Cart", desc: "Monuments commute" },
-    { icon: <Footprints className="w-5 h-5" />, title: "Shoe Covers", desc: "For clean entry" },
-    { icon: <Droplets className="w-5 h-5" />, title: "Mineral Water", desc: "Stay hydrated" },
-    { icon: <Zap className="w-5 h-5" />, title: "Skip Line", desc: "Priority entry" },
+// The four points of the company's standard service list that concern the guide's own work.
+const INCLUDED_TITLES: string[] = [
+    "Complimentary Drinking Water",
+    "Shoe Covers & Battery Shuttle Assistance",
+    "Photography Assistance",
+    "Smooth & Convenient Sightseeing",
 ];
+const included = servicesProvided.items
+    .filter((item) => INCLUDED_TITLES.includes(item.title))
+    .map(({ title: itemTitle, text }) => ({ title: itemTitle, text }));
 
-const requiresDurationSelection = (id: number) => {
-    return id === 2 || id === 3;
+/** English names for the language pages under /guide/<code>. */
+const LANGUAGE_NAMES: Record<string, string> = {
+    fr: "French",
+    es: "Spanish",
+    de: "German",
+    it: "Italian",
+    ru: "Russian",
+    ja: "Japanese",
+    zh: "Chinese",
+    pt: "Portuguese",
+    ko: "Korean",
+    ms: "Malay",
+};
+const languagePages = guideLangs
+    .filter((l) => LANGUAGE_NAMES[l.code])
+    .map((l) => ({ code: l.code, native: l.label, english: LANGUAGE_NAMES[l.code], available: l.guides === "available" }));
+
+const OFFICIAL_TAJ_RULES = "https://www.tajmahal.gov.in/dos-and-donts.aspx";
+
+const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${URL}#service`,
+    name: "Private tour guide in India: Agra, Delhi and Jaipur",
+    serviceType: "Private tour guide",
+    provider: { "@id": `${siteConfig.url}/#organization` },
+    areaServed: guideCities.map((c) => ({ "@type": "City", name: c.city })),
+    availableLanguage: siteConfig.languages,
+    url: URL,
+    description:
+        "A government-approved licensed guide for private visits to the Taj Mahal, Agra Fort, the Red Fort, Amber Fort and the other monuments of Agra, Delhi and Jaipur. Requested on WhatsApp, with the final price confirmed in writing.",
+    hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Guide service levels",
+        itemListElement: guideLevels.map((level) => ({
+            "@type": "Offer",
+            name: `${level.name}: ${level.summary}`,
+            url: URL,
+            priceCurrency: "USD",
+            ...(level.halfDay && level.fullDay
+                ? {
+                      priceSpecification: {
+                          "@type": "PriceSpecification",
+                          minPrice: priceNumber(level.halfDay),
+                          maxPrice: priceNumber(level.fullDay),
+                          priceCurrency: "USD",
+                      },
+                  }
+                : { price: priceNumber(level.price) }),
+            availability: "https://schema.org/InStock",
+        })),
+    },
 };
 
-const LANGS = [
-    { value: "english", label: "English" },
-    { value: "french", label: "Français" },
-    { value: "german", label: "Deutsch" },
-    { value: "spanish", label: "Español" },
-    { value: "italian", label: "Italiano" },
-    { value: "russian", label: "Русский" },
-    { value: "japanese", label: "日本語" },
-];
-
-const todayIso = () => {
-    const d = new Date();
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${URL}#webpage`,
+    url: URL,
+    name: "Private tour guide in India",
+    inLanguage: "en",
+    dateModified: PAGE_MODIFIED,
+    isPartOf: { "@id": `${siteConfig.url}/#website` },
+    about: { "@id": `${URL}#service` },
+    publisher: { "@id": `${siteConfig.url}/#organization` },
+    speakable: { "@type": "SpeakableSpecification", cssSelector: ["main h1", "#quick-answer"] },
+    citation: [OFFICIAL_TAJ_RULES],
 };
-const prettyDate = (iso: string) =>
-    iso ? new Date(`${iso}T00:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" }) : "";
 
-function StepHeader({ n, title, hint, done }: { n: number; title: string; hint: string; done: boolean }) {
-    return (
-        <div className="flex items-start gap-4 mb-5">
-            <div className={cn(
-                "w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0 transition-colors",
-                done ? "bg-green-600 text-white" : "bg-maroon-600 text-white"
-            )}>
-                {done ? <Check className="w-4 h-4" /> : n}
-            </div>
-            <div>
-                <h2 className="text-xl md:text-2xl font-display font-bold text-gray-900 leading-tight">{title}</h2>
-                <p className="text-sm text-gray-500 mt-0.5">{hint}</p>
-            </div>
-        </div>
-    );
-}
+const h2 = "text-3xl md:text-4xl font-display font-bold text-gray-900 mb-5";
+const textLink = "text-maroon-600 font-semibold underline decoration-maroon-600/30 underline-offset-4 hover:decoration-maroon-600";
+const sourceLink = "underline decoration-gray-300 underline-offset-4 hover:text-maroon-600";
 
 export default function GuideBookingPage() {
-    const [city, setCity] = useState<string>("agra");
-    const [date, setDate] = useState<string>("");
-    const [guests, setGuests] = useState<number>(2);
-    const [language, setLanguage] = useState<string>("english");
-    const [pkgId, setPkgId] = useState<number | null>(null);
-    const [duration, setDuration] = useState<"halfDay" | "fullDay" | null>(null);
-    const [monuments, setMonuments] = useState<string[]>([]);
-
-    const cityData = guideServices[city];
-    const pkg = useMemo(() => tourPackages.find((p) => p.id === pkgId), [pkgId]);
-    const needsDuration = pkgId !== null && requiresDurationSelection(pkgId);
-    const isFriday = date ? new Date(`${date}T00:00:00`).getDay() === 5 : false;
-    const tajPicked = monuments.includes("Taj Mahal");
-
-    const changeCity = (c: string) => { setCity(c); setMonuments([]); };
-    const toggle = (m: string) => setMonuments((prev) => (prev.includes(m) ? prev.filter((x) => x !== m) : [...prev, m]));
-
-    const price = (() => {
-        if (!pkg) return "";
-        if (pkg.id === 2) return duration === "halfDay" ? "$28.99" : duration === "fullDay" ? "$38.99" : pkg.price;
-        if (pkg.id === 3) return duration === "halfDay" ? "$55.99" : duration === "fullDay" ? "$111.99" : pkg.price;
-        return pkg.price;
-    })();
-
-    const missing: string[] = [];
-    if (!date) missing.push("date");
-    if (!pkg) missing.push("service level");
-    if (needsDuration && !duration) missing.push("half or full day");
-    if (monuments.length === 0) missing.push("at least one monument");
-    const ready = missing.length === 0;
-
-    const send = () => {
-        if (!ready || !pkg) return;
-        const langLabel = LANGS.find((l) => l.value === language)?.label || "English";
-        const msg = [
-            "Hi Guide India Tours! I'd like to book a guide.",
-            `City: ${cityData.city}`,
-            `Date: ${prettyDate(date)}`,
-            `Guests: ${guests}`,
-            `Language: ${langLabel}`,
-            `Service: ${pkg.name}${duration ? ` (${duration === "halfDay" ? "half day" : "full day"})` : ""}`,
-            `Monuments: ${monuments.join(", ")}`,
-            "Please confirm availability and the final price.",
-        ].join("\n");
-        window.open(`https://wa.me/918979810991?text=${encodeURIComponent(msg)}`, "_blank");
-    };
-
-    const card = "bg-white rounded-2xl border border-gray-100 shadow-sm p-5 md:p-8";
-    const chip = (on: boolean) => cn(
-        "px-4 py-2.5 rounded-xl border text-sm font-semibold transition-colors text-left",
-        on ? "border-maroon-600 bg-maroon-600 text-white" : "border-gray-200 bg-white text-gray-700 hover:border-maroon-600/50"
-    );
+    const trust = [
+        {
+            icon: <Shield className="w-6 h-6" />,
+            t: "Licensed guides",
+            d: "We arrange government-approved licensed guides. Ask to see the identity card when you meet.",
+        },
+        {
+            icon: <Languages className="w-6 h-6" />,
+            t: "Your language",
+            d: `${guideLanguagesAnd} guides. Other languages are arranged on request.`,
+        },
+        {
+            icon: <Award className="w-6 h-6" />,
+            t: `Since ${siteConfig.foundingDate}`,
+            d: `A tour company based in Agra, rated ${siteConfig.rating.value} out of 5 from ${siteConfig.rating.count} Google reviews.`,
+        },
+    ];
 
     return (
         <main className="min-h-screen bg-ivory-100">
-            {/* Hero */}
-            <section className="relative pt-28 md:pt-36 pb-10 md:pb-14 overflow-hidden">
-                <div className="absolute inset-0">
-                    <OptimizedImage src={cityData.image} alt={`${cityData.city} monuments`} className="w-full h-full object-cover" priority />
-                    <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30" />
-                </div>
-                <div className="container mx-auto px-4 relative z-10 max-w-6xl">
-                    <p className="text-gold-500 text-xs font-bold uppercase tracking-[0.25em] mb-3">Licensed tour guides · Agra · Delhi · Jaipur</p>
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white leading-tight max-w-2xl">
-                        Book a government-licensed guide in {cityData.city}
-                    </h1>
-                    <p className="text-white/80 mt-4 max-w-xl text-base md:text-lg">
-                        Pick your date, language and monuments. We confirm availability and the final price on WhatsApp — no payment on this page.
-                    </p>
-                    <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-6 text-sm text-white/85">
-                        <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> 4.9/5 on Google</span>
-                        <span className="flex items-center gap-2"><Shield className="w-4 h-4 text-gold-500" /> Ministry of Tourism licensed</span>
-                        <span className="flex items-center gap-2"><Clock className="w-4 h-4 text-gold-500" /> Reply within 2 hours</span>
-                    </div>
-                </div>
-            </section>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify([serviceSchema, webPageSchema, generateFAQSchema(guideBookingFaqs)]) }}
+            />
 
-            {/* Included strip */}
-            <div className="bg-white border-b border-gray-100">
-                <div className="container mx-auto px-4 max-w-6xl py-4 flex flex-wrap items-center gap-x-8 gap-y-3">
-                    <span className="text-xs font-bold uppercase tracking-widest text-maroon-600">Every booking includes</span>
-                    {freeInclusions.map((item, i) => (
-                        <span key={i} className="flex items-center gap-2 text-sm text-gray-700">
-                            <span className="text-maroon-600 [&_svg]:w-4 [&_svg]:h-4">{item.icon}</span>
-                            {item.title}
-                            <span className="text-gray-500 hidden sm:inline">· {item.desc}</span>
-                        </span>
-                    ))}
-                </div>
-            </div>
+            <GuideBookingForm included={included} />
 
-            <section className="py-8 md:py-14">
-                <div className="container mx-auto px-4 max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10">
-                    <div className="lg:col-span-8 space-y-5">
-
-                        {/* 1 City + date + guests */}
-                        <div className={card}>
-                            <StepHeader n={1} title="Where and when" hint="Choose the city, your date and how many of you are traveling" done={!!date} />
-                            <div className="flex flex-wrap gap-2 mb-5">
-                                {Object.keys(guideServices).map((c) => (
-                                    <button key={c} type="button" onClick={() => changeCity(c)} className={chip(city === c)}>
-                                        {guideServices[c].city}
-                                    </button>
-                                ))}
-                            </div>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <label className="block">
-                                    <span className="text-xs font-bold uppercase tracking-wider text-gray-500">Tour date</span>
-                                    <div className="relative mt-1.5">
-                                        <Calendar className="absolute left-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-maroon-600 pointer-events-none" />
-                                        <input type="date" value={date} min={todayIso()} onChange={(e) => setDate(e.target.value)}
-                                            className="w-full pl-11 pr-3 py-3 bg-white border border-gray-200 rounded-xl focus:border-maroon-600 focus:ring-2 focus:ring-maroon-600/15 outline-none text-base" />
-                                    </div>
-                                </label>
-                                <div>
-                                    <span className="text-xs font-bold uppercase tracking-wider text-gray-500">Guests</span>
-                                    <div className="mt-1.5 flex items-center border border-gray-200 rounded-xl overflow-hidden bg-white">
-                                        <button type="button" aria-label="Fewer guests" onClick={() => setGuests((g) => Math.max(1, g - 1))} className="w-12 h-12 text-xl text-gray-600 hover:bg-gray-50">−</button>
-                                        <span className="flex-1 text-center font-semibold tabular-nums">{guests} {guests === 1 ? "guest" : "guests"}</span>
-                                        <button type="button" aria-label="More guests" onClick={() => setGuests((g) => Math.min(20, g + 1))} className="w-12 h-12 text-xl text-gray-600 hover:bg-gray-50">+</button>
-                                    </div>
-                                </div>
-                            </div>
-                            {isFriday && city === "agra" && (
-                                <div className="mt-4 flex gap-3 p-4 bg-amber-50 border border-amber-200 rounded-xl text-sm text-amber-900">
-                                    <Info className="w-5 h-5 text-amber-600 flex-shrink-0" />
-                                    <p><b>The Taj Mahal is closed on Fridays.</b> Agra Fort, Itimad-ud-Daulah, Mehtab Bagh and Fatehpur Sikri are good alternatives{tajPicked ? " — please remove the Taj Mahal or pick another date" : ""}.</p>
-                                </div>
-                            )}
-                        </div>
-
-                        {/* 2 Language */}
-                        <div className={card}>
-                            <StepHeader n={2} title="Guide language" hint="Licensed guides in several languages; some are arranged on request" done={true} />
-                            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                                {LANGS.map((l) => (
-                                    <button key={l.value} type="button" onClick={() => setLanguage(l.value)} className={chip(language === l.value)}>{l.label}</button>
-                                ))}
-                            </div>
-                        </div>
-
-                        {/* 3 Service level */}
-                        <div className={card}>
-                            <StepHeader n={3} title="Service level" hint="Prices are starting rates; we confirm the final price before you book" done={!!pkg && (!needsDuration || !!duration)} />
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                                {tourPackages.map((p) => {
-                                    const on = pkgId === p.id;
-                                    return (
-                                        <button key={p.id} type="button"
-                                            onClick={() => { setPkgId(on ? null : p.id); setDuration(null); }}
-                                            className={cn("relative text-left rounded-xl border p-5 transition-colors",
-                                                on ? "border-maroon-600 ring-2 ring-maroon-600/20 bg-maroon-600/[0.03]" : "border-gray-200 bg-white hover:border-maroon-600/50")}>
-                                            {p.popular && <span className="absolute -top-2.5 left-5 bg-maroon-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Most popular</span>}
-                                            <div className="flex items-start justify-between gap-3">
-                                                <div>
-                                                    <div className="font-bold text-gray-900 text-lg">{p.name}</div>
-                                                    <div className="text-xs text-gray-500">{p.subtitle}</div>
-                                                </div>
-                                                <div className="text-right flex-shrink-0">
-                                                    <div className="text-[10px] uppercase tracking-wider text-gray-500">From</div>
-                                                    <div className="text-lg font-bold text-maroon-600 whitespace-nowrap">{p.price.split(" – ")[0]}</div>
-                                                </div>
-                                            </div>
-                                            <ul className="mt-3 space-y-1.5">
-                                                {p.features.slice(0, 4).map((f, i) => (
-                                                    <li key={i} className="flex gap-2 text-sm text-gray-600"><Check className="w-4 h-4 text-green-600 mt-0.5 flex-shrink-0" />{f}</li>
-                                                ))}
-                                            </ul>
-                                        </button>
-                                    );
-                                })}
-                            </div>
-                            {needsDuration && (
-                                <div className="mt-4 flex gap-2 p-1 bg-gray-100 rounded-xl max-w-sm">
-                                    {(["halfDay", "fullDay"] as const).map((d) => (
-                                        <button key={d} type="button" onClick={() => setDuration(d)}
-                                            className={cn("flex-1 py-2.5 rounded-lg text-sm font-semibold", duration === d ? "bg-white text-maroon-600 shadow" : "text-gray-500")}>
-                                            {d === "halfDay" ? "Half day" : "Full day"}
-                                        </button>
-                                    ))}
-                                </div>
-                            )}
-                        </div>
-
-                        {/* 4 Monuments */}
-                        <div className={card}>
-                            <StepHeader n={4} title={`Monuments in ${cityData.city}`} hint="Tap everything you would like to see" done={monuments.length > 0} />
-                            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
-                                {cityData.monuments.map((m: string) => {
-                                    const on = monuments.includes(m);
-                                    return (
-                                        <button key={m} type="button" onClick={() => toggle(m)} className={cn(chip(on), "flex items-center justify-between gap-2")}>
-                                            <span>{m}</span>
-                                            {on ? <CheckCircle className="w-4 h-4 flex-shrink-0" /> : <Plus className="w-4 h-4 text-gray-500 flex-shrink-0" />}
-                                        </button>
-                                    );
-                                })}
-                            </div>
-                        </div>
+            <section className="py-14 md:py-20 bg-white border-t border-gray-100">
+                <div className="container mx-auto px-4 max-w-3xl space-y-14 text-lg text-gray-600 leading-relaxed">
+                    <div>
+                        <h2 className={h2}>Hiring a private tour guide in India</h2>
+                        <p id="quick-answer">
+                            Guide India Tours is a tour company based in Agra, working since {siteConfig.foundingDate}. We arrange government-approved licensed guides for private visits in Agra, Delhi and Jaipur. A guide at one monument starts at {guidePrices.perMonument}, half a day at {guidePrices.halfDay} and a full day at {guidePrices.fullDay}. Guides work in {guideLanguagesAnd}. You send your date, city and monuments, we confirm availability and the final price on WhatsApp, and nothing is charged on this page.
+                        </p>
                     </div>
 
-                    {/* Summary */}
-                    <aside className="lg:col-span-4">
-                        <div className="lg:sticky lg:top-28 space-y-4">
-                            <div className={card}>
-                                <h3 className="text-lg font-display font-bold text-gray-900 mb-4">Your request</h3>
-                                <dl className="space-y-3 text-sm">
-                                    {[
-                                        ["City", cityData.city],
-                                        ["Date", date ? prettyDate(date) : "—"],
-                                        ["Guests", String(guests)],
-                                        ["Language", LANGS.find((l) => l.value === language)?.label],
-                                        ["Service", pkg ? `${pkg.name}${duration ? ` · ${duration === "halfDay" ? "half day" : "full day"}` : ""}` : "—"],
-                                        ["Monuments", monuments.length ? monuments.join(", ") : "—"],
-                                    ].map(([k, v]) => (
-                                        <div key={k} className="flex justify-between gap-4 border-b border-gray-100 pb-2.5">
-                                            <dt className="text-gray-500">{k}</dt>
-                                            <dd className="font-semibold text-gray-900 text-right">{v}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                                {pkg && (
-                                    <div className="mt-4 flex items-baseline justify-between">
-                                        <span className="text-sm text-gray-500">Starting price</span>
-                                        <span className="text-2xl font-bold text-maroon-600">{price}</span>
-                                    </div>
-                                )}
-                                <Button onClick={send} disabled={!ready} className="w-full mt-5 h-12 rounded-xl bg-maroon-600 hover:bg-maroon-700 text-white font-semibold text-base">
-                                    Send request on WhatsApp <ArrowRight className="w-4 h-4 ml-2" />
-                                </Button>
-                                {!ready && <p className="mt-2 text-xs text-gray-500 text-center">Still needed: {missing.join(", ")}</p>}
-                                <p className="mt-3 text-xs text-gray-500 text-center leading-relaxed">No payment now. We confirm availability and the final price within 2 hours; your booking is confirmed only after you approve.</p>
-                            </div>
-                            <a href="https://wa.me/918979810991" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-white rounded-2xl border border-gray-100 p-5 hover:border-green-500/50">
-                                <div>
-                                    <p className="font-semibold text-gray-900 text-sm">Questions first?</p>
-                                    <p className="text-xs text-gray-500">Chat with us on WhatsApp</p>
-                                </div>
-                                <Phone className="w-5 h-5 text-green-600" />
-                            </a>
-                        </div>
-                    </aside>
+                    <div id="prices" className="scroll-mt-28">
+                        <h2 className={h2}>What a private guide costs</h2>
+                        <p className="mb-6">Four service levels, priced in US dollars.</p>
+                        <GuidePriceTable label="Guide prices by service level" />
+                        <p className="mt-4 text-sm text-gray-500">
+                            These are starting rates. The Basic, Standard and Luxury prices are for the guide&rsquo;s service; a private air-conditioned car with a driver, monument tickets and hotels can be added. We confirm the final price for your group, language and date in writing before you book.
+                        </p>
+                    </div>
+
+                    <div id="cities" className="scroll-mt-28">
+                        <h2 className={h2}>Where you can book a guide</h2>
+                        <p className="mb-6">
+                            Guide bookings cover the three cities of the Golden Triangle. Each city has its own page with more detail.
+                        </p>
+                        <ul className="space-y-4">
+                            {guideCities.map((c) => (
+                                <li key={c.key} className="bg-ivory-100 rounded-2xl border border-gray-100 p-5 md:p-6">
+                                    <h3 className="text-xl font-display font-bold text-gray-900">
+                                        <Link href={c.href} className="hover:text-maroon-600">Tour guide in {c.city}</Link>
+                                    </h3>
+                                    <p className="text-base mt-1.5">{c.description}</p>
+                                    <p className="text-sm text-gray-500 mt-2">{c.monuments.join(" · ")}</p>
+                                    <Link href={c.href} className={`${textLink} text-base inline-flex items-center gap-1.5 mt-3`}>
+                                        {c.city} guide page <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                        <p className="mt-6">
+                            Seeing all three? A <Link href="/golden-triangle-tours" className={textLink}>Golden Triangle tour</Link> puts the guide, the car and the hotels in one written quote.
+                        </p>
+                    </div>
+
+                    <div id="languages" className="scroll-mt-28">
+                        <h2 className={h2}>Guide languages</h2>
+                        <p className="mb-5">
+                            English is the standard language. Guides in these languages are also available, and each has its own page:
+                        </p>
+                        <ul className="flex flex-wrap gap-2.5">
+                            {languagePages.filter((l) => l.available).map((l) => (
+                                <li key={l.code}>
+                                    <Link href={`/guide/${l.code}`} hrefLang={l.code} className="inline-flex items-baseline gap-2 px-4 py-2.5 rounded-xl border border-gray-200 bg-white text-base font-semibold text-gray-800 hover:border-maroon-600/50 hover:text-maroon-600">
+                                        {l.english} <span className="text-sm font-normal text-gray-500" lang={l.code}>{l.native}</span>
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                        <p className="mt-6 mb-5">Arranged on request, so tell us early:</p>
+                        <ul className="flex flex-wrap gap-2.5">
+                            {languagePages.filter((l) => !l.available).map((l) => (
+                                <li key={l.code}>
+                                    <Link href={`/guide/${l.code}`} hrefLang={l.code} className="inline-flex items-baseline gap-2 px-4 py-2.5 rounded-xl border border-dashed border-gray-300 bg-white text-base font-semibold text-gray-700 hover:border-maroon-600/50 hover:text-maroon-600">
+                                        {l.english} <span className="text-sm font-normal text-gray-500" lang={l.code}>{l.native}</span>
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+
+                    <div id="licensed" className="scroll-mt-28">
+                        <h2 className={h2}>How to check a guide is licensed</h2>
+                        <p className="mb-5">
+                            The official Taj Mahal website puts it in one line: &ldquo;Tourists are advised to hire approved guides &amp; photographers who exhibit their identity cards.&rdquo; (<a href={OFFICIAL_TAJ_RULES} rel="noopener" className={sourceLink}>tajmahal.gov.in</a>). That holds for any guide, including ours.
+                        </p>
+                        <ol className="list-decimal pl-6 space-y-2 mb-5">
+                            <li>Ask to hold the identity card.</li>
+                            <li>Match the name, and the photo if the card has one, to the person in front of you.</li>
+                            <li>Ask which authority issued it.</li>
+                        </ol>
+                        <p>
+                            It is easier to settle this before you travel: book ahead, and ask for the guide&rsquo;s name in writing. Our article on <Link href="/blog/licensed-tourist-guide-india-how-to-verify" className={textLink}>how to check a tour guide&rsquo;s license in India</Link> links the official documents, lists the warning signs at the gates and says who to call.
+                        </p>
+                    </div>
+
+                    <div id="guide-or-tour" className="scroll-mt-28">
+                        <h2 className={h2}>A guide only, or a guide with a car?</h2>
+                        <p className="mb-5">
+                            A guide-only booking suits travelers who already have a hotel and transport and want someone who knows the monuments. If you would like the driving handled too, a private tour adds an air-conditioned car and a driver, and hotels when you need them.
+                        </p>
+                        <ul className="space-y-2.5">
+                            <li><Link href="/same-day-agra-tour-from-delhi" className={textLink}>Same-day Agra tour from Delhi</Link>: Delhi to the Taj Mahal and back in one day.</li>
+                            <li><Link href="/taj-mahal-sunrise-tour" className={textLink}>Taj Mahal sunrise tour</Link>: be at the Taj Mahal as the gates open.</li>
+                            <li><Link href="/golden-triangle-tours" className={textLink}>Golden Triangle tours</Link>: Delhi, Agra and Jaipur over several days.</li>
+                            <li><Link href="/private-guided-tours-india" className={textLink}>Private guided tours of India</Link>: a guide, a car and a driver for the whole trip.</li>
+                            <li><Link href="/plans" className={textLink}>All tour plans</Link> and their starting prices.</li>
+                        </ul>
+                    </div>
+
+                    <div id="good-to-know" className="scroll-mt-28">
+                        <h2 className={h2}>Good to know before you book</h2>
+                        <ul className="list-disc pl-6 space-y-2.5">
+                            <li>The Taj Mahal is closed every Friday. Check the <Link href="/taj-mahal-opening-hours" className={textLink}>opening hours for your date</Link>.</li>
+                            <li>Monument tickets are separate from the Basic, Standard and Luxury guide prices. See <Link href="/taj-mahal-tickets" className={textLink}>Taj Mahal ticket prices</Link>; children under 15 enter free.</li>
+                            <li>We take bookings even one or two days ahead, as per availability. Nothing is confirmed until we confirm it in writing.</li>
+                            <li>Tipping is your decision. Our <Link href="/blog/tipping-in-india-guide-and-driver" className={textLink}>guide to tipping in India</Link> covers what travelers usually give.</li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 
             {/* Trust */}
-            <section className="py-14 md:py-20 bg-white border-t border-gray-100">
+            <section className="py-14 md:py-20 bg-ivory-100 border-t border-gray-100">
                 <div className="container mx-auto px-4 max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {[
-                        { icon: <Shield className="w-6 h-6" />, t: "Verified credentials", d: "Every guide holds a government license from the Ministry of Tourism." },
-                        { icon: <Languages className="w-6 h-6" />, t: "Your language", d: "English, French, German, Spanish, Italian and Russian guides; other languages arranged on request." },
-                        { icon: <Award className="w-6 h-6" />, t: "Since 2004", d: "Rated 4.9/5 on Google by travelers from around the world." },
-                    ].map((x) => (
+                    {trust.map((x) => (
                         <div key={x.t} className="flex gap-4">
-                            <div className="w-12 h-12 rounded-xl bg-maroon-600/10 text-maroon-600 flex items-center justify-center flex-shrink-0">{x.icon}</div>
+                            <div className="w-12 h-12 rounded-xl bg-maroon-600/10 text-maroon-600 flex items-center justify-center flex-shrink-0" aria-hidden="true">{x.icon}</div>
                             <div>
                                 <h3 className="font-bold text-gray-900">{x.t}</h3>
-                                <p className="text-sm text-gray-500 mt-1 leading-relaxed">{x.d}</p>
+                                <p className="text-sm text-gray-600 mt-1 leading-relaxed">{x.d}</p>
                             </div>
                         </div>
                     ))}
@@ -446,26 +275,41 @@ export default function GuideBookingPage() {
             </section>
 
             {/* FAQ */}
-            <section className="py-14 md:py-20 bg-ivory-100 border-t border-gray-100" aria-labelledby="booking-faq">
+            <section className="py-14 md:py-20 bg-gray-50 border-t border-gray-100" aria-labelledby="booking-faq">
                 <div className="container mx-auto px-4 max-w-4xl">
-                    <h2 id="booking-faq" className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-10 text-center">Guide Booking <span className="text-maroon-600">FAQ</span></h2>
+                    <h2 id="booking-faq" className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-10 text-center">Questions about booking a guide</h2>
                     <div className="space-y-4">
                         {guideBookingFaqs.map((f) => (
-                            <div key={f.question} className="bg-white rounded-2xl p-6 border border-gray-100">
-                                <h3 className="font-bold text-gray-900 mb-2">{f.question}</h3>
-                                <p className="text-sm text-gray-600 font-light leading-relaxed">{f.answer}</p>
-                            </div>
+                            <details key={f.question} className="group bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                                <summary className="cursor-pointer list-none px-6 md:px-8 py-5 md:py-6 flex items-center justify-between gap-4 text-lg font-bold text-gray-900">
+                                    <span>{f.question}</span>
+                                    <span className="text-maroon-600 transition-transform group-open:rotate-45 text-2xl leading-none flex-shrink-0" aria-hidden="true">+</span>
+                                </summary>
+                                <div className="px-6 md:px-8 pb-7 -mt-1 text-gray-600 leading-relaxed">{f.answer}</div>
+                            </details>
                         ))}
                     </div>
+                </div>
+            </section>
+
+            <section className="py-16 band-cta text-white text-center">
+                <div className="container mx-auto px-4 max-w-3xl">
+                    <h2 className="text-3xl md:text-4xl font-display font-bold mb-5">Ready with your dates?</h2>
+                    <p className="text-white/80 mb-8">
+                        Send the city, the date and your language. We reply on WhatsApp with availability and the final price.
+                    </p>
+                    <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-6 sm:px-10 rounded-2xl text-lg font-bold h-auto max-w-full whitespace-normal text-center">
+                        <a href="#guide-form" className="flex items-center gap-3">Start your guide request <ArrowRight className="w-5 h-5" aria-hidden="true" /></a>
+                    </Button>
                 </div>
             </section>
 
             <RelatedPages
                 title="Explore More"
                 pages={[
-                    { href: "/plans", title: "View Tour Packages", description: "Curated tours from single-monument guides to multi-city journeys." },
-                    { href: "/services", title: "Our Services", description: "Transport, stays and custom itineraries." },
-                    { href: "/reviews", title: "Guest Reviews", description: "What travelers say about our guides." },
+                    { href: "/plans", title: "View Tour Packages", description: "Private tours with a guide, a car and a driver, from single days to multi-city routes." },
+                    { href: "/services", title: "Our Services", description: "What comes with every tour: the ten points of our service standard." },
+                    { href: "/reviews", title: "Guest Reviews", description: "What travelers say about their guides and drivers." },
                 ]}
             />
         </main>

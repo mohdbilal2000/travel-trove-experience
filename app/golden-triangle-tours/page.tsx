@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import { fromPrice } from '@/lib/planPrice';
 import PlanningFromAbroad from '@/components/shared/PlanningFromAbroad';
-import { siteConfig } from '@/lib/siteConfig';
+import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 
 const goldenTriangleFaqs = [
     {
@@ -152,7 +152,7 @@ export default function GoldenTriangleToursPage() {
         'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['main h1', 'main h2', 'main h3 + p'] },
     }) }} />
             {/* Hero */}
-            <section className="relative h-[55vh] sm:h-[60vh] md:h-[80vh] overflow-hidden bg-black">
+            <section className="relative overflow-hidden bg-black">
                 <Image
                     src="/images/og-default.jpg"
                     alt="Golden Triangle India - Delhi, Agra, Jaipur Private Tours"
@@ -162,7 +162,7 @@ export default function GoldenTriangleToursPage() {
                     sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10" />
-                <div className="absolute inset-0 flex items-end">
+                <div className="relative flex items-end min-h-[55vh] sm:min-h-[60vh] md:min-h-[80vh] pt-28 md:pt-36">
                     <div className="container mx-auto px-4 pb-16 md:pb-24">
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Golden Triangle Tours' }]} className="mb-6 text-white/80" />
@@ -175,9 +175,9 @@ export default function GoldenTriangleToursPage() {
                             <p className="text-xl text-white/80 font-light max-w-2xl mb-8">
                                 Delhi. Agra. Jaipur. Experience India&apos;s three most iconic cities with private guides, luxury hotels, and fully customizable itineraries.
                             </p>
-                            <div className="flex flex-wrap items-center gap-6 text-white/70 text-sm">
-                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> 4.9/5 Rating</span>
-                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> 400+ Happy Travelers</span>
+                            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-white/70 text-sm">
+                                <span className="flex items-center gap-2"><Star className="w-4 h-4 text-gold-500 fill-current" /> {siteConfig.rating.value}/5 on Google</span>
+                                <span className="flex items-center gap-2"><Users className="w-4 h-4" /> {ratingCountDisplay} reviews</span>
                                 <span className="flex items-center gap-2"><Calendar className="w-4 h-4" /> Best: Oct-Mar</span>
                                 <span className="flex items-center gap-2"><Shield className="w-4 h-4" /> No Hidden Fees</span>
                             </div>

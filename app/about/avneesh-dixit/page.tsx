@@ -64,7 +64,7 @@ const credentials = [
     {
         icon: ShieldCheck,
         title: 'Government-Approved',
-        description: 'Licensed and verified by the Ministry of Tourism, ensuring accurate history and a safe, professional experience.',
+        description: 'A licensed tourist guide, approved by the government, for accurate history and a professionally run visit.',
     },
     {
         icon: Globe,
