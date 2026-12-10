@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import { FileText, CalendarX, CreditCard, ShieldAlert, Copyright, Scale } from "lucide-react";
+import { siteConfig } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: 'Terms of Service | Guide India Tours',
@@ -204,7 +205,8 @@ export default function TermsOfServicePage() {
                                 <div className="space-y-3">
                                     <p className="font-medium text-gray-900">Contact Details</p>
                                     <p className="font-light">Email: info@guideindiatours.com</p>
-                                    <p className="font-light">Phone: +91 8979810991</p>
+                                    <p className="font-light">Phone: {siteConfig.phoneDisplay}</p>
+                                    <p className="font-light">WhatsApp: {siteConfig.whatsappDisplay}</p>
                                 </div>
                             </div>
                         </div>

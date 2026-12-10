@@ -20,8 +20,8 @@ const goldenTriangleFaqs = [
         answer: "Golden Triangle packages on this site start from $199 per adult for the 4-day Budget Backpacker tour. The 3-day Express tour is $349, the 4-day Classic is $699 and the 5-day Deluxe is $1,199 per adult, with luxury and VIP options above that. These are 'from' prices for a typical twin-share booking in the standard hotel tier. We send a written quote in your own currency, listing what is and is not included, before you pay."
     },
     {
-        question: "Is Delhi, Agra and Jaipur safe for American and European travellers?",
-        answer: "The Golden Triangle is India's most visited tourist circuit. On a private tour with a government-licensed guide and your own driver you are never navigating taxis, tickets or monument queues alone, and our team is on WhatsApp throughout your trip. Our travel safety guide covers the practical advice in more detail."
+        question: "Is Delhi, Agra and Jaipur safe for American and European travelers?",
+        answer: "The Golden Triangle is India's most visited tourist circuit. On a private tour with a government-licensed guide and your own driver you are never navigating taxis, tickets or monument lines alone, and our team is on WhatsApp throughout your trip. Our travel safety guide covers the practical advice in more detail."
     },
     {
         question: "What is the Golden Triangle tour in India?",
@@ -167,7 +167,7 @@ export default function GoldenTriangleToursPage() {
                         <div className="max-w-4xl">
                             <Breadcrumbs items={[{ label: 'Golden Triangle Tours' }]} className="mb-6 text-white/80" />
                             <Badge className="bg-gold-500 text-gray-900 border-none px-4 py-1.5 font-black uppercase tracking-widest text-xs mb-6">
-                                <Globe className="w-3 h-3 mr-1.5" /> India&apos;s #1 Tour Circuit
+                                <Globe className="w-3 h-3 mr-1.5" /> India&apos;s Classic Tour Circuit
                             </Badge>
                             <h1 className="text-4xl sm:text-5xl md:text-8xl font-display font-bold text-white mb-6 leading-[1.0] md:leading-[0.85] tracking-tight md:tracking-tighter">
                                 Golden Triangle <span className="text-gold-500">Tours</span>

@@ -38,7 +38,7 @@ const profileSchema = {
 const pillars = [
     { icon: Award, title: 'Licensed and local', desc: 'Government-approved guides, born and raised in Agra. Not freelancers, not foreign agents.' },
     { icon: Heart, title: 'Direct, no markup', desc: 'We are the operator. You book direct, talk to the team that runs your tour, and pay no third-party fee.' },
-    { icon: Compass, title: 'Fully customisable', desc: 'Every tour is private. We adjust the itinerary, the pace and the hotels to fit you — not a fixed package.' },
+    { icon: Compass, title: 'Fully customizable', desc: 'Every tour is private. We adjust the itinerary, the pace and the hotels to fit you — not a fixed package.' },
 ];
 
 export default function BilalPage() {

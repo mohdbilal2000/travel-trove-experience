@@ -181,7 +181,7 @@ export default function ReviewsPage() {
                             <p className="text-4xl font-display font-bold text-gray-900">{ratingCountDisplay}</p>
                             <p className="text-sm text-gray-500 mt-1">verified reviews</p>
                             <a
-                                href={siteConfig.social.googleMaps}
+                                href={siteConfig.social.googleReviews}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-block text-xs font-bold text-maroon-600 hover:text-maroon-700 mt-2 underline underline-offset-2"
@@ -273,7 +273,11 @@ export default function ReviewsPage() {
                         </h2>
                         <p className="text-gray-500 font-light max-w-2xl mx-auto">
                             A selection of {reviews.length} reviews from verified guests. All {ratingCountDisplay} are on{' '}
-                            <a href={siteConfig.social.googleMaps} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">Google</a>.
+                            <a href={siteConfig.social.googleReviews} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">Google</a>.
+                        </p>
+                        <p className="text-gray-500 font-light max-w-2xl mx-auto mt-3">
+                            Traveled with us?{' '}
+                            <a href={siteConfig.social.googleWriteReview} target="_blank" rel="noopener noreferrer" className="font-bold text-maroon-600 hover:text-maroon-700 underline underline-offset-2">Leave a review on Google</a>.
                         </p>
                     </div>
 

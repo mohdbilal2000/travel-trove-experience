@@ -97,7 +97,7 @@ export default function PhotographyGuide() {
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Camera settings to start with</h2>
-                        <p>At sunrise, set your camera to a low ISO (100&ndash;400), shoot in RAW for the marble&apos;s subtle colour shifts, and slightly underexpose to protect the highlights on the white dome. A 24&ndash;70mm zoom covers most needs; a wider 16&ndash;35mm helps inside the Great Gate. For phone shooters, the standard 1x lens is genuinely your best friend — the ultrawide distorts the symmetry.</p>
+                        <p>At sunrise, set your camera to a low ISO (100&ndash;400), shoot in RAW for the marble&apos;s subtle color shifts, and slightly underexpose to protect the highlights on the white dome. A 24&ndash;70mm zoom covers most needs; a wider 16&ndash;35mm helps inside the Great Gate. For phone shooters, the standard 1x lens is genuinely your best friend — the ultrawide distorts the symmetry.</p>
                     </div>
 
                     <div>
@@ -108,7 +108,7 @@ export default function PhotographyGuide() {
                             <li>Move straight to the Diana bench for the reflection shot before crowds.</li>
                             <li>Walk to the mosque side for red-sandstone framing.</li>
                             <li>Climb onto the platform for detail shots of the pietra dura inlay.</li>
-                            <li>Leave by the East gate to avoid the West-gate queue building up.</li>
+                            <li>Leave by the East gate to avoid the West-gate line building up.</li>
                         </ol>
                     </div>
                 </div>

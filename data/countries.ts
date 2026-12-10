@@ -62,7 +62,7 @@ export const copy = {
     h1: "Private India Tours for Travellers from {n}",
     sub: "Golden Triangle, Taj Mahal and Rajasthan tours with government-approved guides and your own vehicle, planned around your trip from {n}.",
     metaTitle: "Private India Tours from {n} | Guide India Tours",
-    metaDesc: "Private Golden Triangle, Taj Mahal and Rajasthan tours for travellers from {n}. Government-approved guides, your own vehicle and a written quote in your own currency. Taj Mahal tours from $149 per adult.",
+    metaDesc: "Private Golden Triangle, Taj Mahal and Rajasthan tours for travellers from {n}. Government-approved guides, your own vehicle and a written quote in your own currency. Taj Mahal tours from ${from} per adult.",
     facts: "Planning facts",
     time: "Time difference", guideLbl: "Guide languages", cur: "Quote currency", visa: "Visa",
     curText: "Prices on this site are in US dollars. We issue your written quote in your own currency, and you can pay by bank transfer.",
@@ -93,7 +93,7 @@ export const copy = {
     h1: "Tours privados por la India para viajeros desde {n}",
     sub: "Triángulo Dorado, Taj Mahal y Rajastán con guías autorizados por el gobierno y vehículo privado, organizados en torno a tu viaje desde {n}.",
     metaTitle: "Tours privados por la India desde {n} | Guide India Tours",
-    metaDesc: "Tours privados por el Triángulo Dorado, el Taj Mahal y Rajastán para viajeros desde {n}. Guías autorizados por el gobierno, vehículo privado y presupuesto por escrito en tu moneda. Tours al Taj Mahal desde $149 por adulto.",
+    metaDesc: "Tours privados por el Triángulo Dorado, el Taj Mahal y Rajastán para viajeros desde {n}. Guías autorizados por el gobierno, vehículo privado y presupuesto por escrito en tu moneda. Tours al Taj Mahal desde ${from} por adulto.",
     facts: "Datos para planificar",
     time: "Diferencia horaria", guideLbl: "Idiomas del guía", cur: "Presupuesto en tu moneda", visa: "Visado",
     curText: "Los precios de esta web están en dólares estadounidenses. Te enviamos el presupuesto por escrito en tu propia moneda y puedes pagar por transferencia bancaria.",
@@ -124,7 +124,7 @@ export const copy = {
     h1: "Private Indien-Touren für Reisende aus {n}",
     sub: "Goldenes Dreieck, Taj Mahal und Rajasthan mit staatlich zugelassenen Guides und eigenem Fahrzeug, geplant rund um Ihre Reise aus {n}.",
     metaTitle: "Private Indien-Touren aus {n} | Guide India Tours",
-    metaDesc: "Private Touren durch das Goldene Dreieck, zum Taj Mahal und nach Rajasthan für Reisende aus {n}. Staatlich zugelassene Guides, eigenes Fahrzeug und schriftliches Angebot in Ihrer Währung. Taj-Mahal-Touren ab $149 pro Erwachsenem.",
+    metaDesc: "Private Touren durch das Goldene Dreieck, zum Taj Mahal und nach Rajasthan für Reisende aus {n}. Staatlich zugelassene Guides, eigenes Fahrzeug und schriftliches Angebot in Ihrer Währung. Taj-Mahal-Touren ab ${from} pro Erwachsenem.",
     facts: "Fakten zur Planung",
     time: "Zeitverschiebung", guideLbl: "Sprachen der Guides", cur: "Angebot in Ihrer Währung", visa: "Visum",
     curText: "Die Preise auf dieser Website sind in US-Dollar angegeben. Ihr schriftliches Angebot erstellen wir in Ihrer eigenen Währung, bezahlen können Sie per Banküberweisung.",
@@ -151,5 +151,34 @@ export const copy = {
     ],
   },
 } as const;
+
+/**
+ * Extra questions for the United States page (our first market). Every answer restates
+ * marketing/facts.md: prices and currency, payment terms, opening hours, last-minute bookings.
+ */
+export const usExtraFaqs = [
+  { question: "Are your prices in US dollars?", answer: "Yes. Prices on this site are starting prices in US dollars per adult, for a typical twin-share booking in the standard hotel tier. Your written quote can be issued in US dollars and lists what is and is not included." },
+  { question: "How do I pay from the United States?", answer: "A 25% advance confirms the booking and the balance is paid on arrival, on the first day of the tour. You can pay by bank transfer." },
+  { question: "When can I reach you from US time zones?", answer: "We are open 24 hours. Send your dates on WhatsApp or email at any time and we aim to reply with a written quote within 2 hours." },
+  { question: "Can I book a tour a few days before I fly?", answer: "Yes. We take guide and transport bookings, and can arrange hotels, even one or two days before the start date. It is as per availability and nothing is confirmed until it is agreed in writing; in practice we usually have what guests need." },
+];
+
+/** Planning guides shown on the United States page, in reading order. Missing slugs are skipped. */
+export const usGuideSlugs = [
+  "india-e-visa-guide-for-tourists",
+  "jet-lag-india-first-day-taj-mahal-plan",
+  "how-many-days-for-the-golden-triangle",
+  "delhi-agra-air-quality-guide-for-us-travelers",
+  "taj-mahal-winter-fog-what-to-expect",
+  "is-the-golden-triangle-safe-for-tourists",
+  "licensed-tourist-guide-india-how-to-verify",
+  "cash-cards-and-atms-in-india",
+  "tipping-in-india-guide-and-driver",
+  "what-to-pack-for-the-golden-triangle",
+  "delhi-to-agra-distance-and-travel-time",
+];
+
+/** American spelling for the United States page; the other English pages keep British spelling. */
+export const americanSpelling = (s: string): string => s.replace(/\b([Tt])ravell(ers?|ing|ed)\b/g, "$1ravel$2");
 
 export const guideNames: Record<string, string> = { fr: "French", es: "Spanish", de: "German", it: "Italian", ja: "Japanese", pt: "Portuguese", zh: "Chinese", ms: "Malay", ru: "Russian", ko: "Korean" };

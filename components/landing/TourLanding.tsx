@@ -88,7 +88,7 @@ export default function TourLanding({ config: c }: { config: LandingConfig }) {
                                 <MessageCircle className="w-4 h-4" /> Get a quote on WhatsApp
                             </a>
                             <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 hover:border-maroon-600 text-gray-800 font-bold px-6 py-3 transition-colors">
-                                Send an enquiry <ArrowRight className="w-4 h-4" />
+                                Send an inquiry <ArrowRight className="w-4 h-4" />
                             </Link>
                         </div>
                     </div>

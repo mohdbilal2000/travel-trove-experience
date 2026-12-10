@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Phone, Share2, Check, Mail, Link2, X, ChevronUp } from "lucide-react";
 import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
 import { usePathname } from "next/navigation";
+import { siteConfig } from "@/lib/siteConfig";
 
 const COLLAPSE_KEY = "floating-contact-collapsed";
 
@@ -122,7 +123,7 @@ const FloatingContact = () => {
 
                 {/* Call */}
                 <a
-                  href="tel:+918979810991"
+                  href={siteConfig.telHref}
                   className="flex-1 bg-white text-maroon-600 px-3 py-2.5 flex flex-col items-center justify-center gap-0.5 border-l border-gray-100 active:scale-[0.97] transition-transform touch-manipulation"
                   aria-label="Call us"
                 >
@@ -146,7 +147,7 @@ const FloatingContact = () => {
               <button
                 onClick={collapse}
                 className="w-10 flex-shrink-0 bg-white rounded-2xl shadow-[0_4px_24px_rgba(0,0,0,0.12)] border border-gray-100 text-gray-500 flex items-center justify-center active:scale-95 transition-transform touch-manipulation"
-                aria-label="Minimise contact bar"
+                aria-label="Minimize contact bar"
               >
                 <X className="w-4 h-4" />
               </button>

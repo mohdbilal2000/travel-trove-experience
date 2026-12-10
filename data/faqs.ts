@@ -63,7 +63,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "uber-in-agra",
                 question: "Is Uber available in Agra? How do I get around the city?",
-                answer: "Yes, Uber and Ola both operate in Agra, alongside auto-rickshaws and cycle rickshaws. Note that no petrol or diesel vehicles are allowed within about 500 metres of the Taj Mahal, so the last stretch to any gate is on foot, by electric golf cart or by e-rickshaw regardless of how you arrive.",
+                answer: "Yes, Uber and Ola both operate in Agra, alongside auto-rickshaws and cycle rickshaws. Note that no gasoline or diesel vehicles are allowed within about 500 meters of the Taj Mahal, so the last stretch to any gate is on foot, by electric golf cart or by e-rickshaw regardless of how you arrive.",
                 guide: { href: "/blog/getting-around-agra-taxis-uber-and-autos", label: "Getting around Agra: Uber, autos, the Taj no-vehicle zone" },
             },
             {
@@ -106,7 +106,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "how-to-book",
                 question: "How do I book a tour with Guide India Tours?",
-                answer: "Choose a tour plan and use the booking button to start a WhatsApp chat with our team, fill in the contact form for a custom quote, or call +91 8979810991. Booking is direct with the team that runs your tour — no third-party markup.",
+                answer: "Choose a tour plan and use the booking button to start a WhatsApp chat with our team, fill in the contact form for a custom quote, or call +91 94100 00991. Booking is direct with the team that runs your tour — no third-party markup.",
             },
             {
                 id: "how-far-ahead",
@@ -167,7 +167,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "local-vs-escort",
                 question: "Do I get one guide for the whole trip, or a local guide in each city?",
-                answer: "Either. Most private tours use a licensed local guide in each city, which keeps you with a genuine specialist at every monument. If you prefer one escort travelling with you throughout, we can arrange that too — the quote states which arrangement you are getting.",
+                answer: "Either. Most private tours use a licensed local guide in each city, which keeps you with a genuine specialist at every monument. If you prefer one escort traveling with you throughout, we can arrange that too — the quote states which arrangement you are getting.",
             },
         ],
     },

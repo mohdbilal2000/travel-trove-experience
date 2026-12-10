@@ -36,7 +36,7 @@ const schema = [
 const months = [
     { m: 'January', verdict: 'Cool but foggy', notes: 'Daytime ~20°C, mornings can be hidden by fog until 10:00. Sunset is reliable.' },
     { m: 'February', verdict: 'Excellent', notes: 'Cool, dry, clear mornings, manageable crowds. One of the best months.' },
-    { m: 'March', verdict: 'Very good', notes: 'Warming up but still pleasant. Holi adds colour around mid-month.' },
+    { m: 'March', verdict: 'Very good', notes: 'Warming up but still pleasant. Holi adds color around mid-month.' },
     { m: 'April', verdict: 'Warm', notes: 'Day temperatures climbing into the mid-30s. Sunrise still comfortable.' },
     { m: 'May', verdict: 'Avoid', notes: 'Daytime regularly 40°C+. Marble platform becomes too hot to stand on.' },
     { m: 'June', verdict: 'Avoid', notes: 'Pre-monsoon heat at its worst.' },

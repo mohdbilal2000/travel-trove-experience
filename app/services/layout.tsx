@@ -1,75 +1,61 @@
 import { Metadata } from 'next';
-import { siteConfig } from '@/lib/siteConfig';
+import { generateFAQSchema } from '@/lib/schemaGenerator';
+import { servicesProvided, servicesFaqs } from '@/data/servicesProvided';
+
+const URL = 'https://www.guideindiatours.com/services';
+const DESCRIPTION =
+    'What Guide India Tours provides on a private tour of Delhi, Agra and Jaipur: a government-approved guide, a private AC vehicle with driver and personal assistance.';
 
 export const metadata: Metadata = {
-    title: 'Our Services | Private Tours, Hotel Booking & Transport | Guide India Tours',
-    description: 'Explore Guide India Tours services: private guided tours, luxury hotel arrangements, AC car transport, airport transfers, monument tickets & 24/7 WhatsApp support across India.',
+    title: 'Private Tour Services in India | Guide India Tours',
+    description: DESCRIPTION,
     alternates: {
-        canonical: 'https://www.guideindiatours.com/services',
-        languages: {
-            'en': 'https://www.guideindiatours.com/services',
-            'x-default': 'https://www.guideindiatours.com/services',
-        },
+        canonical: URL,
+        languages: { 'en': URL, 'x-default': URL },
     },
     openGraph: {
-        title: 'Our Services | Guide India Tours',
-        description: 'Complete tour services: private guides, luxury hotels, AC transport, airport transfers. All-inclusive India tour packages.',
-        url: 'https://www.guideindiatours.com/services',
+        title: 'Services Provided | Guide India Tours',
+        description: DESCRIPTION,
+        url: URL,
         siteName: 'Guide India Tours',
         type: 'website',
         images: [{ url: 'https://www.guideindiatours.com/images/og-default.jpg', width: 1200, height: 630 }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Our Services | Guide India Tours',
-        description: 'Complete tour services: private guides, luxury hotels, AC transport, airport transfers.',
+        title: 'Services Provided | Guide India Tours',
+        description: DESCRIPTION,
     },
 };
 
+// The ten services are the company's standard copy (data/servicesProvided.ts), so the structured
+// data says exactly what the page says.
 const servicesSchema = [
     {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        '@id': 'https://www.guideindiatours.com/services#service',
-        'name': 'Guide India Tours - Full Service Travel',
-        'serviceType': 'Travel Agency Services',
+        '@id': `${URL}#service`,
+        'name': 'Private tour services in Delhi, Agra and Jaipur',
+        'serviceType': 'Private guided tours',
         'provider': { '@id': 'https://www.guideindiatours.com/#organization' },
         'areaServed': [
-            { '@type': 'Country', 'name': 'India' },
             { '@type': 'City', 'name': 'Delhi' },
             { '@type': 'City', 'name': 'Agra' },
-            { '@type': 'City', 'name': 'Jaipur' }
+            { '@type': 'City', 'name': 'Jaipur' },
+            { '@type': 'State', 'name': 'Rajasthan' },
         ],
-        'url': 'https://www.guideindiatours.com/services',
-        'description': 'Complete India tour services including government-licensed private guides, luxury hotel bookings, AC car transport, airport transfers, monument tickets, and 24/7 WhatsApp support.',
+        'url': URL,
+        'description': servicesProvided.intro,
         'hasOfferCatalog': {
             '@type': 'OfferCatalog',
-            'name': 'Travel Services',
-            'itemListElement': [
-                { '@type': 'OfferCatalog', 'name': 'Private Guided Tours', 'description': 'Government-licensed expert guides for monuments and full-day tours.' },
-                { '@type': 'OfferCatalog', 'name': 'Luxury Hotel Booking', 'description': 'Curated 4 and 5-star hotel reservations at the best negotiated rates.' },
-                { '@type': 'OfferCatalog', 'name': 'Private AC Transport', 'description': 'Premium air-conditioned vehicles with professional chauffeurs.' },
-                { '@type': 'OfferCatalog', 'name': 'Airport Transfers', 'description': '24/7 private airport pickup and drop-off across all Indian cities.' },
-                { '@type': 'OfferCatalog', 'name': 'Monument Ticketing', 'description': 'Skip-the-line tickets for the Taj Mahal, Agra Fort, Amber Fort and more.' },
-                { '@type': 'OfferCatalog', 'name': 'Custom Itinerary Design', 'description': 'Bespoke multi-city tour planning tailored to your interests.' }
-            ]
+            'name': servicesProvided.title,
+            'itemListElement': servicesProvided.items.map((s) => ({
+                '@type': 'Offer',
+                'itemOffered': { '@type': 'Service', 'name': s.title, 'description': s.text },
+            })),
         },
-        'aggregateRating': {
-            '@type': 'AggregateRating',
-            'ratingValue': siteConfig.rating.value,
-            'reviewCount': siteConfig.rating.count,
-            'bestRating': '5',
-            'worstRating': '1'
-        }
     },
-    {
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        'itemListElement': [
-            { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://www.guideindiatours.com' },
-            { '@type': 'ListItem', 'position': 2, 'name': 'Services', 'item': 'https://www.guideindiatours.com/services' }
-        ]
-    }
+    generateFAQSchema(servicesFaqs),
 ];
 
 export default function ServicesLayout({ children }: { children: React.ReactNode }) {

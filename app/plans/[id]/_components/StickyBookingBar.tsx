@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone } from "lucide-react";
 import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
+import { siteConfig } from "@/lib/siteConfig";
 
 interface StickyBookingBarProps {
     planTitle: string;
@@ -44,14 +45,14 @@ export default function StickyBookingBar({ planTitle }: StickyBookingBarProps) {
                         </div>
                         <div className="flex gap-2">
                             <a
-                                href="tel:+918979810991"
+                                href={siteConfig.telHref}
                                 className="flex items-center gap-2 min-h-[48px] bg-gray-100 hover:bg-gray-200 active:scale-95 text-gray-700 px-4 py-3 rounded-xl font-bold text-sm transition-all duration-200"
                             >
                                 <Phone className="w-4 h-4" />
                                 Call
                             </a>
                             <a
-                                href={`https://wa.me/918979810991?text=${whatsappMessage}`}
+                                href={`${siteConfig.whatsappHref}?text=${whatsappMessage}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 min-h-[48px] bg-[#25D366] hover:bg-[#128C7E] active:scale-95 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-lg transition-all duration-200"

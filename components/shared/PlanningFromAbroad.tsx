@@ -12,14 +12,14 @@ export default function PlanningFromAbroad({ destination = "the Golden Triangle"
         { icon: CreditCard, t: "Quotes in your currency", d: "Prices on this site are shown in US dollars. we issue your written quote in your own currency, and you can pay by bank transfer. Straightforward pricing with no hidden charges." },
         { icon: Clock, t: "Replies in your time zone", d: "Send your dates on WhatsApp or email and we aim to reply with a written quote within 2 hours, wherever you are writing from." },
         { icon: Plane, t: "Day one built around your flight", d: "Tell us when you land and we plan your first day around it. Airport transfers are listed in each package's inclusions, or we can add one to your quote." },
-        { icon: Globe, t: "Guides in your language", d: `Government-licensed guides in ${siteConfig.languages.slice(0, 6).join(", ")} and more, rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travellers on Google.` },
+        { icon: Globe, t: "Guides in your language", d: `Government-licensed guides in ${siteConfig.languages.slice(0, 6).join(", ")} and more, rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google.` },
     ];
     return (
         <section className="py-20 bg-white border-t border-gray-100" aria-labelledby="abroad-heading">
             <div className="container mx-auto px-4 max-w-6xl">
                 <div className="text-center mb-12">
                     <h2 id="abroad-heading" className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-4">
-                        Travelling to {destination} from the US, UK, Australia or Europe?
+                        Traveling to {destination} from the US, UK, Australia or Europe?
                     </h2>
                     <p className="text-gray-500 font-light max-w-2xl mx-auto">
                         Here is what planning a private tour from overseas looks like.

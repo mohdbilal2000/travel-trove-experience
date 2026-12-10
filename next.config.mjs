@@ -17,6 +17,7 @@ const securityHeaders = [
             "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
             "font-src 'self' data: https://fonts.gstatic.com",
             "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.clarity.ms https://api.indexnow.org",
+            "frame-src 'self' https://www.google.com https://maps.google.com",
             "frame-ancestors 'self'",
         ].join('; '),
     },

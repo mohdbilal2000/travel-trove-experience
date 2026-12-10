@@ -933,7 +933,7 @@ Our **Photography-Focused Tours** are led by professional photographers who know
       "For a Taj Mahal sunrise you either leave Delhi by car around 02:30 or stay overnight in Agra — no morning train arrives early enough.",
       "A same-day Delhi–Agra–Delhi tour is realistic by car; it is a long day (14–16 hours) but very common.",
     ],
-    content: `Delhi to Agra is the most travelled leg of the Golden Triangle, and the question we hear most from guests planning it is simple: how far is it, and what is the best way to get there? Here is the honest answer from guides who make the trip every week.
+    content: `Delhi to Agra is the most traveled leg of the Golden Triangle, and the question we hear most from guests planning it is simple: how far is it, and what is the best way to get there? Here is the honest answer from guides who make the trip every week.
 
 ## The distance
 
@@ -1043,7 +1043,7 @@ With a week you can bolt on a fourth destination without touching the core circu
 
 ## Our recommendation
 
-If you can, take **five days**. Four is enough to see everything; the fifth is what turns a checklist into a holiday. Browse our [Golden Triangle tour plans](/golden-triangle-tours) for ready-made 4-, 5- and 6-day versions, or tell us your dates and we will shape one around them. The [best months to travel](/blog/best-time-to-visit-golden-triangle) are October to March.`,
+If you can, take **five days**. Four is enough to see everything; the fifth is what turns a checklist into a vacation. Browse our [Golden Triangle tour plans](/golden-triangle-tours) for ready-made 4-, 5- and 6-day versions, or tell us your dates and we will shape one around them. The [best months to travel](/blog/best-time-to-visit-golden-triangle) are October to March.`,
     author: "Avneesh Dixit",
     publishedDate: "2026-09-11",
     image: "/images/jaipur/getty-images-JPbNZotqrgo-unsplash.jpg",
@@ -1066,13 +1066,13 @@ If you can, take **five days**. Four is enough to see everything; the fifth is w
       "Solo women travel the circuit constantly; a private car and guide means never negotiating a taxi or navigating alone after dark.",
       "Delhi Metro has a women-only coach, and every major monument has a tourist police post.",
     ],
-    content: `We are asked this by almost every guest before they book, and the honest answer from people who work at these monuments every day is: yes, the Golden Triangle is safe. But "safe" comes with a short list of things worth knowing, because the problems visitors run into are predictable and easy to avoid once you can recognise them.
+    content: `We are asked this by almost every guest before they book, and the honest answer from people who work at these monuments every day is: yes, the Golden Triangle is safe. But "safe" comes with a short list of things worth knowing, because the problems visitors run into are predictable and easy to avoid once you can recognize them.
 
 ## What the real risks are
 
 Physical crime against tourists in Delhi, Agra and Jaipur is rare. What you will meet instead is persistence: touts at monument gates, drivers who "know a better shop", and a handful of well-worn scams aimed at first-time visitors. None are dangerous. All are avoidable.
 
-## The scams to recognise
+## The scams to recognize
 
 - **"The Taj Mahal is closed today."** It is closed on Fridays and no other day. Anyone telling you otherwise wants to take you somewhere else. Check the [official opening hours](/taj-mahal-opening-hours).
 - **"Your hotel has closed / burned down."** A taxi-stand classic in Delhi. Your hotel is fine; call it if in doubt.
@@ -1167,14 +1167,14 @@ Enter through a designated airport or seaport. **Delhi (DEL)** and **Jaipur (JAI
 - A printout of the ETA approval
 - Your return or onward ticket if asked
 
-Biometrics (fingerprints and a photo) are taken at the counter on first entry. Queues at Delhi can be long in the early hours when several long-haul flights land together, so build that into your first-day plan — we schedule airport pickups with this in mind.
+Biometrics (fingerprints and a photo) are taken at the counter on first entry. Lines at Delhi can be long in the early hours when several long-haul flights land together, so build that into your first-day plan — we schedule airport pickups with this in mind.
 
 ## Common mistakes we see
 
 - Applying on a lookalike website and paying triple the fee
 - Uploading a photo that is rejected for a plain-background rule
 - Leaving it to the last 48 hours
-- Booking a Golden Triangle tour that starts the day you land, before immigration queues are accounted for
+- Booking a Golden Triangle tour that starts the day you land, before immigration lines are accounted for
 
 Once the visa is done, everything else — the car, the guides, the tickets — is our job. If you are unsure whether your nationality qualifies for the e-Visa, message us and we will point you to the right page.`,
     author: "Avneesh Dixit",
@@ -1264,7 +1264,7 @@ Planning a multi-day trip? See our private [Golden Triangle tours](/golden-trian
       "Bank ATMs (SBI, HDFC, ICICI, Axis) are everywhere in all three cities; per-withdrawal limits of ₹10,000–20,000 are common.",
       "Cards work at hotels, good restaurants, malls and for tour payments; carry cash for everything small.",
       "Break big notes early — ₹500 is the largest note in everyday use and small vendors rarely have change.",
-      "Tell your bank you are travelling so cards are not blocked on first use.",
+      "Tell your bank you are traveling so cards are not blocked on first use.",
     ],
     content: `Money is the practical question that quietly shapes a trip: how much cash to carry, whether the card will work, where to get rupees. Here is what our guests find works, city by city, on the Golden Triangle.
 
@@ -1306,7 +1306,7 @@ Use ATMs inside bank branches or hotel lobbies where possible, cover the keypad,
 
 ## Exchanging cash
 
-Airport exchange counters are convenient and expensive. If you arrive with US dollars, euros or pounds, change a small amount for the first day and use ATMs afterwards, or use an authorised money changer in the city (your guide can point you to one). Keep the receipt; you will need it to change leftover rupees back on departure.
+Airport exchange counters are convenient and expensive. If you arrive with US dollars, euros or pounds, change a small amount for the first day and use ATMs afterwards, or use an authorized money changer in the city (your guide can point you to one). Keep the receipt; you will need it to change leftover rupees back on departure.
 
 ## UPI and mobile payments
 
@@ -1332,9 +1332,9 @@ For what to do with all that cash once you have it, see our guide to [tipping in
     id: 15,
     slug: "getting-around-agra-taxis-uber-and-autos",
     title: "Getting Around Agra: Uber, Autos, Golf Carts and the Taj No-Vehicle Zone",
-    excerpt: "Uber and Ola work in Agra, autos and cycle rickshaws are everywhere, and no petrol vehicle can get within 500 m of the Taj Mahal. Here is how to move between Agra Cantt, the Taj, Agra Fort and the Baby Taj.",
+    excerpt: "Uber and Ola work in Agra, autos and cycle rickshaws are everywhere, and no gasoline vehicle can get within 500 m of the Taj Mahal. Here is how to move between Agra Cantt, the Taj, Agra Fort and the Baby Taj.",
     faqQuestion: "Is Uber available in Agra? How do I get around the city?",
-    quickAnswer: "Yes — Uber and Ola both operate in Agra, alongside auto-rickshaws, cycle rickshaws and a short new metro line. The one rule to know is that no petrol or diesel vehicle is allowed within about 500 metres of the Taj Mahal, so the final stretch to any gate is on foot, by electric golf cart or by battery rickshaw whichever way you arrive.",
+    quickAnswer: "Yes — Uber and Ola both operate in Agra, alongside auto-rickshaws, cycle rickshaws and a short new metro line. The one rule to know is that no gasoline or diesel vehicle is allowed within about 500 meters of the Taj Mahal, so the final stretch to any gate is on foot, by electric golf cart or by battery rickshaw whichever way you arrive.",
     keyTakeaways: [
       "Uber and Ola work for point-to-point trips; availability drops late at night and around the Taj gates.",
       "Agra Cantt railway station to the Taj Mahal is about 6–7 km, 20–30 minutes.",
@@ -1342,11 +1342,11 @@ For what to do with all that cash once you have it, see our guide to [tipping in
       "Only electric vehicles go the last 500 m to the Taj gates: golf carts, e-rickshaws, or walk.",
       "A private car with driver remains the simplest way to do all the sights in a day.",
     ],
-    content: `Agra is a compact city for sightseeing: the Taj Mahal, Agra Fort and Itimad-ud-Daulah sit within a few kilometres of each other on the Yamuna. Getting between them is easy once you understand the one rule that governs everything near the Taj.
+    content: `Agra is a compact city for sightseeing: the Taj Mahal, Agra Fort and Itimad-ud-Daulah sit within a few kilometers of each other on the Yamuna. Getting between them is easy once you understand the one rule that governs everything near the Taj.
 
 ## The Taj Mahal no-vehicle zone
 
-To protect the marble from pollution, **no petrol or diesel vehicles are permitted within roughly 500 metres of the Taj Mahal**. Every car, taxi and auto stops at a designated parking area — Shilpgram for the East gate, the West gate parking, or the South gate approach — and the last stretch is covered by:
+To protect the marble from pollution, **no gasoline or diesel vehicles are permitted within roughly 500 meters of the Taj Mahal**. Every car, taxi and auto stops at a designated parking area — Shilpgram for the East gate, the West gate parking, or the South gate approach — and the last stretch is covered by:
 
 - **Electric golf carts** — shared shuttles from the parking areas to the gates for a small fee
 - **Battery rickshaws (e-rickshaws)** — cheap and plentiful
@@ -1368,7 +1368,7 @@ Most trains from Delhi, including the [Gatimaan Express](/blog/delhi-to-agra-dis
 
 ## The metro
 
-Agra opened the first short stretch of its metro in 2024, linking the Taj East Gate area with a handful of stations towards the city centre. It is clean and cheap but does not yet reach the railway station or the airport, so for most visitors it is a curiosity rather than a plan.
+Agra opened the first short stretch of its metro in 2024, linking the Taj East Gate area with a handful of stations towards the city center. It is clean and cheap but does not yet reach the railway station or the airport, so for most visitors it is a curiosity rather than a plan.
 
 ## Distances between the sights
 
@@ -1487,7 +1487,7 @@ Still choosing your route? Our private [Golden Triangle tours](/golden-triangle-
     id: 17,
     slug: "underrated-monuments-in-north-india",
     title: "Underrated Monuments in North India: 14 Hidden Gems Beyond the Taj Mahal",
-    excerpt: "Skip the queues at the famous names. Here are 14 underrated monuments in Agra, Delhi, Jaipur and Lucknow — tombs, stepwells and ruined forts most visitors never see — with practical tips from our government-approved guides.",
+    excerpt: "Skip the lines at the famous names. Here are 14 underrated monuments in Agra, Delhi, Jaipur and Lucknow — tombs, stepwells and ruined forts most visitors never see — with practical tips from our government-approved guides.",
     faqQuestion: "What are the most underrated monuments in North India?",
     quickAnswer: "The most underrated monuments in North India are Itimad-ud-Daulah, Chini Ka Rauza and Akbar's Tomb at Sikandra in Agra; Mehrauli Archaeological Park, Hauz Khas, Agrasen ki Baoli, Sultan Ghari and Tughlaqabad Fort in Delhi; and Chand Baori, Panna Meena ka Kund and Galta Ji on the Jaipur side. Most can be added to a private Golden Triangle tour with a licensed guide.",
     keyTakeaways: [
@@ -1505,7 +1505,7 @@ This guide covers 14 of them, in Agra, Delhi, along the road to Jaipur and in Lu
 - **Real significance**, not just a good photograph: each has a story that changes how you see the better-known sights
 - **Easy to reach** from the usual Delhi–Agra–Jaipur route
 - **Genuinely overlooked** compared with the headline monuments
-- **Practical for ordinary travellers**, with no special permits or difficult hikes
+- **Practical for ordinary travelers**, with no special permits or difficult hikes
 
 ## Agra: tombs and gardens most visitors skip
 
@@ -1523,13 +1523,13 @@ On the Delhi road about 10 km from Agra Fort, Sikandra is the tomb of Emperor Ak
 
 ### 4. Mehtab Bagh
 
-The "Moonlight Garden" is a Mughal garden on the opposite bank of the Yamuna from the Taj Mahal, aligned with the monument. It gives one of the best views of the Taj across the river, especially around sunset when the marble changes colour. It is a good plan B when the Taj Mahal is closed on Fridays, because you still see the monument without joining a single queue. See our [Taj Mahal opening hours guide](/taj-mahal-opening-hours) for the weekly closure.
+The "Moonlight Garden" is a Mughal garden on the opposite bank of the Yamuna from the Taj Mahal, aligned with the monument. It gives one of the best views of the Taj across the river, especially around sunset when the marble changes color. It is a good plan B when the Taj Mahal is closed on Fridays, because you still see the monument without standing in a single line. See our [Taj Mahal opening hours guide](/taj-mahal-opening-hours) for the weekly closure.
 
 ## Delhi: Sultanate ruins, stepwells and quiet tombs
 
 ### 5. Mehrauli Archaeological Park
 
-Right beside Qutub Minar, this park holds dozens of monuments spanning nearly a thousand years, from Sultanate tombs to Mughal and colonial-era structures. Highlights include the Jamali Kamali mosque and tomb (c. 1528–29), whose walls are covered in carved and coloured plaster, Balban's Tomb (late 13th century) and Rajon ki Baoli, a stepwell of about 1516. Wear sturdy shoes: the paths are uneven, and a guide who knows where everything is saves a lot of wandering.
+Right beside Qutub Minar, this park holds dozens of monuments spanning nearly a thousand years, from Sultanate tombs to Mughal and colonial-era structures. Highlights include the Jamali Kamali mosque and tomb (c. 1528–29), whose walls are covered in carved and colored plaster, Balban's Tomb (late 13th century) and Rajon ki Baoli, a stepwell of about 1516. Wear sturdy shoes: the paths are uneven, and a guide who knows where everything is saves a lot of wandering.
 
 ### 6. Hauz Khas Fort and reservoir
 
@@ -1559,7 +1559,7 @@ About 90 km from Jaipur on the road towards Agra, Chand Baori is an 8th–9th-ce
 
 ### 12. Panna Meena ka Kund
 
-Close to Amber Fort, this stepwell, usually dated to the 16th century, has matching staircases on all sides that form a perfect geometric pattern, and it is a favourite with photographers. It shows how Rajput rulers stored water in dry country. It adds only about 20 minutes to an Amber Fort visit, so it is easy to fit in. Our [Jaipur tour guides](/jaipur-tour-guide) usually include it.
+Close to Amber Fort, this stepwell, usually dated to the 16th century, has matching staircases on all sides that form a perfect geometric pattern, and it is a favorite with photographers. It shows how Rajput rulers stored water in dry country. It adds only about 20 minutes to an Amber Fort visit, so it is easy to fit in. Our [Jaipur tour guides](/jaipur-tour-guide) usually include it.
 
 ### 13. Galta Ji
 

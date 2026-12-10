@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'About Guide India Tours | Expert Golden Triangle Specialists',
-        description: 'India\'s #1 Golden Triangle tour operator. Government-approved guides, 4.9/5 rated by 400+ travelers. Learn about our team and mission.',
+        description: 'Agra-based private tour operator since 2004. Government-approved guides, rated 4.9/5 by 400+ travelers on Google. Meet the team.',
         url: 'https://www.guideindiatours.com/about',
         siteName: 'Guide India Tours',
         type: 'website',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'About Guide India Tours | Expert Team & Mission',
-        description: 'India\'s #1 Golden Triangle tour operator with government-approved guides. 4.9/5 rated by 400+ travelers.',
+        description: 'Agra-based private tour operator since 2004, with government-approved guides. Rated 4.9/5 by 400+ travelers on Google.',
     },
 };
 

@@ -160,7 +160,6 @@ export const specializedPlans: TravelPlan[] = [
       "Fast-track monument entry where available",
       "5-star hotel and restaurant reservations",
       "Private sunrise Taj Mahal tours",
-      "Personal photographer services",
       "Curated shopping tours with personal stylists",
       "Sunset views and private boat rides",
       "Professional chauffeurs with WiFi-enabled vehicles"
@@ -190,7 +189,7 @@ export const specializedPlans: TravelPlan[] = [
       {
         day: 2,
         title: "Agra - Private Taj Mahal Experience",
-        description: "Early departure to Agra in luxury Toyota Fortuner/Land Cruiser. Private sunrise tour of Taj Mahal with expert historian guide. Visit Agra Fort with VIP access. Lunch at ITC Mughal or Oberoi Amarvilas. Evening visit to Mehtab Bagh for sunset views with personal photographer.",
+        description: "Early departure to Agra in luxury Toyota Fortuner/Land Cruiser. Private sunrise tour of Taj Mahal with expert historian guide. Visit Agra Fort with VIP access. Lunch at ITC Mughal or Oberoi Amarvilas. Evening visit to Mehtab Bagh for sunset views.",
         accommodation: "5-star heritage hotel in Agra",
         meals: "Breakfast, Luxury lunch, Dinner at palace restaurant"
       },

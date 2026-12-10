@@ -278,7 +278,7 @@ export default function GuideBookingPage() {
 
                         {/* 1 City + date + guests */}
                         <div className={card}>
-                            <StepHeader n={1} title="Where and when" hint="Choose the city, your date and how many of you are travelling" done={!!date} />
+                            <StepHeader n={1} title="Where and when" hint="Choose the city, your date and how many of you are traveling" done={!!date} />
                             <div className="flex flex-wrap gap-2 mb-5">
                                 {Object.keys(guideServices).map((c) => (
                                     <button key={c} type="button" onClick={() => changeCity(c)} className={chip(city === c)}>
@@ -430,9 +430,9 @@ export default function GuideBookingPage() {
             <section className="py-14 md:py-20 bg-white border-t border-gray-100">
                 <div className="container mx-auto px-4 max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8">
                     {[
-                        { icon: <Shield className="w-6 h-6" />, t: "Verified credentials", d: "Every guide holds a government licence from the Ministry of Tourism." },
+                        { icon: <Shield className="w-6 h-6" />, t: "Verified credentials", d: "Every guide holds a government license from the Ministry of Tourism." },
                         { icon: <Languages className="w-6 h-6" />, t: "Your language", d: "English, French, German, Spanish, Italian and Russian guides; other languages arranged on request." },
-                        { icon: <Award className="w-6 h-6" />, t: "Since 2004", d: "Rated 4.9/5 on Google by travellers from around the world." },
+                        { icon: <Award className="w-6 h-6" />, t: "Since 2004", d: "Rated 4.9/5 on Google by travelers from around the world." },
                     ].map((x) => (
                         <div key={x.t} className="flex gap-4">
                             <div className="w-12 h-12 rounded-xl bg-maroon-600/10 text-maroon-600 flex items-center justify-center flex-shrink-0">{x.icon}</div>
@@ -465,7 +465,7 @@ export default function GuideBookingPage() {
                 pages={[
                     { href: "/plans", title: "View Tour Packages", description: "Curated tours from single-monument guides to multi-city journeys." },
                     { href: "/services", title: "Our Services", description: "Transport, stays and custom itineraries." },
-                    { href: "/reviews", title: "Guest Reviews", description: "What travellers say about our guides." },
+                    { href: "/reviews", title: "Guest Reviews", description: "What travelers say about our guides." },
                 ]}
             />
         </main>

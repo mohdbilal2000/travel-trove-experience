@@ -5,6 +5,7 @@ import Image from "next/image";
 import { MapPin, Phone, Mail, Star, MessageCircle } from "lucide-react";
 import { siteConfig, addressOneLine, ratingCountDisplay } from "@/lib/siteConfig";
 import { countries } from "@/data/countries";
+import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -119,14 +120,20 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-3">
                 <Phone size={18} className="flex-shrink-0 text-maroon-600" />
-                <a href="tel:+918979810991" className="text-gray-600 hover:text-maroon-700 transition-colors">
-                  +91 8979810991
+                <a href={siteConfig.telHref} className="text-gray-600 hover:text-maroon-700 transition-colors">
+                  {siteConfig.phoneDisplay}
+                </a>
+              </li>
+              <li className="flex items-center space-x-3">
+                <WhatsAppIcon className="w-[18px] h-[18px] flex-shrink-0 text-maroon-600" />
+                <a href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-maroon-700 transition-colors">
+                  WhatsApp {siteConfig.whatsappDisplay}
                 </a>
               </li>
               <li className="flex items-center space-x-3">
                 <Mail size={18} className="flex-shrink-0 text-maroon-600" />
-                <a href="mailto:info@guideindiatours.com" className="text-gray-600 hover:text-maroon-700 transition-colors">
-                  info@guideindiatours.com
+                <a href={siteConfig.mailtoHref} className="text-gray-600 hover:text-maroon-700 transition-colors">
+                  {siteConfig.email}
                 </a>
               </li>
               <li className="flex items-center space-x-3 pt-2">

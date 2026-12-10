@@ -10,7 +10,7 @@ export const tourPlans: TravelPlan[] = [
     description: "Premium same-day Agra tour by flight for maximum comfort and time efficiency. Experience the Taj Mahal in luxury with minimal travel time.",
     highlights: [
       "Domestic flight Delhi-Agra-Delhi",
-      "Taj Mahal sunrise visit with photography",
+      "Taj Mahal sunrise visit",
       "Agra Fort private guided tour",
       "Fatehpur Sikri UNESCO World Heritage site",
       "Luxury car transfers in Agra",

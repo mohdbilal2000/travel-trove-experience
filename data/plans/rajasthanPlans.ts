@@ -263,7 +263,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "VIP access to Mehrangarh Fort",
       "Private guide & luxury vehicle",
       "Fine dining at heritage palace",
-      "Exclusive photography session",
       "Spa treatments included"
     ],
     inclusions: [
@@ -272,7 +271,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "Premium luxury vehicle",
       "Expert historian guide",
       "VIP monument access",
-      "Professional photography session",
       "Spa treatments",
       "Airport transfers"
     ],
@@ -311,7 +309,7 @@ export const rajasthanPlans: TravelPlan[] = [
       {
         day: 5,
         title: "Jodhpur Luxury Experience",
-        description: "VIP access to Mehrangarh Fort with private historian guide. Luxury breakfast at heritage palace. Visit Jaswant Thada. Fine dining lunch. Professional photography session. Afternoon spa treatment. Evening fine dining dinner.",
+        description: "VIP access to Mehrangarh Fort with private historian guide. Luxury breakfast at heritage palace. Visit Jaswant Thada. Fine dining lunch. Afternoon spa treatment. Evening fine dining dinner.",
         accommodation: "5-star luxury hotel in Jodhpur",
         meals: "Luxury breakfast, Fine dining lunch & dinner"
       },
@@ -827,7 +825,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "VIP safari access",
       "Private guide & luxury vehicle",
       "Fine dining at luxury resort",
-      "Exclusive photography session",
       "Spa treatments included"
     ],
     inclusions: [
@@ -836,7 +833,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "Premium luxury vehicle",
       "Expert naturalist guide",
       "VIP safari access",
-      "Professional wildlife photography",
       "Spa treatments",
       "Airport transfers"
     ],
@@ -868,7 +864,7 @@ export const rajasthanPlans: TravelPlan[] = [
       {
         day: 4,
         title: "Ranthambore Luxury Safari",
-        description: "Early morning VIP safari in Ranthambore National Park with private naturalist guide. Luxury breakfast at resort. Visit Ranthambore Fort with exclusive access. Fine dining lunch. Professional wildlife photography session. Afternoon spa treatment. Evening fine dining dinner.",
+        description: "Early morning VIP safari in Ranthambore National Park with private naturalist guide. Luxury breakfast at resort. Visit Ranthambore Fort with exclusive access. Fine dining lunch. Afternoon spa treatment. Evening fine dining dinner.",
         accommodation: "5-star luxury wildlife resort in Ranthambore",
         meals: "Luxury breakfast, Fine dining lunch & dinner"
       },
@@ -1207,7 +1203,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "VIP access to Chittorgarh Fort",
       "Private guide & luxury vehicle",
       "Fine dining at heritage palace",
-      "Exclusive photography session",
       "Spa treatments included"
     ],
     inclusions: [
@@ -1216,7 +1211,6 @@ export const rajasthanPlans: TravelPlan[] = [
       "Premium luxury vehicle",
       "Expert historian guide",
       "VIP monument access",
-      "Professional photography session",
       "Spa treatments",
       "Airport transfers"
     ],
@@ -1255,7 +1249,7 @@ export const rajasthanPlans: TravelPlan[] = [
       {
         day: 5,
         title: "Chittorgarh Luxury Experience",
-        description: "VIP access to Chittorgarh Fort with private historian guide. Luxury breakfast at heritage palace. Comprehensive fort tour with exclusive access to normally restricted areas. Fine dining lunch. Professional photography session. Afternoon spa treatment. Evening fine dining dinner.",
+        description: "VIP access to Chittorgarh Fort with private historian guide. Luxury breakfast at heritage palace. Comprehensive fort tour with exclusive access to normally restricted areas. Fine dining lunch. Afternoon spa treatment. Evening fine dining dinner.",
         accommodation: "5-star luxury heritage hotel in Chittorgarh",
         meals: "Luxury breakfast, Fine dining lunch & dinner"
       },
@@ -1896,7 +1890,7 @@ export const rajasthanPlans: TravelPlan[] = [
       {
         day: 5,
         title: "Jaipur Luxury Exploration",
-        description: "VIP access to Amber Fort and City Palace. Private photography session. Fine dining lunch at heritage palace. Evening private cultural performance with gourmet dinner.",
+        description: "VIP access to Amber Fort and City Palace. Fine dining lunch at heritage palace. Evening private cultural performance with gourmet dinner.",
         accommodation: "5-star palace hotel in Jaipur",
         meals: "Breakfast, Fine dining lunch and dinner"
       },

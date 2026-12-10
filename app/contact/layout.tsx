@@ -43,17 +43,17 @@ const contactSchema = {
         "contactPoint": [
             {
                 "@type": "ContactPoint",
-                "telephone": "+91-9410000991",
+                "telephone": siteConfig.phoneE164,
                 "contactType": "customer service",
-                "availableLanguage": ["English", "Hindi"],
-                "areaServed": "IN"
+                "availableLanguage": [...siteConfig.languages],
+                "areaServed": ["US", "CA", "MX", "GB", "DE", "FR", "ES", "IT", "AU", "IN"]
             },
             {
                 "@type": "ContactPoint",
-                "telephone": "+91-8979810991",
+                "telephone": siteConfig.whatsappE164,
                 "contactType": "reservations",
-                "contactOption": "TollFree",
-                "availableLanguage": ["English", "Hindi"]
+                "url": siteConfig.whatsappHref,
+                "availableLanguage": ["English"]
             }
         ],
         "address": postalAddressSchema()

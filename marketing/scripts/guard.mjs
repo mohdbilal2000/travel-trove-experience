@@ -57,13 +57,14 @@ const weekly = [];
 function checkBlog(file, fmText, body) {
   const meta = {};
   for (const l of fmText.split("\n")) { const m = l.match(/^([A-Za-z]\w*):\s*(.*)$/); if (m) meta[m[1]] = m[2].trim(); }
+  if (meta.origin && !["scheduled", "owner-session"].includes(meta.origin)) report(file, "ERROR", `origin must be "scheduled" or "owner-session"`);
   for (const k of ["title", "excerpt", "publishedDate", "image", "category", "quickAnswer", "audience"]) if (!meta[k]) report(file, "ERROR", `front matter lacks "${k}:"`);
   if (meta.title && meta.title.length > 70) report(file, "WARN", `title is ${meta.title.length} characters; keep it under about 65`);
   if (meta.excerpt && (meta.excerpt.length < 80 || meta.excerpt.length > 200)) report(file, "WARN", `excerpt is ${meta.excerpt.length} characters; aim for 100 to 160`);
   if (meta.publishedDate) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.publishedDate)) report(file, "ERROR", `publishedDate must be YYYY-MM-DD`);
     else if (meta.publishedDate > new Date().toISOString().slice(0, 10)) report(file, "ERROR", `publishedDate ${meta.publishedDate} is in the future`);
-    else weekly.push({ file, d: Date.parse(meta.publishedDate) });
+    else if (meta.origin !== "owner-session") weekly.push({ file, d: Date.parse(meta.publishedDate) });
   }
   if (meta.image && !existsSync(join("public", meta.image))) report(file, "ERROR", `image ${meta.image} does not exist in public/`);
   const srcs = (fmText.match(/https:\/\/[^\s|]+/g) || []);
@@ -92,7 +93,7 @@ for (const file of files) {
   const body = text.replace(/^---[\s\S]*?---/, "");
 
   // front matter
-  const isBlog = file.replace(/\\/g, "/").startsWith("content/blog/");
+  const isBlog = blogMode || file.replace(/\\/g, "/").startsWith("content/blog/");
   const fm = text.match(/^---\n([\s\S]*?)\n---/);
   if (!fm) report(file, "ERROR", "missing front matter");
   else if (isBlog) checkBlog(file, fm[1], body);

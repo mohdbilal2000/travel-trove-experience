@@ -131,7 +131,7 @@ export default function DelhiToAgraTour() {
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Why book this as a private guided tour</h2>
-                        <p>Self-driving the Yamuna Expressway is fine on paper but Indian highway driving is not for first-timers. Renting a cab without a guide leaves you queueing at the ticket counter and missing the history that makes the Taj make sense. A private tour means the car, the driver, the guide, the tickets and the timing are all handled &mdash; you just show up.</p>
+                        <p>Self-driving the Yamuna Expressway is fine on paper but Indian highway driving is not for first-timers. Renting a cab without a guide leaves you waiting in line at the ticket counter and missing the history that makes the Taj make sense. A private tour means the car, the driver, the guide, the tickets and the timing are all handled &mdash; you just show up.</p>
                     </div>
                 </div>
             </section>

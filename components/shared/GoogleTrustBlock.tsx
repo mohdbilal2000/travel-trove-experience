@@ -13,7 +13,8 @@ export default function GoogleTrustBlock() {
     const {
         rating,
         address,
-        whatsappE164,
+        telHref,
+        phoneDisplay,
         whatsappDisplay,
         whatsappHref,
         social,
@@ -81,11 +82,11 @@ export default function GoogleTrustBlock() {
                         </div>
                         <div className="flex flex-col gap-2 mt-auto">
                             <a
-                                href={`tel:${whatsappE164}`}
+                                href={telHref}
                                 className="inline-flex items-center gap-2 text-sm font-bold text-gray-900 hover:text-maroon-600 transition-colors"
                             >
                                 <Phone className="w-4 h-4 text-maroon-600" />
-                                <span>Call {whatsappDisplay}</span>
+                                <span>Call {phoneDisplay}</span>
                             </a>
                             <a
                                 href={whatsappHref}

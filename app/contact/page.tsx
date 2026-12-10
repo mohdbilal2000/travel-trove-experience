@@ -75,17 +75,17 @@ export default function ContactPage() {
                                     </div>
                                 </div>
                                 <div className="p-5 sm:p-7 space-y-3">
-                                    <a href="tel:+919410000991" className="flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-maroon-600/40 hover:bg-maroon-50/30 transition-colors">
+                                    <a href={siteConfig.telHref} className="flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-maroon-600/40 hover:bg-maroon-50/30 transition-colors">
                                         <span>
                                             <span className="block text-xs text-gray-500">Call us</span>
-                                            <span className="block text-base font-bold text-maroon-600">+91 94100 00991</span>
+                                            <span className="block text-base font-bold text-maroon-600">{siteConfig.phoneDisplay}</span>
                                         </span>
                                         <ArrowRight className="w-4 h-4 text-maroon-600 flex-shrink-0" />
                                     </a>
-                                    <a href="https://wa.me/918979810991" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-maroon-600/40 hover:bg-maroon-50/30 transition-colors">
+                                    <a href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-maroon-600/40 hover:bg-maroon-50/30 transition-colors">
                                         <span>
                                             <span className="block text-xs text-gray-500">WhatsApp</span>
-                                            <span className="block text-base font-bold text-maroon-600">+91 89798 10991</span>
+                                            <span className="block text-base font-bold text-maroon-600">{siteConfig.whatsappDisplay}</span>
                                         </span>
                                         <WhatsAppIcon className="w-5 h-5 text-[#25D366] flex-shrink-0" />
                                     </a>
@@ -118,14 +118,42 @@ export default function ContactPage() {
                                         {siteConfig.address.street},<br />
                                         {siteConfig.address.locality} {siteConfig.address.postalCode}, {siteConfig.address.region}, India
                                     </address>
-                                    <a
-                                        href={siteConfig.social.googleMaps}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-2 text-sm font-bold text-gold-500 hover:text-white transition-colors uppercase tracking-widest"
-                                    >
-                                        Get Directions <ArrowRight size={16} />
-                                    </a>
+                                    <div className="flex flex-wrap gap-x-6 gap-y-3">
+                                        <a
+                                            href={siteConfig.social.googleDirections}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-2 text-sm font-bold text-gold-500 hover:text-white transition-colors uppercase tracking-widest"
+                                        >
+                                            Get Directions <ArrowRight size={16} aria-hidden="true" />
+                                        </a>
+                                        <a
+                                            href={siteConfig.social.googleMaps}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-2 text-sm font-bold text-gold-500 hover:text-white transition-colors uppercase tracking-widest"
+                                        >
+                                            Open in Google Maps <ArrowRight size={16} aria-hidden="true" />
+                                        </a>
+                                    </div>
+                                    <p className="mt-4 text-sm text-white/75">
+                                        Rated {siteConfig.rating.value}/5 from {siteConfig.rating.count} reviews on Google.
+                                    </p>
+                                    {/* The map loads only when opened, so the page stays light. */}
+                                    <details className="group mt-5">
+                                        <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden inline-flex items-center gap-2 rounded-xl border border-white/30 px-4 py-2.5 text-sm font-bold text-white hover:bg-white/10 transition-colors">
+                                            <MapPin size={16} aria-hidden="true" />
+                                            <span className="group-open:hidden">Show the map</span>
+                                            <span className="hidden group-open:inline">Hide the map</span>
+                                        </summary>
+                                        <iframe
+                                            title="Guide India Tours office on Google Maps"
+                                            src={siteConfig.social.googleMapsEmbed}
+                                            loading="lazy"
+                                            referrerPolicy="no-referrer-when-downgrade"
+                                            className="mt-4 w-full h-72 rounded-2xl border-0"
+                                        />
+                                    </details>
                                 </div>
                             </div>
 

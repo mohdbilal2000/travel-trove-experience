@@ -14,7 +14,7 @@ export const siteConfig = {
   alternateName: "Golden Triangle Tours Specialist",
   slogan: "Experience India's Golden Triangle with Expert Guides",
   description:
-    "India's specialist for Golden Triangle private tours covering Delhi, Agra, and Jaipur. Government-approved licensed guides, luxury hotels, and 24/7 support.",
+    "Private Golden Triangle tours of Delhi, Agra and Jaipur, run from Agra since 2004: government-approved licensed guides, private air-conditioned cars and written quotes.",
   foundingDate: "2004",
   foundingYear: 2004,
 
@@ -48,20 +48,32 @@ export const siteConfig = {
   geo: { latitude: "27.1495248", longitude: "78.0359601" },
 
   // ── Reputation (keep in sync with the Google Business Profile) ────────────
-  rating: { value: "4.9", count: "440", best: "5" },
+  // `checked` is the day these figures were last read off the Google Business Profile (ISO).
+  // Run `node marketing/scripts/gbp-check.mjs` to compare these with the live listing.
+  rating: { value: "4.9", count: "442", best: "5", checked: "2026-12-02" },
   // Company-supplied marketing figure (not independently verifiable from the GBP).
   stats: { travellersGuided: "15,000+" },
 
   /** Date the prices and practical information on the site were last reviewed (ISO). */
   contentUpdated: "2026-11-25",
 
-  languages: ["English", "Hindi", "French", "Spanish", "German", "Japanese", "Russian", "Italian"],
+  // Guide languages we can normally provide, and those arranged on request (marketing/facts.md).
+  languages: ["English", "Hindi", "French", "German", "Spanish", "Italian", "Russian"],
+  languagesOnRequest: ["Japanese", "Chinese", "Portuguese", "Korean", "Malay"],
 
   // ── Social / sameAs ──────────────────────────────────────────────────────
   social: {
-    youtube: "https://www.youtube.com/@guideindiatours",
     // Stable link to the Google Business Profile place (cid from the Maps listing).
     googleMaps: "https://maps.google.com/?cid=15062716171727990652",
+    // Google's place ID for the same listing; the links below are built from it.
+    googlePlaceId: "ChIJQZT0y0FxdDkRfO9gcI2ECdE",
+    // The listing's reviews, and the form a guest uses to leave one.
+    googleReviews: "https://search.google.com/local/reviews?placeid=ChIJQZT0y0FxdDkRfO9gcI2ECdE&q=Guide+India+Tours&hl=en",
+    googleWriteReview: "https://search.google.com/local/writereview?placeid=ChIJQZT0y0FxdDkRfO9gcI2ECdE",
+    // The same listing as an embeddable map (no API key needed).
+    googleMapsEmbed: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s15062716171727990652",
+    // Directions that end at the listing itself, not just at its coordinates.
+    googleDirections: "https://www.google.com/maps/dir/?api=1&destination=Guide+India+Tours%2C+Agra&destination_place_id=ChIJQZT0y0FxdDkRfO9gcI2ECdE",
     tripadvisor: "https://www.tripadvisor.com/Attraction_Review-g297683-d34039575-Reviews-Guide_India_Tours-Agra_Agra_District_Uttar_Pradesh.html",
     trustpilot: "https://www.trustpilot.com/review/guideindiatours.com",
   },
