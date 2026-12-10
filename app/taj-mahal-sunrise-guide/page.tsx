@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-    { q: 'Why is sunrise the best time at the Taj Mahal?', a: 'Three reasons: the marble shifts colour from soft pink to gold to white during the first hour of light, the crowds are a tiny fraction of the mid-day load, and the temperature is cool enough to walk the gardens in comfort. Photographers, especially, get their best shots in this window.' },
+    { q: 'Why is sunrise the best time at the Taj Mahal?', a: 'Three reasons: the marble shifts color from soft pink to gold to white during the first hour of light, the crowds are a tiny fraction of the mid-day load, and the temperature is cool enough to walk the gardens in comfort. Photographers, especially, get their best shots in this window.' },
     { q: 'What time does the Taj Mahal open for sunrise?', a: 'Gates accept visitors from roughly 30 minutes before sunrise. That means around 06:30 in winter and as early as 05:45 in peak summer. Buy tickets online the night before so you can walk straight to the security line.' },
     { q: 'Which gate is best for sunrise?', a: 'The East gate. It is the closest to the high-end hotels on Taj East Gate Road, and it stays calm at sunrise because most tour groups concentrate at the West gate. Clearing security at East takes a fraction of the time.' },
     { q: 'How do I get to Agra for sunrise from Delhi?', a: 'Either leave Delhi by private car around 02:30 and drive the Yamuna Expressway in 3.5–4 hours, or take the Gatimaan Express train from Hazrat Nizamuddin at 08:10 (this gets you to Agra mid-morning, too late for true sunrise — so for sunrise, a private car or overnight in Agra is essentially required).' },
@@ -34,7 +34,7 @@ const schema = [
         { '@type': 'HowToStep', name: 'Get into position 30 minutes before sunrise', text: 'Arrive at the East gate well before opening. Carry your passport.' },
         { '@type': 'HowToStep', name: 'Clear security and head straight to the Great Gate', text: 'Walk through the Darwaza-i-Rauza as first light hits the marble.' },
         { '@type': 'HowToStep', name: 'Spend the first 20 minutes at the reflection pool', text: 'This is when you have the iconic frame to yourself.' },
-        { '@type': 'HowToStep', name: 'Move onto the main platform', text: 'By 30 minutes after sunrise the platform is the place for detail shots and the changing marble colour.' },
+        { '@type': 'HowToStep', name: 'Move onto the main platform', text: 'By 30 minutes after sunrise the platform is the place for detail shots and the changing marble color.' },
     ] },
     { '@context': 'https://schema.org', '@type': 'FAQPage', speakable: { '@type': 'SpeakableSpecification', cssSelector: ['main h2', 'main details'] }, mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];

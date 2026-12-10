@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 const url = `${siteConfig.url}/plan-your-trip`;
 const title = "Plan Your India Trip from Your Country | Guide India Tours";
-const description = "Planning facts for travellers from the US, UK, Canada, Australia, Germany, France, Spain, Mexico and more: time difference, guide languages, visa and quote currency, plus private Taj Mahal and Golden Triangle tours.";
+const description = "Planning facts for travelers from the US, UK, Canada, Australia, Germany, France, Spain, Mexico and more: time difference, guide languages, visa and quote currency, plus private Taj Mahal and Golden Triangle tours.";
 
 export const metadata: Metadata = {
     title,

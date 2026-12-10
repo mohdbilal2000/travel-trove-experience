@@ -176,7 +176,7 @@ export const jaipurPlans: TravelPlan[] = [
       {
         day: 1,
         title: "Royal Arrival & Amber Fort",
-        description: "VIP arrival with royal welcome. Transfer to palace hotel in luxury vehicle. After check-in, exclusive private Amber Fort experience with photography expert. Fine dining lunch at heritage palace. Comprehensive City Palace tour. Evening private cultural performance with gourmet dinner.",
+        description: "VIP arrival with royal welcome. Transfer to palace hotel in luxury vehicle. After check-in, Amber Fort visit with your private guide. Fine dining lunch at heritage palace. Comprehensive City Palace tour. Evening private cultural performance with gourmet dinner.",
         accommodation: "5-star palace hotel in Jaipur",
         meals: "Lunch, Dinner"
       },

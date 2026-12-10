@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Digital Business Card | Guide India Tours',
-    description: 'Guide India Tours digital business card. Quick access to contact details, tour packages, and booking options for India\'s #1 Golden Triangle tour specialist.',
+    description: 'Guide India Tours digital business card. Quick access to contact details, tour packages, and booking options for private Golden Triangle tours.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/digital-card',
     },

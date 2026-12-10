@@ -36,12 +36,12 @@ The practical consequence is simple. Do not build your whole trip around a singl
 
 ## What fog does to flights and trains
 
-The larger risk for most travellers is not the view, it is the connection. Delhi's airport has operated under low-visibility procedures during dense fog, and reports from recent winters describe [hundreds of flights delayed or cancelled](https://www.outlookindia.com/traveller/delhi-wrapped-in-dense-fog-as-flights-face-delays-cancellations-and-winter-worsens) on bad days. Travel press covering the peak season has also linked fog and air pollution to [disruption at Delhi airport](https://skift.com/2025/12/17/air-pollution-and-extreme-fog-disrupts-flights-in-delhi-amid-peak-tourism-season/). Trains are affected too, with long delays reported at New Delhi station when visibility drops close to zero.
+The larger risk for most travelers is not the view, it is the connection. Delhi's airport has operated under low-visibility procedures during dense fog, and reports from recent winters describe [hundreds of flights delayed or canceled](https://www.outlookindia.com/traveller/delhi-wrapped-in-dense-fog-as-flights-face-delays-cancellations-and-winter-worsens) on bad days. Travel press covering the peak season has also linked fog and air pollution to [disruption at Delhi airport](https://skift.com/2025/12/17/air-pollution-and-extreme-fog-disrupts-flights-in-delhi-amid-peak-tourism-season/). Trains are affected too, with long delays reported at New Delhi station when visibility drops close to zero.
 
-For a US traveller this matters in two places:
+For a US traveler this matters in two places:
 
 - **Arrival.** A long-haul flight that lands late can push your first day back by hours. A tour that starts at a fixed time on the day you land is fragile in January.
-- **Departure.** An onward flight booked for the evening after your last sightseeing day leaves no room for a delay or a cancelled train.
+- **Departure.** An onward flight booked for the evening after your last sightseeing day leaves no room for a delay or a canceled train.
 
 ## How we would plan a winter trip
 

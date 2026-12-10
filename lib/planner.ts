@@ -113,7 +113,7 @@ const transportLabel = (value: string): string =>
 
 /** Human-readable bullet lines summarising the current selection. */
 export const buildSummaryLines = (state: PlannerState): string[] => {
-  const lines = [`Travellers: ${travellersLine(state.adults, state.children)}`];
+  const lines = [`Travelers: ${travellersLine(state.adults, state.children)}`];
   if (state.startDate) lines.push(`Start date: ${formatStartDate(state.startDate)}`);
   if (state.days) lines.push(`Duration: ${state.days} Days`);
   if (state.cities.length > 0) {
@@ -142,7 +142,7 @@ export const buildWhatsAppUrl = (state: PlannerState): string =>
 
 /** mailto: link with subject + summary body (CRLF line breaks for clients). */
 export const buildMailto = (state: PlannerState): string => {
-  const subject = `Trip enquiry — ${tripLabel(state.cities)} (${state.days ? `${state.days} Days` : "flexible"})`;
+  const subject = `Trip inquiry — ${tripLabel(state.cities)} (${state.days ? `${state.days} Days` : "flexible"})`;
   const bodyLines = [
     `Hi Guide India Tours,`,
     ``,

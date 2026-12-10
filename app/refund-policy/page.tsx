@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import { Clock, CalendarCog, CloudLightning, MailCheck } from "lucide-react";
+import { siteConfig } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: 'Refund Policy | Guide India Tours',
@@ -210,7 +211,8 @@ export default function RefundPolicyPage() {
                                 </div>
                                 <div className="space-y-3">
                                     <p className="font-medium text-gray-900">Customer Support</p>
-                                    <p className="font-light">Phone: +91 8979810991</p>
+                                    <p className="font-light">Phone: {siteConfig.phoneDisplay}</p>
+                                    <p className="font-light">WhatsApp: {siteConfig.whatsappDisplay}</p>
                                     <p className="font-light">Available 24 hours, 7 days a week</p>
                                 </div>
                             </div>

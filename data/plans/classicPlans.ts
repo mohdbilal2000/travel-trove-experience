@@ -106,7 +106,7 @@ export const classicPlans: TravelPlan[] = [
       {
         day: 4,
         title: "Agra to Jaipur",
-        description: "Early private access to the Taj Mahal at sunrise with a photography expert. Return for breakfast, then drive to Jaipur, stopping at Fatehpur Sikri with a private guided tour. Lunch at a heritage palace en route. Arrive in Jaipur for a traditional welcome and check-in.",
+        description: "Early entry to the Taj Mahal at sunrise with your private guide. Return for breakfast, then drive to Jaipur, stopping at Fatehpur Sikri with a private guided tour. Lunch at a heritage palace en route. Arrive in Jaipur for a traditional welcome and check-in.",
         accommodation: "5-star luxury hotel in Jaipur",
         meals: "Breakfast, Lunch, Dinner"
       },

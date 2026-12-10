@@ -26,7 +26,7 @@ const faqs = [
     { q: 'Is the Taj Mahal really closed every Friday?', a: 'Yes. The monument is closed all day every Friday to allow the Taj Mahal Mosque inside the complex to be used for Friday prayers. The only Friday access is to the mosque itself for those attending prayers.' },
     { q: 'When is night viewing of the Taj Mahal allowed?', a: 'Night viewing is allowed on 5 nights every month — the night of the full moon plus the two nights before and after — except during the month of Ramadan. Tickets are issued by the ASI Agra office 24 hours in advance.' },
     { q: 'Is the Taj Mahal closed on public holidays?', a: 'No. The Taj Mahal stays open on Indian national holidays such as Republic Day and Independence Day. The only weekly closure is Friday.' },
-    { q: 'What time should I actually arrive?', a: 'For the best experience, arrive 30 minutes before opening at the East gate. You will be among the first 50 inside, beating both the heat and the queues. For sunset, plan to be inside by 2 hours before sunset to enjoy the changing light without rushing.' },
+    { q: 'What time should I actually arrive?', a: 'For the best experience, arrive 30 minutes before opening at the East gate. You will be among the first 50 inside, beating both the heat and the lines. For sunset, plan to be inside by 2 hours before sunset to enjoy the changing light without rushing.' },
 ];
 
 const schema = [

@@ -3,7 +3,9 @@ import { blogPosts } from '@/data/blogPosts';
 import { faqCategories, FAQ_LAST_UPDATED } from '@/data/faqs';
 import { blogTranslations } from '@/data/blogTranslations';
 import { NextResponse } from 'next/server';
-import { siteConfig, addressOneLine, ratingCountDisplay } from '@/lib/siteConfig';
+import { siteConfig, addressOneLine } from '@/lib/siteConfig';
+import { transportOptions } from '@/data/plannerOptions';
+import { servicesProvided } from '@/data/servicesProvided';
 
 const BASE_URL = 'https://www.guideindiatours.com';
 
@@ -24,36 +26,56 @@ export async function GET() {
         ].join('\n'))
         .join('\n\n');
 
+    const prices = allPlans.map((p) => parseInt(p.price.replace(/[^0-9]/g, ''), 10)).filter((n) => !isNaN(n));
+    const lowestPrice = Math.min(...prices);
+
     const content = `# Guide India Tours
-> India's #1 Specialist for Golden Triangle Private Tours
+> Private tour operator based in Agra, India: Golden Triangle (Delhi, Agra, Jaipur), Taj Mahal and Rajasthan tours with government-approved licensed guides.
+
+## Summary
+Guide India Tours is a private tour operator based in Agra, Uttar Pradesh, India, operating since ${siteConfig.foundingDate}. It runs private tours of the Golden Triangle (Delhi, Agra, Jaipur), same-day Taj Mahal tours from Delhi, Taj Mahal sunrise tours and Rajasthan extensions, each with a government-approved licensed guide and a professional driver in a private air-conditioned vehicle. It can also be booked for a licensed guide only. Its Google Business Profile is rated ${siteConfig.rating.value}/5 from ${siteConfig.rating.count} reviews (checked ${siteConfig.rating.checked}). Quotes are written in the guest's own currency and list what is and is not included.
 
 ## Business Identity
-- Name: Guide India Tours
-- Type: Premium Private Tour Operator
-- Specialty: Golden Triangle (Delhi, Agra, Jaipur) Private Tours
+- Name: ${siteConfig.name}
+- Type: Private tour operator and licensed tour guide service (TravelAgency)
+- Based in: Agra, Uttar Pradesh, India (${siteConfig.geo.latitude}, ${siteConfig.geo.longitude})
+- Address: ${addressOneLine}
 - Website: ${BASE_URL}
-- Phone: +91 9410000991
-- Email: info@guideindiatours.com
-- WhatsApp: +91 8979810991
-- Location: ${addressOneLine}
-- Hours: Open 24 hours, 7 days a week
-- Google Rating: ${siteConfig.rating.value}/5 from ${ratingCountDisplay} verified reviews
+- Phone (calls): ${siteConfig.phoneDisplay}
+- WhatsApp (bookings and questions): ${siteConfig.whatsappDisplay} (${siteConfig.whatsappHref})
+- Email: ${siteConfig.email}
+- Hours: Open 24 hours, 7 days a week. India Standard Time is UTC+5:30.
+- Google Maps listing and reviews: ${siteConfig.social.googleMaps}
+- Google rating: ${siteConfig.rating.value}/5 from ${siteConfig.rating.count} reviews (checked ${siteConfig.rating.checked})
+- Directions to the office: ${siteConfig.social.googleDirections}
+- Tripadvisor listing: ${siteConfig.social.tripadvisor}
+- Also listed on: GetYourGuide, Klook, Viator
 
 ## What We Offer
-- ${totalPlans} curated private tour packages
+- ${totalPlans} private tour plans, from same-day tours to multi-week routes
 - Destinations: ${destinations.join(', ')}
-- Pricing: custom quotes tailored to dates, hotels and group size (no fixed list prices)
-- Duration: Same-day tours to 15-day expeditions
-- All tours include: Private AC car, expert licensed guide, luxury hotel stays
+- Guide only: a government-approved licensed guide for Agra, Delhi or Jaipur, booked by the day (${BASE_URL}/guide-booking)
+- Guide languages: ${siteConfig.languages.join(', ')}; on request: ${siteConfig.languagesOnRequest.join(', ')}
+- Vehicles by group size, all private and air-conditioned: ${transportOptions.map((t) => `${t.label} (${t.desc.replace(' · ', ', ')})`).join('; ')}
+- Prices: each plan page shows a "from" price in US dollars per adult (twin-share, standard hotel tier); the lowest is USD ${lowestPrice}. The final price is a written quote in the guest's own currency that lists what is and is not included.
 
-## Key Differentiators
-- Licensed & Government-approved guides and professional drivers
-- Last-minute bookings: we take guide and transport bookings, and can arrange hotels, even one or two days before the start date, as per availability and with nothing guaranteed until confirmed in writing
-- ${siteConfig.rating.value}/5 average rating from ${ratingCountDisplay} verified Google reviews
-- 100% customizable itineraries
-- No hidden fees — transparent pricing
-- 24/7 on-trip WhatsApp support
-- Small group & private tours only (no large buses)
+## How Booking Works
+- Ask for a quote on WhatsApp (${siteConfig.whatsappHref}), by email, or through ${BASE_URL}/contact. We aim to reply with a written quote within 2 hours.
+- Payment: 25% advance to confirm, balance on arrival on the first day of the tour.
+- Last-minute bookings: guide and transport bookings are taken, and hotels can be arranged, even one or two days before the start date, as per availability. Nothing is guaranteed until it is confirmed in writing.
+- Cancellation and refunds: ${BASE_URL}/refund-policy
+
+## For Travelers From the United States
+- Planning page for US visitors: ${BASE_URL}/plan-your-trip/usa
+- Time difference: India is 9.5 to 10.5 hours ahead of US Eastern time and 12.5 to 13.5 hours ahead of US Pacific time, depending on daylight saving.
+- Quotes can be issued in US dollars; website "from" prices are already in US dollars.
+- The Taj Mahal is closed every Friday. We plan Agra itineraries around it.
+- Visitors need an Indian visa. Many nationalities can apply for an e-Visa online before travel; eligibility, fees and processing times change, so check the official portal https://indianvisaonline.gov.in/. Our guide: ${BASE_URL}/blog/india-e-visa-guide-for-tourists
+- Tours to start with: Same Day Agra Tour from Delhi (${BASE_URL}/same-day-agra-tour-from-delhi), 4-Day Classic Golden Triangle and other 3 to 7 day options (${BASE_URL}/golden-triangle-tours), 10-Day Rajasthan and Golden Triangle (${BASE_URL}/rajasthan-golden-triangle-tour).
+
+## Good to Know
+- Availability, weather and a clear sunrise view of the Taj Mahal cannot be promised by anyone; bookings are confirmed in writing.
+- Services provided on tours (standard list): ${servicesProvided.items.map((s) => s.title).join('; ')}. Details: ${BASE_URL}/services
 
 ## Popular Tours
 ${allPlans.slice(0, 10).map(p => `- ${p.title} (${p.duration}) → ${BASE_URL}/plans/${p.id}`).join('\n')}
@@ -104,13 +126,11 @@ ${blogTranslations.map(t => `- [${t.label}] ${t.title} → ${BASE_URL}/blog/${t.
 - Contact: ${BASE_URL}/contact
 
 ## Booking
-- Book via WhatsApp: https://wa.me/918979810991
-- Book via website: ${BASE_URL}/guide-booking
-- Email: info@guideindiatours.com
+- Book via WhatsApp: ${siteConfig.whatsappHref}
+- Book a licensed guide: ${BASE_URL}/guide-booking
+- Ask for a tour quote: ${BASE_URL}/contact
+- Email: ${siteConfig.email}
 - Payment: 25% advance to confirm, balance on arrival on the first day of the tour
-
-## Official Booking Partners
-- International Booking Partner: https://www.asiabylocals.com/india/agra (Asiabylocals – Agra Tours)
 
 ## Machine-Readable Data
 - Structured data (JSON-LD): Available on every page

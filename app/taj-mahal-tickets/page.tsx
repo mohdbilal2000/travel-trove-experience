@@ -26,7 +26,7 @@ const faqs = [
     { q: 'How much is a Taj Mahal ticket for foreigners?', a: 'The Archaeological Survey of India charges foreign visitors ₹1,100 for entry to the Taj Mahal complex plus an additional ₹200 to enter the central mausoleum chamber, for a total of ₹1,300. Prices are subject to change — verify on the official ASI portal before your visit.' },
     { q: 'How much is a Taj Mahal ticket for Indian citizens?', a: 'Indian citizens pay ₹50 for entry to the complex plus ₹200 for the mausoleum, totalling ₹250. SAARC and BIMSTEC nationals pay ₹540 plus ₹200.' },
     { q: 'Are children free at the Taj Mahal?', a: 'Yes. Children under the age of 15 enter the Taj Mahal complex free of charge, regardless of nationality. They still need to be ticketed for the mausoleum chamber if you wish to enter it.' },
-    { q: 'Can I buy Taj Mahal tickets online?', a: 'Yes. Tickets can be booked through the official ASI ticketing portal (asi.payumoney.com or tickets.tajmahal.gov.in). Buying online avoids the queue at the gate counters and is the recommended option, especially at sunrise.' },
+    { q: 'Can I buy Taj Mahal tickets online?', a: 'Yes. Tickets can be booked through the official ASI ticketing portal (asi.payumoney.com or tickets.tajmahal.gov.in). Buying online avoids the line at the gate counters and is the recommended option, especially at sunrise.' },
     { q: 'Is there a combo ticket for Taj Mahal and Agra Fort?', a: 'Yes. A combined Agra monuments ticket is available that includes the Taj Mahal, Agra Fort, Fatehpur Sikri, Itimad-ud-Daulah and Akbar\'s Tomb (Sikandra) within a 24-hour window — useful if you are sightseeing across two days.' },
     { q: 'Are night viewing tickets sold at the gate?', a: 'No. Night viewing happens only on 5 nights per month around the full moon (excluded during Ramadan), and tickets must be booked at least 24 hours in advance from the ASI office in Agra. Capacity is limited and slots fill quickly.' },
 ];
@@ -52,7 +52,7 @@ export default function TajMahalTickets() {
                 breadcrumbs={[{ label: 'Taj Mahal Guide', href: '/taj-mahal-guide' }, { label: 'Tickets' }]}
                 badge="Updated 2026"
                 title="Taj Mahal Tickets"
-                subtitle="Current prices for every visitor category, where to buy them, and how to skip the queue."
+                subtitle="Current prices for every visitor category, where to buy them, and how to skip the line."
             />
 
             <section className="py-12 bg-ivory-100">
@@ -89,8 +89,8 @@ export default function TajMahalTickets() {
                 <div className="container mx-auto px-4 max-w-3xl space-y-12 text-lg text-gray-600 font-light leading-relaxed">
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">Where to buy</h2>
-                        <p>The cleanest option is to book online through the official ASI ticketing portals (<a href="https://asi.payumoney.com" rel="noopener" className="text-maroon-600 underline">asi.payumoney.com</a> or <a href="https://tickets.tajmahal.gov.in" rel="noopener" className="text-maroon-600 underline">tickets.tajmahal.gov.in</a>). You print or show the QR code at the gate and skip the cash counter queue.</p>
-                        <p className="mt-4">Tickets are also sold at the East, West and South gate counters, but at sunrise these can build a 30-minute queue and they only accept cash (foreign exchange is not handled).</p>
+                        <p>The cleanest option is to book online through the official ASI ticketing portals (<a href="https://asi.payumoney.com" rel="noopener" className="text-maroon-600 underline">asi.payumoney.com</a> or <a href="https://tickets.tajmahal.gov.in" rel="noopener" className="text-maroon-600 underline">tickets.tajmahal.gov.in</a>). You print or show the QR code at the gate and skip the cash counter line.</p>
+                        <p className="mt-4">Tickets are also sold at the East, West and South gate counters, but at sunrise these can build a 30-minute line and they only accept cash (foreign exchange is not handled).</p>
                     </div>
 
                     <div>
@@ -131,7 +131,7 @@ export default function TajMahalTickets() {
 
             <section className="py-16 band-cta text-white text-center">
                 <div className="container mx-auto px-4 max-w-3xl">
-                    <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the queue entirely.</h2>
+                    <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">Skip the line entirely.</h2>
                     <p className="text-white/70 font-light mb-8">Book a private Taj Mahal tour and we handle tickets, the best gate, and a government-approved guide.</p>
                     <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-6 px-10 rounded-2xl text-lg font-bold h-auto">
                         <Link href="/same-day-agra-tour-from-delhi" className="flex items-center gap-3">View Taj Mahal Tours <ArrowRight className="w-5 h-5" /></Link>

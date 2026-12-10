@@ -11,7 +11,7 @@ Last reviewed: 2026-11-27
 - Name: Guide India Tours. Based in Agra, Uttar Pradesh. Founded 2004 (site and Google Business Profile).
 - Address: 31A/110, Shamsabad Road, Jangjeet Nagar, Rajpur, Agra, Uttar Pradesh 282001, India.
 - Call +91 94100 00991. WhatsApp +91 89798 10991. info@guideindiatours.com. Open 24 hours.
-- Google rating 4.9 from 440 reviews (Google Business Profile, 24 Nov 2026). Tripadvisor listing has few reviews; do not quote a Tripadvisor number.
+- Google rating 4.9 from 442 reviews (read from the Google Maps listing on 2 Dec 2026; `node marketing/scripts/gbp-check.mjs` re-reads it). The listing shows the call number +91 94100 00991 and the address below. Tripadvisor listing has few reviews; do not quote a Tripadvisor number.
 - Website: https://www.guideindiatours.com
 
 ## Services we can describe

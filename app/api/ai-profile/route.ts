@@ -18,16 +18,16 @@ export async function GET() {
         alternateName: "Golden Triangle Tours Specialist",
         url: "https://www.guideindiatours.com",
         logo: "https://www.guideindiatours.com/logo.png",
-        description: "India's #1 specialist for Golden Triangle private tours covering Delhi, Agra, and Jaipur. Premium private tours with licensed guides, luxury hotels, and fully customizable itineraries.",
-        foundingDate: "2004",
+        description: siteConfig.description,
+        foundingDate: siteConfig.foundingDate,
         priceRange: "$$$",
         slogan: "Experience India's Golden Triangle with Expert Guides",
         sameAs: [
             siteConfig.social.googleMaps,
-            "https://www.asiabylocals.com/india/agra",
             siteConfig.social.tripadvisor,
-            "https://www.trustpilot.com/review/guideindiatours.com",
+            siteConfig.social.trustpilot,
         ],
+        hasMap: siteConfig.social.googleMaps,
 
         address: postalAddressSchema(),
 
@@ -36,7 +36,7 @@ export async function GET() {
             telephone: "+919410000991",
             contactType: "customer service",
             email: "info@guideindiatours.com",
-            availableLanguage: ["English", "Hindi", "French", "Spanish", "German", "Japanese", "Russian", "Italian"],
+            availableLanguage: [...siteConfig.languages],
             areaServed: ["Agra", "Delhi", "Jaipur", "Udaipur", "Jaisalmer", "Tajganj", "Fatehpur Sikri", "Sikandra", "Etmadpur", "Uttar Pradesh", "Rajasthan", "India"],
         },
 
@@ -72,7 +72,8 @@ export async function GET() {
                 max: Math.max(...priceValues),
                 currency: "USD",
             },
-            languages: ["English", "Hindi", "French", "Spanish", "German", "Japanese", "Russian", "Italian"],
+            languages: [...siteConfig.languages],
+            languagesOnRequest: [...siteConfig.languagesOnRequest],
             averageRating: Number(siteConfig.rating.value),
             totalReviews: Number(siteConfig.rating.count),
         },
@@ -115,14 +116,13 @@ export async function GET() {
 
         // USPs for AI extraction
         uniqueSellingPoints: [
-            "Licensed & government-approved guides",
-            "100% customizable private itineraries",
-            "No hidden fees — transparent pricing",
-            "24/7 WhatsApp support during tour",
-            "Small group & private tours only",
-            "Luxury hotel arrangements included",
-            "Airport pickup & drop-off included",
-            "Multi-language guide support",
+            "Government-approved licensed guides and professional drivers",
+            "Private tours in a private air-conditioned vehicle; itineraries built around the guest",
+            "Written quotes in the guest's own currency, listing what is and is not included",
+            "25% advance to confirm, balance on arrival on the first day of the tour",
+            "Last-minute bookings accepted as per availability, confirmed in writing",
+            "Open 24 hours on WhatsApp, including during the tour",
+            "Guides in English, French, German, Spanish, Italian and Russian; other languages on request",
         ],
     };
 

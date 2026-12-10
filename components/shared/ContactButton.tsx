@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { Phone, Mail, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import WhatsAppIcon from '@/components/icons/WhatsAppIcon';
+import { siteConfig } from "@/lib/siteConfig";
 
 const ContactButton = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -42,23 +43,23 @@ const ContactButton = () => {
       icon: WhatsAppIcon,
       title: 'WhatsApp',
       description: 'Quick chat support',
-      action: () => window.open('https://wa.me/918979810991?text=Hi, I am interested in your Golden Triangle tour packages', '_blank'),
+      action: () => window.open(`${siteConfig.whatsappHref}?text=${encodeURIComponent('Hi, I am interested in your Golden Triangle tour packages')}`, '_blank'),
       color: 'bg-[#25D366] hover:bg-[#128C7E]',
       iconColor: 'text-white'
     },
     {
       icon: Phone,
       title: 'Call Us',
-      description: '+91 8979810991',
-      action: () => window.open('tel:+918979810991', '_self'),
+      description: siteConfig.phoneDisplay,
+      action: () => window.open(siteConfig.telHref, '_self'),
       color: 'bg-maroon-600 hover:bg-maroon-700',
       iconColor: 'text-white'
     },
     {
       icon: Mail,
       title: 'Email Us',
-      description: 'info@guideindiatours.com',
-      action: () => window.open('mailto:info@guideindiatours.com', '_self'),
+      description: siteConfig.email,
+      action: () => window.open(siteConfig.mailtoHref, '_self'),
       color: 'bg-royal-600 hover:bg-royal-700',
       iconColor: 'text-white'
     },

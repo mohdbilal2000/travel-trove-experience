@@ -278,7 +278,7 @@ export const lastMinute: LandingConfig = {
     { lead: "Short notice:", text: "we take bookings even two days or one day before your start date, for a licensed guide and private transport." },
     { lead: "Hotels:", text: "we can arrange hotels as part of your quote, in the category you choose." },
     { lead: "Availability:", text: "everything is arranged as per availability, and nothing is guaranteed until we confirm it in writing. In our experience we usually have guides, vehicles and hotels available, which is why we can say yes at short notice." },
-    { lead: "How to start:", text: "message us on WhatsApp with your dates, number of travellers and hotel category. We check availability and send a written quote." },
+    { lead: "How to start:", text: "message us on WhatsApp with your dates, number of travelers and hotel category. We check availability and send a written quote." },
     { lead: "Not on Fridays:", text: "the Taj Mahal is closed every Friday, so we plan your Agra day around it." },
   ],
   optionsHeading: "Golden Triangle tours to ask about at short notice",
@@ -288,7 +288,7 @@ export const lastMinute: LandingConfig = {
     {
       heading: "How a last minute booking works",
       bullets: [
-        "Send your dates, number of travellers and preferred hotel category on WhatsApp.",
+        "Send your dates, number of travelers and preferred hotel category on WhatsApp.",
         "We check availability of a licensed guide, a vehicle with a professional driver and, if you want them, hotels for your dates.",
         "We send a written quote in your own currency, listing what is included and what is not.",
         "Once you confirm, we confirm your guide and driver and send you their details.",
@@ -329,9 +329,9 @@ export const lastMinute: LandingConfig = {
     { href: "/taj-mahal-sunrise-tour", label: "Taj Mahal sunrise tour" },
     { href: "/plan-your-trip", label: "Plan your trip from your country" },
     { href: "/blog/how-many-days-for-the-golden-triangle", label: "How many days for the Golden Triangle" },
-    { href: "/contact", label: "Send an enquiry" },
+    { href: "/contact", label: "Send an inquiry" },
   ],
-  whatsappText: "Hi Guide India Tours! I'd like to book a Golden Triangle tour at short notice. Dates: ... Travellers: ... Hotel category: ...",
+  whatsappText: "Hi Guide India Tours! I'd like to book a Golden Triangle tour at short notice. Dates: ... Travelers: ... Hotel category: ...",
 };
 
 export const photographyTour: LandingConfig = {
@@ -349,9 +349,9 @@ export const photographyTour: LandingConfig = {
     { lead: "Rules at the Taj Mahal:", text: "tripods, monopods, gimbals and drones are not allowed, and photography is banned only inside the central mausoleum chamber." },
     { lead: "Not on Fridays:", text: "the Taj Mahal is closed every Friday, so the Agra days are planned around it." },
   ],
-  optionsHeading: "Photography tours, and tours with a photography session",
-  optionsIntro: "The Photography Expedition comes first. The others are luxury packages that list a photography session. Prices are per adult and a starting price; we confirm the exact figure in a written quote.",
-  planIds: [21, 2004, 4006, 4018, 4017],
+  optionsHeading: "The photography tour and three related tours",
+  optionsIntro: "The Photography Expedition comes first, followed by three other private tours: sunrise at the Taj Mahal, the classic Golden Triangle, and the Golden Triangle with Ranthambore National Park. Prices are per adult and a starting price; we confirm the exact figure in a written quote.",
+  planIds: [21, 2000, 12, 4017],
   daysHeading: "Day by day: the 6-day photography expedition",
   days: [
     { title: "Day 1: Delhi photography", text: "Sunrise shoot at Jama Masjid, daytime at Humayun's Tomb and sunset at India Gate." },
@@ -386,10 +386,10 @@ export const photographyTour: LandingConfig = {
       ],
     },
     {
-      heading: "Other tours with a photography session",
+      heading: "Photography on our other tours",
       paragraphs: [
-        "Several of our luxury packages list a photography session, for example the Same Day Agra Luxury Tour, the Golden Triangle with Jodhpur luxury tour and the Golden Triangle with Ranthambore luxury tour, which includes wildlife photography. Our Golden Triangle with Ranthambore tour also lists nature photography among its highlights.",
-        "If you want something different, our customised tours are designed around your interests, and photography is one of them.",
+        "On our other tours, your guide helps you find good viewpoints and photo locations and is happy to take your photographs. Our Golden Triangle with Ranthambore tour lists nature photography among its highlights.",
+        "If you want something different, our customized tours are designed around your interests, and photography is one of them.",
       ],
     },
     {
@@ -405,7 +405,7 @@ export const photographyTour: LandingConfig = {
     { question: "Can I photograph inside the Taj Mahal?", answer: "Yes. Photography is allowed in the gardens, on the platform and around the mosque. The only place it is banned is inside the central mausoleum chamber." },
     { question: "Can I use a tripod at the Taj Mahal?", answer: "No. Tripods, monopods and gimbals are not permitted inside the complex for general visitors, and drones are prohibited. Commercial photography permits issued by the ASI need an advance application." },
     { question: "When is the best light at the Taj Mahal?", answer: "Sunrise is the prime window. The first 30 minutes of light turn the marble pink, then gold, then cool white." },
-    { question: "Can I add a photography session to a luxury tour or build a custom photography itinerary?", answer: "Several of our luxury packages list a photography session, and our customised tours are designed around your interests, including photography. Tell us what you would like and we send a written quote." },
+    { question: "Can you build a custom photography itinerary?", answer: "Yes. Our customized tours are designed around your interests, including photography. Tell us what you would like and we send a written quote." },
     { question: "Is the Taj Mahal open on Fridays?", answer: "No. The Taj Mahal is closed every Friday. We plan the Agra days around it." },
   ],
   related: [

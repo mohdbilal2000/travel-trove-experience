@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 const faqs = [
     { question: 'How much does a private tour guide cost in Jaipur?', answer: 'A government-licensed private tour guide in Jaipur is included in our tour packages, which start from $59 per person for a full day. Standalone guide-only services can be arranged — message us on WhatsApp at +91 89798 10991 for a custom quote.' },
     { question: 'Are your Jaipur tour guides government-licensed?', answer: 'Yes. Every guide is approved and licensed by India’s Ministry of Tourism, ensuring accurate history of Amber Fort, the City Palace and the Pink City, and a safe, professional experience.' },
-    { question: 'What does a Jaipur guide show you?', answer: 'A full-day private tour covers Amber Fort, the City Palace, Hawa Mahal (Palace of Winds), Jantar Mantar observatory, and optional stops like Nahargarh Fort, Jal Mahal and the bazaars for textiles and jewellery.' },
+    { question: 'What does a Jaipur guide show you?', answer: 'A full-day private tour covers Amber Fort, the City Palace, Hawa Mahal (Palace of Winds), Jantar Mantar observatory, and optional stops like Nahargarh Fort, Jal Mahal and the bazaars for textiles and jewelry.' },
     { question: 'What languages do your Jaipur guides speak?', answer: 'English and Hindi as standard, with French, German, Italian and Spanish guides available on request, and Japanese or Mandarin arranged by prior arrangement.' },
 ];
 

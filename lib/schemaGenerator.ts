@@ -433,31 +433,39 @@ export const generateConnectedGraphSchema = () => {
           "caption": "Guide India Tours Logo"
         },
         "image": "https://www.guideindiatours.com/images/og-default.jpg",
-        "description": "India's #1 specialist for Golden Triangle private tours covering Delhi, Agra, and Jaipur. Government-approved licensed guides, luxury hotels, and 24/7 support.",
-        "foundingDate": "2004",
+        "description": siteConfig.description,
+        "foundingDate": siteConfig.foundingDate,
         "priceRange": "$$$",
-        "numberOfEmployees": {
-          "@type": "QuantitativeValue",
-          "minValue": 10,
-          "maxValue": 25
-        },
+        // Profiles of this same business only (never a marketplace category page).
         "sameAs": [
           siteConfig.social.googleMaps,
-          "https://www.asiabylocals.com/india/agra",
           siteConfig.social.tripadvisor,
-          "https://www.trustpilot.com/review/guideindiatours.com"
+          siteConfig.social.trustpilot
         ],
         "slogan": "Experience India's Golden Triangle with Expert Guides",
         "currenciesAccepted": "USD, EUR, GBP, INR",
         "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI",
         "address": postalAddressSchema(),
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+918979810991",
-          "contactType": "customer service",
-          "email": "info@guideindiatours.com",
-          "availableLanguage": ["English", "Hindi", "French", "Spanish", "German", "Japanese", "Russian", "Italian"]
-        },
+        "telephone": siteConfig.phoneE164,
+        "email": siteConfig.email,
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": siteConfig.phoneE164,
+            "contactType": "customer service",
+            "email": siteConfig.email,
+            "areaServed": ["US", "CA", "MX", "GB", "DE", "FR", "ES", "IT", "AU", "IN"],
+            "availableLanguage": [...siteConfig.languages]
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": siteConfig.whatsappE164,
+            "contactType": "reservations",
+            "url": siteConfig.whatsappHref,
+            "availableLanguage": ["English"]
+          }
+        ],
+        "knowsLanguage": [...siteConfig.languages],
         "hasMap": siteConfig.social.googleMaps,
         "geo": {
           "@type": "GeoCoordinates",

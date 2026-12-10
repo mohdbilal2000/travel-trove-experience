@@ -320,7 +320,6 @@ export const agraPlans: TravelPlan[] = [
       "VIP access to Taj Mahal",
       "Private guide & luxury vehicle",
       "Fine dining at heritage restaurant",
-      "Exclusive photography session",
       "Spa treatment included",
       "Personalized shopping assistance"
     ],
@@ -329,7 +328,6 @@ export const agraPlans: TravelPlan[] = [
       "Expert historian guide",
       "VIP monument access",
       "Fine dining lunch & dinner",
-      "Professional photography session",
       "Spa treatment (1 hour)",
       "Personal shopping assistant",
       "All entrance fees"
@@ -341,7 +339,7 @@ export const agraPlans: TravelPlan[] = [
       {
         day: 1,
         title: "Luxury Agra Experience",
-        description: "Early morning VIP access to Taj Mahal with private historian guide. Luxury breakfast at heritage haveli. Visit Agra Fort with skip-the-line access. Fine dining lunch at exclusive restaurant. Professional photography session at Taj Mahal. Afternoon spa treatment. Evening fine dining dinner at luxury hotel before return to Delhi.",
+        description: "Early morning VIP access to Taj Mahal with private historian guide. Luxury breakfast at heritage haveli. Visit Agra Fort with skip-the-line access. Fine dining lunch at exclusive restaurant. Afternoon spa treatment. Evening fine dining dinner at luxury hotel before return to Delhi.",
         accommodation: "Not included (same day tour)",
         meals: "Luxury breakfast, Fine dining lunch & dinner"
       }
@@ -423,7 +421,7 @@ export const agraPlans: TravelPlan[] = [
       {
         day: 1,
         title: "Royal Arrival & Taj Mahal",
-        description: "VIP arrival with royal welcome. Transfer to palace hotel in luxury vehicle. After check-in, exclusive private Taj Mahal experience with photography expert. Fine dining lunch at heritage haveli. Comprehensive Agra Fort tour. Evening private cultural performance with gourmet dinner.",
+        description: "VIP arrival with royal welcome. Transfer to palace hotel in luxury vehicle. After check-in, Taj Mahal visit with your private guide. Fine dining lunch at heritage haveli. Comprehensive Agra Fort tour. Evening private cultural performance with gourmet dinner.",
         accommodation: "5-star palace hotel in Agra",
         meals: "Lunch, Dinner"
       },

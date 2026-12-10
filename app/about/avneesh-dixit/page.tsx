@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'Avneesh Dixit | Government-Approved Tour Guide',
         description:
-            'Licensed lead guide at Guide India Tours, specialising in the Golden Triangle and Mughal heritage. Multilingual, government-approved, and trusted by travelers worldwide.',
+            'Licensed lead guide at Guide India Tours, specializing in the Golden Triangle and Mughal heritage. Multilingual, government-approved, and trusted by travelers worldwide.',
         url: 'https://www.guideindiatours.com/about/avneesh-dixit',
         siteName: 'Guide India Tours',
         type: 'profile',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Avneesh Dixit | Government-Approved Tour Guide',
-        description: 'Licensed, multilingual lead guide at Guide India Tours specialising in the Golden Triangle and Mughal heritage.',
+        description: 'Licensed, multilingual lead guide at Guide India Tours specializing in the Golden Triangle and Mughal heritage.',
     },
 };
 

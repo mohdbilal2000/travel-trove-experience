@@ -59,7 +59,7 @@ const articleSchema = {
 const faqs = [
     { q: 'Is the Taj Mahal closed on Fridays?', a: 'Yes. The Taj Mahal is closed to tourists every Friday so the on-site Taj Mahal Mosque can be used for Friday prayers. Plan your visit for any other day of the week.' },
     { q: 'How long do you need at the Taj Mahal?', a: 'Allow 2 to 3 hours for a comfortable visit: roughly 1 hour at the main mausoleum and platform, 30–45 minutes in the gardens, and time at the mosque and Mehmaan Khana on either side.' },
-    { q: 'What is the best time of day to visit?', a: 'Sunrise offers the softest light, smallest crowds, and the iconic pink-to-gold colour change on the white marble. The half hour before and after sunrise is the photographic prime time.' },
+    { q: 'What is the best time of day to visit?', a: 'Sunrise offers the softest light, smallest crowds, and the iconic pink-to-gold color change on the white marble. The half hour before and after sunrise is the photographic prime time.' },
     { q: 'Can you go inside the Taj Mahal mausoleum?', a: 'Yes. Visitors can enter the central mausoleum chamber with an additional mausoleum-entry ticket. Photography is not permitted inside the mausoleum itself.' },
     { q: 'Is the Taj Mahal a UNESCO World Heritage Site?', a: 'Yes. The Taj Mahal was inscribed on the UNESCO World Heritage list in 1983 and is protected and managed by the Archaeological Survey of India (ASI).' },
 ];
@@ -112,14 +112,14 @@ export default function TajMahalGuide() {
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">What the Taj Mahal actually is</h2>
                         <p>
-                            The Taj Mahal is an ivory-white marble mausoleum on the south bank of the Yamuna river in Agra. It was commissioned by the Mughal emperor Shah Jahan in 1632 to house the tomb of his favourite wife, Mumtaz Mahal, and took roughly 20,000 craftsmen more than two decades to complete. It is a UNESCO World Heritage Site and one of the seven wonders of the modern world.
+                            The Taj Mahal is an ivory-white marble mausoleum on the south bank of the Yamuna river in Agra. It was commissioned by the Mughal emperor Shah Jahan in 1632 to house the tomb of his favorite wife, Mumtaz Mahal, and took roughly 20,000 craftsmen more than two decades to complete. It is a UNESCO World Heritage Site and one of the seven wonders of the modern world.
                         </p>
                     </div>
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">When to go</h2>
                         <p>
-                            The high season is October to March, when the weather is cool and clear. Visit at sunrise for the softest light, smallest crowds and the famous pink-to-gold colour shift on the marble. Avoid Fridays &mdash; the monument is closed for prayers &mdash; and the harshest summer months of May and June.
+                            The high season is October to March, when the weather is cool and clear. Visit at sunrise for the softest light, smallest crowds and the famous pink-to-gold color shift on the marble. Avoid Fridays &mdash; the monument is closed for prayers &mdash; and the harshest summer months of May and June.
                         </p>
                         <p className="mt-4">See the full <Link href="/taj-mahal-best-time-to-visit" className="text-maroon-600 font-medium underline">month-by-month best time to visit</Link> breakdown.</p>
                     </div>
@@ -199,7 +199,7 @@ export default function TajMahalGuide() {
                         Visit the Taj Mahal with a <span className="text-gold-500">licensed local guide.</span>
                     </h2>
                     <p className="text-white/70 font-light text-lg mb-12">
-                        Private Taj Mahal tours by government-approved guides &mdash; no markup, no group buses, fully customisable.
+                        Private Taj Mahal tours by government-approved guides &mdash; no markup, no group buses, fully customizable.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
                         <Button asChild className="bg-gold-500 hover:bg-white text-gray-900 py-7 px-10 rounded-2xl text-lg font-bold h-auto">
