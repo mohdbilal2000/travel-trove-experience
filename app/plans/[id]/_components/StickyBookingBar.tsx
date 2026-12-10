@@ -1,6 +1,5 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone } from "lucide-react";
 import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
@@ -11,23 +10,17 @@ interface StickyBookingBarProps {
 }
 
 export default function StickyBookingBar({ planTitle }: StickyBookingBarProps) {
-    const [isVisible, setIsVisible] = useState(false);
-
-    useEffect(() => {
-        const handleScroll = () => {
-            // Show after scrolling past 600px (roughly past the hero)
-            setIsVisible(window.scrollY > 600);
-        };
-
-        window.addEventListener("scroll", handleScroll, { passive: true });
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
+    // Shown from the first screen: on a phone this bar is the only fixed WhatsApp and call control on a plan page.
+    const isVisible = true;
 
     const whatsappMessage = encodeURIComponent(
         `Hi, I'm interested in booking the "${planTitle}" tour. Could you share more details?`
     );
 
     return (
+        <>
+        {/* Keeps the end of the page clear of the fixed bar on phones */}
+        <div className="h-24 md:hidden" aria-hidden="true" />
         <AnimatePresence>
             {isVisible && (
                 <motion.div
@@ -58,12 +51,13 @@ export default function StickyBookingBar({ planTitle }: StickyBookingBarProps) {
                                 className="flex items-center gap-2 min-h-[48px] bg-[#25D366] hover:bg-[#128C7E] active:scale-95 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-lg transition-all duration-200"
                             >
                                 <WhatsAppIcon className="w-4 h-4" />
-                                Book Now
+                                WhatsApp
                             </a>
                         </div>
                     </div>
                 </motion.div>
             )}
         </AnimatePresence>
+        </>
     );
 }
