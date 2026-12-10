@@ -9,6 +9,7 @@ import { reviews } from "@/data/reviews";
 import { blogPosts, estimateReadTime } from "@/data/blogPosts";
 import { allPlans } from "@/data/travelPlans";
 import { siteConfig, addressOneLine, ratingCountDisplay } from "@/lib/siteConfig";
+import { centralKm, driveTimeShort, jaipurKm, toMiles } from "@/data/delhiAgraRoute";
 
 const GOOGLE_REVIEWS_URL = siteConfig.social.googleMaps;
 
@@ -60,8 +61,8 @@ export function TrustStats() {
 /* ------------------------------------------------------------------ */
 
 const routeLegs = [
-    { leg: "Delhi → Agra", distance: "~143 miles", time: "3–4 hours", route: "Yamuna Expressway", highlights: "Taj Mahal, Agra Fort, Itmad-ud-Daulah" },
-    { leg: "Agra → Jaipur", distance: "~149 miles", time: "4–5 hours", route: "Via Fatehpur Sikri", highlights: "Fatehpur Sikri, Amber Fort, City Palace" },
+    { leg: "Delhi → Agra", distance: `~${toMiles(centralKm)} miles`, time: driveTimeShort, route: "Yamuna Expressway", highlights: "Taj Mahal, Agra Fort, Itmad-ud-Daulah" },
+    { leg: "Agra → Jaipur", distance: `~${toMiles(jaipurKm)} miles`, time: "4–5 hours", route: "Via Fatehpur Sikri", highlights: "Fatehpur Sikri, Amber Fort, City Palace" },
     { leg: "Jaipur → Delhi", distance: "~174 miles", time: "5–6 hours", route: "NH48", highlights: "Hawa Mahal, Jantar Mantar, drive back to Delhi" },
 ];
 

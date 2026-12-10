@@ -173,6 +173,9 @@ export default function TajMahalGuide() {
                             </Link>
                         ))}
                     </div>
+                    <p className="mt-10 text-center text-gray-600">
+                        Buying the ticket yourself? <Link href="/taj-mahal-online-ticket-booking" className="text-maroon-600 font-medium underline">How to book the official e-ticket online, screen by screen</Link>.
+                    </p>
                 </div>
             </section>
 

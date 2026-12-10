@@ -103,11 +103,17 @@ ${allPlans.slice(0, 10).map(p => `- ${p.title} (${p.duration}) → ${BASE_URL}/p
 ## Taj Mahal Visitor Information
 - Complete guide: ${BASE_URL}/taj-mahal-guide
 - Tickets & prices: ${BASE_URL}/taj-mahal-tickets
+- Booking the official e-ticket online (ASI portal, screen by screen, slots, ID, refund rules): ${BASE_URL}/taj-mahal-online-ticket-booking
 - Opening hours (closed Fridays): ${BASE_URL}/taj-mahal-opening-hours
 - Sunrise guide: ${BASE_URL}/taj-mahal-sunrise-guide
 - Best time to visit: ${BASE_URL}/taj-mahal-best-time-to-visit
 - Dress code: ${BASE_URL}/taj-mahal-dress-code
 - Photography guide: ${BASE_URL}/taj-mahal-photography-guide
+
+## Getting to Agra
+- Delhi to Agra by road (distance measured from five Delhi starting points, Yamuna Expressway length, toll plazas, speed limits, drive time): ${BASE_URL}/delhi-to-agra-by-road
+- Delhi to Agra: same day or overnight, car, train, bus or flight: ${BASE_URL}/delhi-to-agra-tour
+- Jaipur to Agra by road: ${BASE_URL}/jaipur-to-agra-tour
 
 ## Frequently Asked Questions (updated ${FAQ_LAST_UPDATED})
 Full FAQ hub: ${BASE_URL}/faq

@@ -12,6 +12,7 @@
 import { servicesProvided } from "@/data/servicesProvided";
 import { guideLanguagesAnd, onRequestLanguagesAnd } from "@/lib/guideLanguages";
 import { planById, planDays, planUsd } from "@/lib/planLookup";
+import { airportKm, centralKm, driveTime, fatehpurSikriKm, roundTripDriveTime } from "@/data/delhiAgraRoute";
 
 export type LandingFaq = { question: string; answer: string };
 export type LandingSection = {
@@ -51,12 +52,12 @@ export const sameDayAgra: LandingConfig = {
   slug: "same-day-agra-tour-from-delhi",
   metaTitle: `Same Day Agra Tour from Delhi by Private Car, From ${planUsd(2001)} | Guide India Tours`,
   metaDescription:
-    "Private same-day Taj Mahal tour from Delhi with an English-speaking guide, air-conditioned car and all monument entrance fees. Delhi to Agra is about 230 km, 3.5 to 4 hours each way.",
+    `Private same-day Taj Mahal tour from Delhi: English-speaking guide, air-conditioned car, all monument entrance fees. About ${centralKm} km, ${driveTime} each way.`,
   badge: "Updated 2026",
   h1: "Same Day Agra Tour from Delhi",
   subtitle: "A private car, an English-speaking guide and the monument entrance fees: Delhi to the Taj Mahal and back in one day.",
   quick: [
-    { lead: "Distance:", text: "Agra is about 230 km from Delhi, 3.5 to 4 hours each way by private car on the Yamuna Expressway." },
+    { lead: "Distance:", text: `Agra is about ${centralKm} km from central Delhi and about ${airportKm} km from Delhi airport by the Yamuna Expressway, ${driveTime} each way by private car.` },
     { lead: "What you see:", text: "Taj Mahal, Agra Fort, Fatehpur Sikri and Itimad-ud-Daulah (the Baby Taj), with lunch in Agra." },
     { lead: "Included on the standard tour:", text: "round-trip transport from Delhi in a private air-conditioned vehicle, an English-speaking guide, all monument entrance fees, breakfast, lunch and bottled water." },
     { lead: "Sunrise version:", text: "a midnight pickup from anywhere in Delhi NCR so you reach the Taj Mahal at sunrise." },
@@ -83,7 +84,7 @@ export const sameDayAgra: LandingConfig = {
     {
       heading: "Is a same-day trip right for you?",
       paragraphs: [
-        "It is a long day: roughly 230 km each way, about 3.5 to 4 hours of driving in each direction. It works well if you have one day in Delhi and want the Taj Mahal without changing hotels.",
+        `It is a long day: about ${centralKm} km each way from central Delhi, and ${driveTime} of driving in each direction. It works well if you have one day in Delhi and want the Taj Mahal without changing hotels.`,
         "If you would rather not do the round trip in a day, an overnight in Agra lets you see the Taj Mahal at sunrise and sunset, and our Golden Triangle tours combine Delhi, Agra and Jaipur.",
       ],
     },
@@ -101,8 +102,8 @@ export const sameDayAgra: LandingConfig = {
     },
   ],
   faqs: [
-    { question: "How far is Agra from Delhi and how long does the drive take?", answer: "Agra is roughly 230 km south of Delhi. By private car on the Yamuna Expressway the journey takes 3.5 to 4 hours each way, so a same-day trip involves about 7 to 8 hours on the road in total." },
-    { question: "What time does the tour start?", answer: "The standard tour typically starts at 6:00 AM from Delhi, reaching Agra around 9:00 AM. The sunrise version starts in the middle of the night so you reach the Taj Mahal for sunrise, and your exact pickup time is confirmed when you book." },
+    { question: "How far is Agra from Delhi and how long does the drive take?", answer: `Agra is about ${centralKm} km from central Delhi by the Yamuna Expressway, and about ${airportKm} km from Delhi airport. By private car we plan on ${driveTime} each way, so a same-day trip involves about ${roundTripDriveTime} on the road in total.` },
+    { question: "What time does the tour start?", answer: "The standard tour typically starts at 6:00 AM from Delhi and reaches Agra mid-morning. The sunrise version starts in the middle of the night so you reach the Taj Mahal for sunrise, and your exact pickup time is confirmed when you book." },
     { question: "Can I be picked up from anywhere in Delhi?", answer: "For the sunrise tour we pick up from anywhere in Delhi NCR, including hotels, airports, railway stations and residential addresses. Tell us your pickup point when you book." },
     { question: "Is the Taj Mahal open on Fridays?", answer: "No. The Taj Mahal is closed every Friday for prayers. Other monuments in Agra remain open and we can adjust the itinerary accordingly." },
     { question: "What is included in the standard same-day tour price?", answer: "Round-trip transportation from Delhi in a private air-conditioned vehicle, an English-speaking guide, all monument entrance fees, breakfast and lunch, and bottled water." },
@@ -115,7 +116,8 @@ export const sameDayAgra: LandingConfig = {
     { href: "/taj-mahal-sunrise-tour", label: "Taj Mahal sunrise tour" },
     { href: "/taj-mahal-opening-hours", label: "Taj Mahal opening hours" },
     { href: "/taj-mahal-tickets", label: "Taj Mahal ticket prices" },
-    { href: "/blog/delhi-to-agra-distance-and-travel-time", label: "Delhi to Agra: distance and travel time" },
+    { href: "/delhi-to-agra-by-road", label: "Delhi to Agra by road: distance from your part of Delhi" },
+    { href: "/blog/delhi-to-agra-distance-and-travel-time", label: "Delhi to Agra: car, train, bus or flight" },
     { href: "/agra-tours", label: "All Agra tours" },
   ],
   whatsappText: "Hi Guide India Tours! I'd like a quote for a same-day Agra tour from Delhi.",
@@ -232,8 +234,8 @@ export const rajasthan10: LandingConfig = {
       table: {
         head: ["Leg", "Distance", "Time"],
         rows: [
-          ["Delhi to Agra", "about 230 km", "3.5 to 4 hours"],
-          ["Agra to Fatehpur Sikri", "about 40 km", "about 1 hour"],
+          ["Delhi to Agra", `about ${centralKm} km`, driveTime],
+          ["Agra to Fatehpur Sikri", `about ${fatehpurSikriKm} km`, "about 1 hour"],
           ["Fatehpur Sikri to Jaipur", "200 to 220 km", "4 to 5 hours"],
           ["Jaipur to Jodhpur", "330 to 340 km", "5 to 6 hours"],
           ["Jodhpur to Ranakpur", "160 to 170 km", "3 to 4 hours"],

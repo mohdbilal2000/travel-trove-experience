@@ -51,6 +51,8 @@ address: `npm run start` in one terminal, then `npm run qa:site -- http://localh
 - Prices, plans and itineraries: `data/plans/*.ts`, `data/guidePricing.ts`, `data/tourCost.ts`. Pages read
   prices from these files; do not type a price into a page.
 - Company details (name, address, phone, rating): `lib/siteConfig.ts`.
+- Delhi to Agra distances, the Yamuna Expressway facts and the drive time: `data/delhiAgraRoute.ts`. Each
+  figure is marked official, measured or ours; pages and posts read it from there.
 - Blog posts: one Markdown file per post in `content/blog/`. `scripts/build-blog.mjs` turns them into
   `data/generatedBlogPosts.ts` (it runs before every build).
 - Marketing rules, the fact base and the draft-only agents: `marketing/` (start with `marketing/README.md`).

@@ -33,18 +33,32 @@ Last reviewed: 2026-11-27
 
 - Closed every Friday for general viewing; open the other six days, public holidays included. Official rule (tajmahal.gov.in, read 10 Dec 2026): opens 30 minutes before sunrise, closes 30 minutes before sunset; gate ticket counters from one hour before sunrise to 45 minutes before sunset. Worked out from sunrise and sunset in Agra (`lib/tajHours.ts`, checked against US Naval Observatory tables), the gates open between about 4:55 AM in June and about 6:40 AM in January, and close between about 4:55 PM in late November and December and about 6:45 PM in June and July. Always say 'about'; never give a fixed clock time without a date.
 - Tickets are sold at the East and West gates; the South Gate is exit only. Buying online takes 50 rupees off a foreign visitor ticket. Official booking sites named by tajmahal.gov.in: asi.payumoney.com and asiagracircle.in.
+- Online booking, as observed on 10 Dec 2026 (nothing typed, nothing paid; source page `/taj-mahal-online-ticket-booking`): asi.payumoney.com forwards to eticket.webfront.in/asi; asiagracircle.in only links to it; asi.payumoney.com/quick is a dead address and the Quick Booking form is asi.payumoney.com/quick/taj. Slots "forenoon" (valid till 12:00 PM) and "afternoon" (valid till 04:40 PM). The portal refused visit dates more than 7 days ahead. Online prices in the portal's data: 1,050 foreign, 535 SAARC/BIMSTEC, 45 Indian, plus 200 for the mausoleum. Portal terms: "Entry Fee is not refundable", "E-ticket cancellations are not permitted", original photo identity proof at entry. ASI refund policy (asi.nic.in): a failed payment is refunded automatically, started within 3 to 7 working days; support is eticketing.asi@gmail.com. Not stated by any official page, so never state it: print versus phone, a time limit in hours inside, whether a child needs a free ticket, payment methods or foreign cards.
 - Other Agra monuments stay open on Fridays. Foreign visitor fees (official table): Agra Fort 650 (600 on Fridays or after visiting the Taj), Fatehpur Sikri 610 (600), Itimad-ud-Daulah 310 (300), Akbar's Tomb Sikandra 310 (300), Mehtab Bagh 300.
 - Night viewing (official page): five nights a month around the full moon, 8:00 PM to 11:59 PM, batches of up to 50 people for 30 minutes, not on Fridays or during Ramzan. Do not quote night ticket prices.
 - Foreign visitor ticket: 1,100 rupees plus 200 rupees for the main mausoleum chamber. Children under 15 enter free of charge.
 - Photography allowed in the gardens, platform and mosque area; banned only inside the central mausoleum chamber. Tripods, monopods, gimbals and drones are not allowed.
 - Source pages: `/taj-mahal-opening-hours`, `/taj-mahal-tickets`, `/taj-mahal-photography-guide`, `/taj-mahal-dress-code`.
 
+## Delhi to Agra by road (source: `data/delhiAgraRoute.ts`, checked 10 Dec 2026)
+
+Every page reads these from the data file. Say which kind of figure you are quoting.
+
+- Measured (OSRM routing on OpenStreetMap data, to the Taj Mahal, by the Yamuna Expressway through Pari Chowk): Connaught Place 215 km, New Delhi Railway Station 215 km, India Gate 214 km, Hazrat Nizamuddin station 210 km, Delhi airport Terminal 3 230 km. By the old highway through Mathura: 200 to 215 km. Say "about 215 km from central Delhi" and "about 230 km from Delhi airport". Do not write "230 km from Delhi" or "145 miles".
+- Official: tajmahal.gov.in lists "Delhi - 204 km", Jaipur 232 km, Mathura 56 km. The expressway authority: Yamuna Expressway is 165.5 km, Pari Chowk (Greater Noida) to Kuberpur (Agra side), six lanes, opened 9 August 2012, limit 100 km/h for light vehicles and 60 km/h for heavy vehicles, toll plazas at Jewar, Mathura and Agra. The Agra district administration (page dated 2019): the drive is "about 4-5 hours depending on traffic and time of the day"; bus terminals Idgah (8 km from the Taj) and ISBT (12 km); the airport is "a seasonal commercial airport".
+- Ours (a planning figure, say so): 3.5 to 4 hours by private car, 7 to 8 hours on the road for a same-day return.
+- Also measured the same way: Taj Mahal to Fatehpur Sikri 43 km (say "about 40 km"), to Jaipur 240 km, Agra Cantt station to the Taj Mahal 7 km.
+- Train: only the April 2016 launch timetable of the Gatimaan Express is confirmed (Hazrat Nizamuddin 08:10, Agra Cantt 09:50; return 17:50, arriving 19:30; six days a week, not Fridays; "India's first semi high-speed train", 160 km/h). Today's timetable was not reachable, so always add "check IRCTC or call 139".
+- Never state: toll amounts as current or as a total, a winter speed limit, rest-stop spacing, bus timings or fares, flight schedules, other train names or times, "fastest train", or that there is a Delhi to Agra metro (there is none).
+- Source pages: `/delhi-to-agra-by-road`, `/delhi-to-agra-tour`, `/blog/delhi-to-agra-distance-and-travel-time`.
+
 ## Pages that exist (link to these)
 
 `/same-day-agra-tour-from-delhi`, `/taj-mahal-sunrise-tour`, `/rajasthan-golden-triangle-tour`,
 `/last-minute-golden-triangle-tour`, `/golden-triangle-photography-tour`, `/golden-triangle-tours`,
 `/agra-tours`, `/delhi-tours`, `/jaipur-tours`, `/plan-your-trip` and `/plan-your-trip/<country>`,
-`/guide-booking`, `/contact`, `/reviews`, `/about/avneesh-dixit`, `/about/bilal`, `/blog/...`.
+`/guide-booking`, `/contact`, `/reviews`, `/about/avneesh-dixit`, `/about/bilal`, `/blog/...`,
+`/delhi-to-agra-by-road`, `/delhi-to-agra-tour`, `/jaipur-to-agra-tour`, `/taj-mahal-online-ticket-booking`.
 
 ## Never claim
 

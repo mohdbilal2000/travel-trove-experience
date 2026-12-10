@@ -75,7 +75,8 @@ the third before it writes anything.
 `guard.mjs` fails a draft that lacks front matter, promises a guarantee, claims a ranking, offers a
 photographer for hire, uses a review count that differs from `lib/siteConfig.ts`, uses a price that
 appears nowhere in the site data, repeats the old address or founding year, says the Taj Mahal is open on
-Friday, or posts a community draft without a `Disclosure:` line. It checks that a price exists in the data,
+Friday, gives the old "230 km" or "145 miles" for Delhi to Agra or calls a train the fastest, or posts a
+community draft without a `Disclosure:` line. It checks that a price exists in the data,
 not that it belongs to the plan named, so the fact-checker agent must still read every draft. It is a seatbelt, not a reviewer.
 
 ## Cost and safety

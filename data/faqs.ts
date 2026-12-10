@@ -1,3 +1,5 @@
+import { airportKm, centralKm, driveTime, toMiles } from "@/data/delhiAgraRoute";
+
 export interface FaqEntry {
     id: string;
     question: string;
@@ -14,7 +16,7 @@ export interface FaqCategory {
     entries: FaqEntry[];
 }
 
-export const FAQ_LAST_UPDATED = "2026-09-11";
+export const FAQ_LAST_UPDATED = "2026-12-10";
 
 // Fact-based FAQs only. Prices, hours and refund windows either quote figures
 // already published on dedicated pages or point to them — nothing invented.
@@ -27,7 +29,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "delhi-to-agra-distance",
                 question: "How far is Agra from Delhi, and how long does it take?",
-                answer: "Agra is about 230 km (145 miles) south of Delhi. By private car on the Yamuna Expressway the drive takes 3.5–4 hours door to door; by train the Gatimaan Express covers Hazrat Nizamuddin to Agra Cantt in about 1 hour 40 minutes (08:10 to 09:50). Flying is not practical for this route.",
+                answer: `Agra is about ${centralKm} km (${toMiles(centralKm)} miles) from central Delhi by the Yamuna Expressway, and about ${airportKm} km from Delhi airport. By private car we plan on ${driveTime} door to door. By train, the Gatimaan Express was timetabled at 1 hour 40 minutes (08:10 to 09:50) from Hazrat Nizamuddin to Agra Cantt when it launched in 2016; check today's times on IRCTC.`,
                 guide: { href: "/blog/delhi-to-agra-distance-and-travel-time", label: "Delhi to Agra: distance, drive time and train options" },
             },
             {
@@ -35,6 +37,12 @@ export const faqCategories: FaqCategory[] = [
                 question: "How many days do you need for the Golden Triangle?",
                 answer: "Four days is the realistic minimum to see Delhi, Agra and Jaipur without rushing; five to seven days lets you add a Taj Mahal sunrise, Fatehpur Sikri and a slower pace. If you only have one day, a same-day Agra tour from Delhi is possible, but the full triangle in under four days means skipping sights.",
                 guide: { href: "/blog/how-many-days-for-the-golden-triangle", label: "How many days for the Golden Triangle (with sample itineraries)" },
+            },
+            {
+                id: "how-many-days-agra",
+                question: "How many days do you need in Agra?",
+                answer: "One day covers the Taj Mahal and Agra Fort, and our same-day tours from Delhi also list Fatehpur Sikri and Itimad-ud-Daulah. One night in Agra lets you see the Taj Mahal at sunrise without a night drive from Delhi. Two nights leave room for Fatehpur Sikri, the craft markets and the marble inlay workshops at an easier pace. The Taj Mahal is closed every Friday, so count your days around that.",
+                guide: { href: "/agra-tours", label: "Agra tours: one day, one night or two" },
             },
             {
                 id: "is-it-safe",
