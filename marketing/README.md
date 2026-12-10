@@ -9,12 +9,14 @@ what is automated, what is not, and why.
 ```
  marketing/facts.md, POLICY.md, config.json, blog-backlog.md   the rules and the idea list
               |
-   Claude Code scheduled tasks (run on the owner's Claude account, Tue and Fri 07:17 New York)
-              |  follow marketing/runbook-blog.md
+   Claude Code scheduled task "Guide India Tours blog desk" (owner's Claude account, Tue and Fri 07:17 New York)
+              |  wakes the owner's working session on this repository (the "blog desk")
+              |  desk follows marketing/runbook-blog-desk.md; a clean helper writes by marketing/runbook-blog.md
               v
    content/blog/<slug>.md  --scripts/build-blog.mjs-->  data/generatedBlogPosts.ts  --> site
               |
-   gates: marketing/scripts/guard.mjs --blog (sources, words, links, image, caps, claims)
+   gates: quote-check.mjs (every quotation is in a saved source), the fact-checker agent,
+          marketing/scripts/guard.mjs --blog (sources, words, links, image, caps, claims)
               |  all pass + CI green
               v
    pull request merged to main  -->  Vercel deploys  -->  indexnow.yml pings Bing and others
@@ -27,7 +29,20 @@ Nothing here needs an Anthropic API key or any paid service.
 
 ## Set up
 
-Nothing to configure for the blog: the scheduled task is already created on the owner's account.
+Nothing to configure for the blog: the scheduled task "Guide India Tours blog desk" is already created
+on the owner's account. It wakes the owner's working Claude Code session on this repository, and that
+session publishes the post (`marketing/runbook-blog-desk.md`). Each run reports in that conversation, so
+keep the conversation: if it is deleted or archived, the blog stops until the task is pointed at another
+session.
+
+Why it runs there: a scheduled task that starts a brand-new session each time gives that session no
+repository unless one was picked for the task in the Claude app. Without one the session can write a post
+but cannot push it, which is what happened on the first test run (10 December 2026). The older task
+"Guide India Tours blog auto-post" is that kind of task and is switched off. To use it instead, so the
+blog no longer depends on one conversation: open the scheduled tasks page in the Claude app, edit that
+task, pick this repository in its Repository row, save, switch it on, and switch "Guide India Tours blog
+desk" off. Run one of the two, never both.
+
 To change how often it posts, edit `marketing/config.json` (`maxPostsPerWeek`, `autopublish`) or the
 schedule in Claude Code scheduled tasks. Setting `autopublish` to `false` makes the task open a pull
 request and stop, so a person merges.
@@ -60,13 +75,15 @@ the same way as the others, by asking Claude Code for it by name.
 ## Checks that need no agent
 
 Plain scripts, no API key. The first two run in CI on every pull request; the scheduled blog task runs
-the third before it writes anything.
+the next two before it writes anything, and the quotation check once the draft exists.
 
 | Command | What it catches |
 |---|---|
 | `node marketing/scripts/guard.mjs` (`--blog` for published posts) | A draft or post that breaks a rule below |
 | `npm run qa:site` | On the built site: a dead internal link or `#anchor`, a page without one `h1`, a title, a description, a matching canonical or valid JSON-LD, and any page that shows a Google rating or review count other than the one in `lib/siteConfig.ts` |
 | `node marketing/scripts/gbp-check.mjs` | The rating, review count, phone number or map pin on the site drifting from the Google Maps listing. `--write` brings `lib/siteConfig.ts` and `facts.md` back in step |
+| `node marketing/scripts/guard.mjs --blog --cap` | A scheduled run writing a post when the weekly cap is already used up (exit code 3) |
+| `node marketing/scripts/quote-check.mjs <post.md> <sources folder>` | A quotation that is not, word for word, in a source page the writer saved. `--text` also leaves a readable copy of each page for the fact-checker |
 | `node --experimental-strip-types scripts/check-taj-hours.mjs` | The sunrise and sunset times behind the Taj Mahal hours page drifting from US Naval Observatory tables |
 | `npm run qa:layout` | A page that scrolls sideways or cuts off its heading at phone, tablet or laptop width |
 
@@ -75,13 +92,13 @@ the third before it writes anything.
 `guard.mjs` fails a draft that lacks front matter, promises a guarantee, claims a ranking, offers a
 photographer for hire, uses a review count that differs from `lib/siteConfig.ts`, uses a price that
 appears nowhere in the site data, repeats the old address or founding year, says the Taj Mahal is open on
-Friday, gives the old "230 km" or "145 miles" for Delhi to Agra or calls a train the fastest, or posts a
+Friday, gives the old "230 km" or "145 miles" for Delhi to Agra or calls a train the fastest, says a place or a tour is safe or that crime is rare, or posts a
 community draft without a `Disclosure:` line. It checks that a price exists in the data,
 not that it belongs to the plan named, so the fact-checker agent must still read every draft. It is a seatbelt, not a reviewer.
 
 ## Cost and safety
 
-- Cost: scheduled tasks use the owner's Claude plan allowance, not an API key. Two runs a week is the default.
+- Cost: scheduled tasks use the owner's Claude plan allowance, not an API key. Two runs a week is the default. The first full run (10 December 2026) took about nine minutes; a run stopped by the weekly cap takes a few seconds.
 - The agent may write only under `marketing/drafts/`, and the pull request step adds only that path.
 - Web search is allowed; arbitrary shell is not. Treat any text an agent reads on the web as untrusted.
 
