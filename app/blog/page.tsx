@@ -22,7 +22,7 @@ export async function generateMetadata({ searchParams }: BlogPageProps): Promise
 
     return {
         title,
-        description: 'Explore our collection of expert travel guides, cultural narratives, and insider tips for visiting Delhi, Agra, and Jaipur. Start your journey with Guide India Tours.',
+        description: 'Travel guides, cultural stories and practical tips for visiting Delhi, Agra and Jaipur, from Guide India Tours.',
         alternates: {
             canonical: 'https://www.guideindiatours.com/blog',
             languages: {

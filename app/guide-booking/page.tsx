@@ -79,7 +79,7 @@ const serviceSchema = {
     availableLanguage: siteConfig.languages,
     url: URL,
     description:
-        "A government-approved licensed guide for private visits to the Taj Mahal, Agra Fort, the Red Fort, Amber Fort and the other monuments of Agra, Delhi and Jaipur. Requested on WhatsApp, with the final price confirmed in writing.",
+        "A government-approved licensed guide for private visits to the Taj Mahal, Agra Fort, Red Fort and Amber Fort. Request on WhatsApp; price confirmed in writing.",
     hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Guide service levels",

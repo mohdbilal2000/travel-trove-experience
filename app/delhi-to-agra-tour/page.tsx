@@ -9,7 +9,7 @@ import { planUsd } from '@/lib/planLookup';
 import { centralKm, airportKm, driveTime, driveTimeShort, officialDriveTime, roundTripDriveTime, fatehpurSikriKm } from '@/data/delhiAgraRoute';
 
 export const metadata: Metadata = {
-    title: 'Delhi to Agra Tour 2026: Same Day, Overnight, Options & Cost',
+    title: 'Delhi to Agra Tour: Same Day, Overnight, Options & Cost',
     description: `Delhi to Agra is about ${centralKm} km by the Yamuna Expressway, ${driveTime} by private car. Same day or overnight, car or train, and our private tours.`,
     alternates: {
         canonical: 'https://www.guideindiatours.com/delhi-to-agra-tour',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/delhi-to-agra-tour',
         },
     },
-    openGraph: { title: 'Delhi to Agra Tour 2026', description: 'Same day vs overnight, train vs car, cost comparison and itinerary.', url: 'https://www.guideindiatours.com/delhi-to-agra-tour', type: 'article' },
+    openGraph: { title: 'Delhi to Agra Tour', description: 'Same day vs overnight, train vs car, cost comparison and itinerary.', url: 'https://www.guideindiatours.com/delhi-to-agra-tour', type: 'article' },
 };
 
 const faqs = [

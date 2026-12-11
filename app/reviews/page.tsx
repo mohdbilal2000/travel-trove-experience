@@ -105,6 +105,7 @@ export default function ReviewsPage() {
     const aggregateRatingSchema = {
         '@context': 'https://schema.org',
         '@type': 'TravelAgency',
+        '@id': 'https://www.guideindiatours.com/#organization',
         name: 'Guide India Tours',
         url: 'https://www.guideindiatours.com',
         aggregateRating: {

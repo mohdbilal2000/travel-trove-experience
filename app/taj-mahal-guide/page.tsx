@@ -8,8 +8,8 @@ import PageHero from '@/components/shared/PageHero';
 import TajTourLinks from '@/components/shared/TajTourLinks';
 
 export const metadata: Metadata = {
-    title: 'The Complete Taj Mahal Guide (2026) | Guide India Tours',
-    description: 'Everything you need to visit the Taj Mahal: tickets, opening hours, dress code, photography rules, sunrise tips and best time to visit. Written by government-approved Agra guides.',
+    title: 'The Complete Taj Mahal Guide | Guide India Tours',
+    description: 'Everything for a Taj Mahal visit: tickets, opening hours, dress code, photography rules, sunrise tips and best time. By government-approved Agra guides.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-guide',
         languages: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
         },
     },
     openGraph: {
-        title: 'The Complete Taj Mahal Guide (2026)',
+        title: 'The Complete Taj Mahal Guide',
         description: 'Tickets, hours, dress code, photography rules, sunrise tips and more. Written by licensed Agra guides.',
         url: 'https://www.guideindiatours.com/taj-mahal-guide',
         type: 'article',
@@ -31,7 +31,7 @@ const tajAttractionSchema = {
     '@type': 'TouristAttraction',
     '@id': 'https://www.guideindiatours.com/taj-mahal-guide#taj-mahal',
     name: 'Taj Mahal',
-    description: 'A 17th-century ivory-white marble mausoleum on the south bank of the Yamuna in Agra, India, commissioned in 1632 by Mughal emperor Shah Jahan to house the tomb of his wife Mumtaz Mahal. UNESCO World Heritage Site.',
+    description: 'A 17th-century marble mausoleum on the Yamuna in Agra, commissioned in 1632 by Shah Jahan for his wife Mumtaz Mahal. UNESCO World Heritage Site.',
     address: { '@type': 'PostalAddress', addressLocality: 'Agra', addressRegion: 'Uttar Pradesh', postalCode: '282001', addressCountry: 'IN' },
     geo: { '@type': 'GeoCoordinates', latitude: '27.1751', longitude: '78.0421' },
     sameAs: [

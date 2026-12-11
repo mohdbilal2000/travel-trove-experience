@@ -16,8 +16,7 @@ import { homeFaqs } from "@/data/homeFaqs";
 
 export const metadata: Metadata = {
     title: "Private Golden Triangle Tours India — Delhi, Agra & Jaipur",
-    description: `Private Golden Triangle tours with government-licensed guides since 2004. Delhi, Agra & Jaipur packages with Taj Mahal sunrise visits, AC cars and 24/7 support. Rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google.`,
-    keywords: "Golden Triangle Tours, Delhi tours, Agra tours, Jaipur tours, Taj Mahal visit, India travel packages, luxury India tours, same day Agra tour, Jaipur sightseeing, private tour India",
+    description: `Private Golden Triangle tours with government-licensed guides since 2004. Delhi, Agra & Jaipur by private AC car. Rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google.`,
     alternates: {
         canonical: 'https://www.guideindiatours.com',
         languages: {

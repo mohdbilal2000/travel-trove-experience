@@ -8,7 +8,7 @@ import PageHero from '@/components/shared/PageHero';
 
 export const metadata: Metadata = {
     title: 'Bilal | Founder of Guide India Tours | Our Story Since 2004',
-    description: 'Meet Bilal, the Agra-born founder of Guide India Tours. The story behind India\'s trusted Golden Triangle specialist — what we do, why we do it, and how we work.',
+    description: 'Meet Bilal, the Agra-born founder of Guide India Tours: what we do, why we do it and how we work.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/about/bilal',
         languages: {

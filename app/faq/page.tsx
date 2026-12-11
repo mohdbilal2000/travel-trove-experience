@@ -12,7 +12,7 @@ const PAGE_URL = `${BASE_URL}/faq`;
 
 export const metadata: Metadata = {
     title: fitTitle('India Travel FAQ: Golden Triangle Questions Answered | Guide India Tours'),
-    description: 'Direct answers to the questions travelers search before visiting Delhi, Agra and Jaipur — distances, visas, safety, tipping, cash vs cards, Taj Mahal rules, booking and refunds.',
+    description: 'Direct answers for Delhi, Agra and Jaipur trips: distances, visas, safety, tipping, cash vs cards, Taj Mahal rules, booking and refunds.',
     alternates: {
         canonical: PAGE_URL,
         languages: {

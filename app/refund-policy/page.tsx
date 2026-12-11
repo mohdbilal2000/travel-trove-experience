@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: 'Refund Policy | Guide India Tours',
-    description: 'Understand our cancellation and refund policy for tour bookings. Covers timeline-based refund percentages, modification terms, force majeure provisions, and how to request a refund.',
+    description: 'Guide India Tours cancellation and refund policy: refund timelines, modification terms, force majeure and how to request a refund.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/refund-policy',
         languages: {

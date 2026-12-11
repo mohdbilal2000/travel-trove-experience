@@ -16,7 +16,9 @@ export interface ReviewData {
 export const getReviewsForTour = (
     title: string,
     destinations: string[] = [],
-    limit = 5
+    limit = 5,
+    /** true: only reviews whose tour type matches (use for structured data). */
+    matchedOnly = false
 ): ReviewData[] => {
     const haystack = `${title} ${destinations.join(' ')}`.toLowerCase();
     const keywords = haystack.split(/[^a-z]+/).filter((w) => w.length > 3);
@@ -32,7 +34,7 @@ export const getReviewsForTour = (
 
     const seen = new Set<number>();
     const result: ReviewData[] = [];
-    for (const r of [...relevant, ...topRated]) {
+    for (const r of matchedOnly ? relevant : [...relevant, ...topRated]) {
         if (seen.has(r.id)) continue;
         seen.add(r.id);
         result.push(r);

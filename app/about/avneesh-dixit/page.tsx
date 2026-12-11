@@ -11,7 +11,7 @@ import { fitTitle } from '@/lib/seo';
 export const metadata: Metadata = {
     title: fitTitle('Avneesh Dixit | Government-Approved Tour Guide | Guide India Tours'),
     description:
-        'Meet Avneesh Dixit, the government-approved lead guide at Guide India Tours. A licensed expert in Mughal history and the Golden Triangle, guiding in English, Hindi, German, French, Italian and Spanish.',
+        'Avneesh Dixit, government-approved lead guide at Guide India Tours: Mughal history and the Golden Triangle, in six languages.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/about/avneesh-dixit',
         languages: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'Avneesh Dixit | Government-Approved Tour Guide',
         description:
-            'Licensed lead guide at Guide India Tours, specializing in the Golden Triangle and Mughal heritage. Multilingual, government-approved, and trusted by travelers worldwide.',
+            'Licensed lead guide at Guide India Tours, specializing in the Golden Triangle and Mughal heritage. Multilingual and government-approved.',
         url: 'https://www.guideindiatours.com/about/avneesh-dixit',
         siteName: 'Guide India Tours',
         type: 'profile',

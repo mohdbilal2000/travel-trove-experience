@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'About Guide India Tours | Our Story, Mission & Expert Team',
-    description: `Learn about Guide India Tours — India's trusted Golden Triangle specialist since 2004. Meet our government-approved guides, discover our mission, and see why ${ratingCountDisplay} travelers rate us ${siteConfig.rating.value}/5.`,
+    description: `Agra-based private tour operator since 2004. Meet our government-approved guides; rated ${siteConfig.rating.value}/5 by ${ratingCountDisplay} travelers on Google.`,
     alternates: {
         canonical: 'https://www.guideindiatours.com/about',
         languages: {

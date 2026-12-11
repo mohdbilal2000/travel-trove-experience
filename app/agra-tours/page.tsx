@@ -15,6 +15,7 @@ import { fromPrice } from '@/lib/planPrice';
 import PlanningFromAbroad from '@/components/shared/PlanningFromAbroad';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 import { fitTitle } from '@/lib/seo';
+import RelatedTours from '@/components/shared/RelatedTours';
 
 export const metadata: Metadata = {
     title: fitTitle('Agra Tours | Taj Mahal Private Guided Visits & Day Trips | Guide India Tours'),
@@ -267,6 +268,7 @@ export default function AgraToursPage() {
                     </div>
                 </div>
             </section>
+            <RelatedTours />
         </main>
     );
 }
