@@ -7,7 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import PageHero from '@/components/shared/PageHero';
 
 export const metadata: Metadata = {
-    title: 'Jaipur to Agra Tour 2026: Route, Time, En-Route Stops',
+    title: 'Jaipur to Agra Tour: Route, Time, En-Route Stops',
     description: 'Jaipur to Agra is 240 km, 4–5 hours by car via Fatehpur Sikri. Here is the route, the best en-route stops, and how to book a private guided tour.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/jaipur-to-agra-tour',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/jaipur-to-agra-tour',
         },
     },
-    openGraph: { title: 'Jaipur to Agra Tour 2026', description: 'Route, time, en-route stops and private tour options.', url: 'https://www.guideindiatours.com/jaipur-to-agra-tour', type: 'article' },
+    openGraph: { title: 'Jaipur to Agra Tour', description: 'Route, time, en-route stops and private tour options.', url: 'https://www.guideindiatours.com/jaipur-to-agra-tour', type: 'article' },
 };
 
 const faqs = [

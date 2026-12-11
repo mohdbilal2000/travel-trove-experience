@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: 'Privacy Policy | Guide India Tours',
-    description: 'Learn how Guide India Tours collects, uses, and protects your personal information. Our privacy policy covers data handling for tour bookings, communications, and website usage.',
+    description: 'How Guide India Tours collects, uses and protects your personal information for tour bookings, communications and website use.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/privacy-policy',
         languages: {

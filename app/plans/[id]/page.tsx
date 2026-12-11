@@ -98,6 +98,8 @@ export default async function PlanDetailPage({ params }: PageProps) {
 
     // Per-tour reviews (relevant subset of the global review pool)
     const tourReviews = getReviewsForTour(plan.title, plan.destinations || []);
+    // Structured data may only carry reviews of this same kind of tour, never the padding.
+    const schemaReviews = getReviewsForTour(plan.title, plan.destinations || [], 5, true);
 
     // Prepare Schema
     const tourSchema = generateTourPackageSchema({
@@ -110,7 +112,7 @@ export default async function PlanDetailPage({ params }: PageProps) {
         itinerary: plan.itinerary,
         destinations: plan.destinations,
         url: `https://www.guideindiatours.com/plans/${plan.id}`,
-        reviews: tourReviews.map((r) => ({
+        reviews: schemaReviews.map((r) => ({
             author: r.name,
             rating: r.rating,
             reviewBody: r.reviewText,

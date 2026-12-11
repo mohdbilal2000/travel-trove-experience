@@ -9,7 +9,7 @@ import TajTourLinks from '@/components/shared/TajTourLinks';
 
 export const metadata: Metadata = {
     title: 'Best Time to Visit the Taj Mahal: October to March, at Sunrise',
-    description: 'October to March has clear skies and cool mornings; sunrise beats every other hour for light and crowds. Month-by-month weather, fog warnings for December and January, and what summer is really like.',
+    description: 'October to March has clear skies and cool mornings. Month-by-month Taj Mahal weather, fog warnings for December and January, and what summer is like.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-best-time-to-visit',
         languages: {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/taj-mahal-best-time-to-visit',
         },
     },
-    openGraph: { title: 'Best Time to Visit the Taj Mahal 2026', description: 'Month-by-month guide to weather, crowds, fog and festivals.', url: 'https://www.guideindiatours.com/taj-mahal-best-time-to-visit', type: 'article' },
+    openGraph: { title: 'Best Time to Visit the Taj Mahal', description: 'Month-by-month guide to weather, crowds, fog and festivals.', url: 'https://www.guideindiatours.com/taj-mahal-best-time-to-visit', type: 'article' },
 };
 
 const faqs = [

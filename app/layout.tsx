@@ -21,8 +21,7 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
     title: 'Guide India Tours | Premium Golden Triangle Tours Delhi, Agra, Jaipur',
-    description: 'Experience India\'s Golden Triangle with expert guides. Customized Delhi, Agra & Jaipur tours with luxury hotels, private transportation & 24/7 support. Book your dream India tour today!',
-    keywords: 'Golden Triangle Tours, Delhi tours, Agra tours, Jaipur tours, Taj Mahal visit, India travel packages, luxury India tours, same day Agra tour, Jaipur sightseeing, Ranthambore tiger safari, Udaipur lake palace, Varanasi Ganges, Shimla hill station, honeymoon tours India, corporate tours India',
+    description: 'Private Golden Triangle tours of Delhi, Agra and Jaipur with a government-approved guide, a private air-conditioned vehicle and a professional driver.',
     metadataBase: new URL('https://www.guideindiatours.com'),
     manifest: '/manifest.json',
     icons: {

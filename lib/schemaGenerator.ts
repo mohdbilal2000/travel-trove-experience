@@ -163,9 +163,7 @@ export const generateTourPackageSchema = (
   const numericPrice = (tour.price.match(/\$\s?([\d,]+(?:\.\d+)?)/)?.[1] ?? '').replace(/,/g, '');
   const offer: any = {
     "@type": "Offer",
-    "name": tour.name,
-    "availability": "https://schema.org/InStock",
-    "validFrom": new Date().toISOString().split('T')[0]
+    "name": tour.name
   };
   if (numericPrice) {
     offer.price = numericPrice;
@@ -179,11 +177,7 @@ export const generateTourPackageSchema = (
     "description": tour.description,
     "inLanguage": "en",
     "provider": { "@id": "https://www.guideindiatours.com/#organization" },
-    "tourOperator": {
-      "@type": "TravelAgency",
-      "name": organization.name,
-      "url": organization.url
-    },
+    "tourOperator": { "@id": "https://www.guideindiatours.com/#organization" },
     "offers": offer
   };
 
@@ -378,6 +372,8 @@ export const generateArticleSchema = (article: {
   url: string;
   image?: string;
   datePublished: string;
+  /** Real last-edit date; falls back to the publish date when the post was never updated. */
+  dateModified?: string;
   author: string;
   category?: string;
 }) => {
@@ -389,7 +385,7 @@ export const generateArticleSchema = (article: {
     "url": article.url,
     "image": article.image,
     "datePublished": article.datePublished,
-    "dateModified": article.datePublished,
+    "dateModified": article.dateModified || article.datePublished,
     "inLanguage": "en",
     "author": {
       "@type": "Person",
@@ -435,7 +431,6 @@ export const generateConnectedGraphSchema = () => {
         "image": "https://www.guideindiatours.com/images/og-default.jpg",
         "description": siteConfig.description,
         "foundingDate": siteConfig.foundingDate,
-        "priceRange": "$$$",
         // Profiles of this same business only (never a marketplace category page).
         "sameAs": [
           siteConfig.social.googleMaps,
@@ -443,8 +438,6 @@ export const generateConnectedGraphSchema = () => {
           siteConfig.social.trustpilot
         ],
         "slogan": "Experience India's Golden Triangle with Expert Guides",
-        "currenciesAccepted": "USD, EUR, GBP, INR",
-        "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI",
         "address": postalAddressSchema(),
         "telephone": siteConfig.phoneE164,
         "email": siteConfig.email,

@@ -11,7 +11,7 @@ import { driveTime } from '@/data/delhiAgraRoute';
 
 export const metadata: Metadata = {
     title: 'Taj Mahal at Sunrise: Best Gate, Arrival Time and What to Bring',
-    description: 'The gates open 30 minutes before sunrise, about 6:35 AM in January and 4:55 AM in June. Sunrise times by month, which gate to use, how to get there from Delhi and what to bring.',
+    description: 'Gates open 30 minutes before sunrise: about 6:35 AM in January, 4:55 AM in June. Sunrise by month, which gate to use and how to get there from Delhi.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-sunrise-guide',
         languages: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/taj-mahal-sunrise-guide',
         },
     },
-    openGraph: { title: 'Taj Mahal Sunrise Guide 2026', description: 'Why sunrise wins, when to arrive, which gate, and how to get there.', url: 'https://www.guideindiatours.com/taj-mahal-sunrise-guide', type: 'article' },
+    openGraph: { title: 'Taj Mahal Sunrise Guide', description: 'Why sunrise wins, when to arrive, which gate, and how to get there.', url: 'https://www.guideindiatours.com/taj-mahal-sunrise-guide', type: 'article' },
 };
 
 const faqs = [

@@ -9,7 +9,7 @@ import TajTourLinks from '@/components/shared/TajTourLinks';
 
 export const metadata: Metadata = {
     title: 'Taj Mahal Photography: Best Spots, Sunrise Light & Camera Rules',
-    description: 'The classic frame is the central reflection pool and the Diana bench; Mehtab Bagh gives the river view at sunset. Tripods and drones are banned and photography is only prohibited inside the main mausoleum chamber.',
+    description: 'The classic frame is the central reflection pool and the Diana bench; Mehtab Bagh gives the river view at sunset. Tripods and drones are banned.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-photography-guide',
         languages: {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/taj-mahal-photography-guide',
         },
     },
-    openGraph: { title: 'Taj Mahal Photography Guide 2026', description: 'Best spots, times, rules and camera settings for shooting the Taj Mahal.', url: 'https://www.guideindiatours.com/taj-mahal-photography-guide', type: 'article' },
+    openGraph: { title: 'Taj Mahal Photography Guide', description: 'Best spots, times, rules and camera settings for shooting the Taj Mahal.', url: 'https://www.guideindiatours.com/taj-mahal-photography-guide', type: 'article' },
 };
 
 const faqs = [

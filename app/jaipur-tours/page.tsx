@@ -14,6 +14,7 @@ import {
 import { fromPrice } from '@/lib/planPrice';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 import { fitTitle } from '@/lib/seo';
+import RelatedTours from '@/components/shared/RelatedTours';
 
 export const metadata: Metadata = {
     title: fitTitle('Jaipur Tours | Pink City Private Guided Tours & Rajasthan Trips | Guide India Tours'),
@@ -254,6 +255,7 @@ export default function JaipurToursPage() {
                     </div>
                 </div>
             </section>
+            <RelatedTours />
         </main>
     );
 }

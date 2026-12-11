@@ -8,8 +8,8 @@ import PageHero from '@/components/shared/PageHero';
 import TajTourLinks from '@/components/shared/TajTourLinks';
 
 export const metadata: Metadata = {
-    title: 'Can You Wear Shorts to the Taj Mahal? Dress Code & Rules 2026',
-    description: 'Yes, shorts are allowed: there is no enforced dress code, though shoulders and knees covered is a sensible rule of thumb. Shoes come off or get covers at the marble platform. What to wear and what to leave behind.',
+    title: 'Can You Wear Shorts to the Taj Mahal? Dress Code & Rules',
+    description: 'Yes, shorts are allowed: there is no enforced dress code, though covered shoulders and knees are sensible. Shoes come off or get covers at the marble platform.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-dress-code',
         languages: {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/taj-mahal-dress-code',
         },
     },
-    openGraph: { title: 'Taj Mahal Dress Code & Rules 2026', description: 'What to wear, what not to bring, and what security confiscates.', url: 'https://www.guideindiatours.com/taj-mahal-dress-code', type: 'article' },
+    openGraph: { title: 'Taj Mahal Dress Code & Rules', description: 'What to wear, what not to bring, and what security confiscates.', url: 'https://www.guideindiatours.com/taj-mahal-dress-code', type: 'article' },
 };
 
 const faqs = [

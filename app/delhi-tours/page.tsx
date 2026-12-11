@@ -14,6 +14,7 @@ import {
 import { fromPrice } from '@/lib/planPrice';
 import { siteConfig, ratingCountDisplay } from '@/lib/siteConfig';
 import { fitTitle } from '@/lib/seo';
+import RelatedTours from '@/components/shared/RelatedTours';
 
 export const metadata: Metadata = {
     title: fitTitle('Delhi Tours | Private Guided Sightseeing & Day Trips | Guide India Tours'),
@@ -270,6 +271,7 @@ export default function DelhiToursPage() {
                     </div>
                 </div>
             </section>
+            <RelatedTours />
         </main>
     );
 }

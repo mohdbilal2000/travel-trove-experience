@@ -8,8 +8,8 @@ import PageHero from '@/components/shared/PageHero';
 import TajTourLinks from '@/components/shared/TajTourLinks';
 
 export const metadata: Metadata = {
-    title: 'Taj Mahal Ticket Price 2026: ₹1,100 Foreigners + ₹200 Mausoleum',
-    description: 'Foreign visitors pay ₹1,100 plus ₹200 for the main mausoleum; Indians ₹50 plus ₹200; children under 15 free. Where to buy online, which gate is fastest and how a licensed guide handles tickets for you.',
+    title: 'Taj Mahal Ticket Price: ₹1,100 Foreigners + ₹200 Mausoleum',
+    description: 'Foreign visitors pay ₹1,100 plus ₹200 for the main mausoleum; Indians ₹50 plus ₹200; children under 15 free. Where to buy online and which gate is fastest.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/taj-mahal-tickets',
         languages: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
             'x-default': 'https://www.guideindiatours.com/taj-mahal-tickets',
         },
     },
-    openGraph: { title: 'Taj Mahal Tickets 2026', description: 'Prices, categories, where to buy, mausoleum entry and night viewing.', url: 'https://www.guideindiatours.com/taj-mahal-tickets', type: 'article', images: [{ url: 'https://www.guideindiatours.com/images/og-default.jpg', width: 1200, height: 630 }] },
+    openGraph: { title: 'Taj Mahal Tickets', description: 'Prices, categories, where to buy, mausoleum entry and night viewing.', url: 'https://www.guideindiatours.com/taj-mahal-tickets', type: 'article', images: [{ url: 'https://www.guideindiatours.com/images/og-default.jpg', width: 1200, height: 630 }] },
 };
 
 const faqs = [

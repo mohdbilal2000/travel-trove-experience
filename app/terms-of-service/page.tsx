@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
     title: 'Terms of Service | Guide India Tours',
-    description: 'Read the terms and conditions for booking tours with Guide India Tours. Covers booking policies, cancellation terms, payment conditions, liability, and governing law.',
+    description: 'Terms for booking tours with Guide India Tours: booking, cancellation, payment, liability and governing law.',
     alternates: {
         canonical: 'https://www.guideindiatours.com/terms-of-service',
         languages: {
