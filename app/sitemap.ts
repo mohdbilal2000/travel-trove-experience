@@ -85,6 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             ['last-minute-golden-triangle-tour', 0.9],
             ['golden-triangle-photography-tour', 0.9],
             ['private-guided-tours-india', 0.9],
+            ['golden-triangle-tour-from-bangalore', 0.8],
             ['plan-your-trip', 0.8],
             ...countries.map((c) => [`plan-your-trip/${c.slug}`, 0.7] as [string, number]),
             ['de/taj-mahal-eintritt', 0.7],

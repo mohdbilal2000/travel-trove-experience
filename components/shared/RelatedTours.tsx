@@ -12,6 +12,7 @@ const links = [
     { href: "/last-minute-golden-triangle-tour", label: "Last-minute Golden Triangle tour", note: "Guide and vehicle bookings one or two days ahead, subject to availability." },
     { href: "/golden-triangle-photography-tour", label: "Golden Triangle photography tour", note: "Six days across Delhi, Agra and Jaipur with a photography guide." },
     { href: "/private-guided-tours-india", label: "Private guided tours of India", note: "Delhi, Agra, Jaipur and Rajasthan with a government-approved guide." },
+    { href: "/golden-triangle-tour-from-bangalore", label: "Golden Triangle tour from Bangalore", note: "One to five days, Agra first; you book flights, we provide car, driver and guide." },
     { href: "/golden-triangle-tour-cost", label: "Golden Triangle tour cost", note: "What a private tour costs and what the price includes." },
     { href: "/taj-mahal-tickets", label: "Taj Mahal ticket prices", note: "Entry fees, where to buy and which gate is fastest." },
     { href: "/taj-mahal-best-time-to-visit", label: "Best time to visit the Taj Mahal", note: "Month-by-month weather, fog and crowds." },

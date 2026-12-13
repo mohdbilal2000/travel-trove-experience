@@ -12,7 +12,8 @@
 import { servicesProvided } from "@/data/servicesProvided";
 import { guideLanguagesAnd, onRequestLanguagesAnd } from "@/lib/guideLanguages";
 import { planById, planDays, planUsd } from "@/lib/planLookup";
-import { airportKm, centralKm, driveTime, fatehpurSikriKm, roundTripDriveTime } from "@/data/delhiAgraRoute";
+import { airportKm, centralKm, driveTime, fatehpurSikriKm, jaipurKm, roundTripDriveTime } from "@/data/delhiAgraRoute";
+import { guidePrices } from "@/data/guidePricing";
 
 export type LandingFaq = { question: string; answer: string };
 export type LandingSection = {
@@ -571,4 +572,77 @@ export const privateGuidedIndia: LandingConfig = {
   whatsappText: "Hi Guide India Tours! I'd like a quote for a private guided tour of India. Dates: ... Travelers: ... Cities: ...",
 };
 
-export const landingPages = [sameDayAgra, taj_sunrise, rajasthan10, lastMinute, photographyTour, privateGuidedIndia];
+
+/**
+ * Travellers flying in from Bengaluru (owner brief, 13 Dec 2026): Agra first, then Jaipur,
+ * then Delhi only if time allows. Guests book their own flights; we provide the private
+ * vehicle, driver and licensed guide, and hotels only if asked, at no margin.
+ */
+export const fromBangalore: LandingConfig = {
+  slug: "golden-triangle-tour-from-bangalore",
+  metaTitle: "Golden Triangle Tour from Bangalore: 1 to 5 Days, Agra First | Guide India Tours",
+  metaDescription: "Flying in from Bengaluru? Same-day Agra, or 2 to 5 days of Agra, Jaipur and Delhi with a private car, driver and licensed guide. You book flights; we do the rest.",
+  badge: "From Bengaluru",
+  h1: "Golden Triangle Tour from Bangalore",
+  subtitle: "Fly in, and we take it from the airport: a private air-conditioned car, a professional driver and a government-approved guide, from one day to five. Agra comes first, then Jaipur, then Delhi if there is time.",
+  quick: [
+    { lead: "Flights:", text: "you book your own flights from Bengaluru, at the times you prefer. We meet you at the airport and drop you back for your flight home." },
+    { lead: "We provide:", text: "a private air-conditioned vehicle with a professional driver and a government-approved licensed guide, for as many days as you have." },
+    { lead: "Order of cities:", text: "Agra and the Taj Mahal first, Jaipur second, Delhi only if your days allow." },
+    { lead: "Hotels:", text: "book them yourself or ask us to book them. We do not earn any margin on hotels." },
+    { lead: "Short notice:", text: "transport and guide can be requested even one or two days ahead, as per availability, confirmed in writing." },
+    { lead: "Not on Fridays:", text: "the Taj Mahal is closed every Friday, so we plan your Agra day around it." },
+  ],
+  optionsHeading: "Packaged plans, if you want hotels included",
+  optionsIntro: "The itineraries above are priced as transport and guide only, in a written quote. If you would rather have a package with hotels and meals, these plans include them; prices are per adult, a starting price for a typical twin-share booking in the standard hotel tier.",
+  planIds: [2001, 2000, 2013, 1, 6],
+  daysHeading: "Itineraries by number of days",
+  days: [
+    { title: "1 day: same-day Agra", text: `Take an early flight into Delhi. We drive you to Agra (about ${airportKm} km from the airport, ${driveTime} each way as we plan it) for the Taj Mahal and Agra Fort, then back to Delhi airport for an evening flight home.` },
+    { title: "2 days: Agra at its best", text: "Day 1: arrive in Delhi and drive to Agra; Agra Fort and the Taj Mahal view from Mehtab Bagh at sunset. Day 2: the Taj Mahal at sunrise, then back to Delhi airport." },
+    { title: "3 days: Agra and Jaipur", text: `Day 1: Delhi airport to Agra. Day 2: the Taj Mahal at sunrise, then on to Jaipur (about ${jaipurKm} km), stopping at Fatehpur Sikri (about ${fatehpurSikriKm} km from Agra) if you like. Day 3: Amber Fort and the City Palace, then we drop you at Jaipur or Delhi airport, whichever you fly from.` },
+    { title: "4 days: Agra, Jaipur and a taste of Delhi", text: "Days 1 to 3 as above, with a full day in Jaipur. Day 4: drive to Delhi and, if your flight time allows, see a few Delhi sights on the way to the airport." },
+    { title: "5 days: the full Golden Triangle", text: "Day 1: Delhi airport to Agra. Day 2: Agra in full, with the Taj Mahal at sunrise, Agra Fort and Fatehpur Sikri. Days 3 and 4: Jaipur. Day 5: back to Delhi for sightseeing before your flight home." },
+  ],
+  sections: [
+    {
+      heading: "What is included and what is not",
+      terms: [
+        { term: "Included:", text: "private air-conditioned vehicle with a professional driver, a government-approved licensed guide, airport pickup and drop-off." },
+        { term: "Your choice:", text: "hotels, booked by you or by us at the hotel's own rate, with no margin added." },
+        { term: "Not included:", text: "flights, which you book yourself, and monument tickets unless your written quote lists them." },
+      ],
+    },
+    {
+      heading: "Why Agra comes first",
+      paragraphs: [
+        "On a short trip, starting in Agra means you see the Taj Mahal even if your plans get cut short, and Jaipur and Delhi fit around it.",
+      ],
+    },
+    {
+      heading: "Guide only",
+      paragraphs: [
+        `If you already have a car, you can book just a licensed guide: from ${guidePrices.perMonument} for one monument, ${guidePrices.halfDay} for a half day or ${guidePrices.fullDay} for a full day, monument tickets separate.`,
+      ],
+      links: [{ href: "/guide-booking", label: "Book a licensed guide only" }],
+    },
+  ],
+  faqs: [
+    { question: "Do you book flights from Bangalore?", answer: "No. You book your own flights, at the times that suit you. We arrange everything on the ground: the vehicle, driver, guide and, if you want, hotels." },
+    { question: "Can I see the Taj Mahal and fly back to Bangalore the same day?", answer: `Yes, with an early flight into Delhi and an evening flight out. We plan on ${driveTime} each way between Delhi airport and Agra. The Taj Mahal is closed on Fridays.` },
+    { question: "Which cities should I see if I only have two or three days?", answer: "Agra first, then Jaipur. Delhi comes in only if you have a fourth or fifth day." },
+    { question: "Do you make money on hotels?", answer: "No. You can book hotels yourself, or we book them for you at the hotel's own rate with no margin added." },
+    { question: "Can I book at short notice?", answer: "Yes. Transport and a guide can be requested even one or two days before you arrive. Everything is as per availability and confirmed in writing." },
+  ],
+  related: [
+    { href: "/same-day-agra-tour-from-delhi", label: "Same day Agra tour from Delhi" },
+    { href: "/last-minute-golden-triangle-tour", label: "Last minute Golden Triangle tour" },
+    { href: "/taj-mahal-sunrise-tour", label: "Taj Mahal sunrise tour" },
+    { href: "/golden-triangle-tours", label: "All Golden Triangle tours" },
+    { href: "/guide-booking", label: "Licensed guide only" },
+    { href: "/contact", label: "Send an inquiry" },
+  ],
+  whatsappText: "Hi Guide India Tours! I'm flying in from Bangalore. Days: ... Arrival airport and time: ... Travelers: ... Hotels: book myself / please book",
+};
+
+export const landingPages = [sameDayAgra, taj_sunrise, rajasthan10, lastMinute, photographyTour, privateGuidedIndia, fromBangalore];
