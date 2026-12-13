@@ -22,6 +22,7 @@ Last reviewed: 2026-11-27
 - Last-minute bookings: we take guide and transport bookings, and can arrange hotels, even one or two days before the start date. Everything is as per availability, nothing is guaranteed until confirmed in writing, and in practice we usually have what guests need. (Owner statement, 25 Nov 2026.)
 - Quotes are written, in the guest's own currency, listing what is and is not included. Website prices are shown in US dollars as "from" prices per adult, for a typical twin-share booking in the standard hotel tier.
 - Customised tours are built around the guest's interests, including photography.
+- Travellers flying in from Bengaluru (owner statement, 13 Dec 2026): 1 to 5 day tours; Agra first, then Jaipur, then Delhi if time allows; same-day Agra and back is offered. Guests book their own flights; we provide transport and a guide, also at last-minute request. Hotels: the guest books directly or we book them; we do not make money on hotels. Page: `/golden-triangle-tour-from-bangalore`. Do not state flight schedules or airlines.
 - Payment policy (owner decision, 27 Nov 2026): 25% advance to confirm, balance on arrival on the first day of the tour. Cancellation terms: do not state figures until the owner settles them; link to `/refund-policy` instead.
 
 ## Guides and languages (source: `data/multilingualGuide.ts`)

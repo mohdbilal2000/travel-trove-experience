@@ -118,6 +118,7 @@ ${startPlans.map(p => `- ${p.title} (${p.duration}), ${p.price.startsWith('$') ?
 - Golden Triangle tour cost, plan by plan (length, what is included and the starting price): ${BASE_URL}/golden-triangle-tour-cost
 - Private tour or group tour, compared: ${BASE_URL}/private-vs-group-tour
 - Same Day Agra Tour from Delhi: ${BASE_URL}/same-day-agra-tour-from-delhi
+- Golden Triangle tour for travellers flying in from Bangalore/Bengaluru (1 to 5 days, Agra first, then Jaipur, then Delhi; guests book their own flights; vehicle, driver and guide provided; hotels optional at no margin): ${BASE_URL}/golden-triangle-tour-from-bangalore
 - Last Minute Golden Triangle Tour: ${BASE_URL}/last-minute-golden-triangle-tour
 - Golden Triangle Photography Tour (6 days, photography guide and workshops): ${BASE_URL}/golden-triangle-photography-tour
 - Taj Mahal Sunrise Tour: ${BASE_URL}/taj-mahal-sunrise-tour
