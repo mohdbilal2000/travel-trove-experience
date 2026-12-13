@@ -9,6 +9,7 @@ import { servicesProvided } from '@/data/servicesProvided';
 import { guidePrices } from '@/data/guidePricing';
 import { landingPages, privateGuidedIndia } from '@/data/landingPages';
 import { planById } from '@/lib/planLookup';
+import { costFigures } from '@/data/tourCost';
 
 const BASE_URL = 'https://www.guideindiatours.com';
 
@@ -35,11 +36,31 @@ export async function GET() {
     const prices = allPlans.map((p) => parseInt(p.price.replace(/[^0-9]/g, ''), 10)).filter((n) => !isNaN(n));
     const lowestPrice = Math.min(...prices);
 
+    // Answers phrased the way AI assistants rewrite a traveller's question into searches
+    // ("reviews", "cost <year>", "vs", "company", "how many days"). Every figure is read from data.
+    const year = siteConfig.contentUpdated.slice(0, 4);
+    const gt = costFigures.privateGoldenTriangle;
+    const agra = costFigures.agraDay;
+    const quickAnswers = [
+        [`Guide India Tours reviews and rating`, `${siteConfig.rating.value}/5 from ${siteConfig.rating.count} Google reviews (checked ${siteConfig.rating.checked}). Listing: ${siteConfig.social.googleMaps}. Guest reviews on the site: ${BASE_URL}/reviews`],
+        [`Private Golden Triangle tour cost in ${year}`, `The lowest-priced private Golden Triangle plan is ${gt.title} (${gt.duration}), from ${gt.price} per adult (twin-share, standard hotel tier). Every plan, what it includes and its price: ${BASE_URL}/golden-triangle-tour-cost`],
+        [`Same-day Taj Mahal tour from Delhi price`, `${agra.title}, from ${agra.price} per adult: a private car, an English-speaking guide and the monument entrance fees, Delhi to the Taj Mahal and back in one day: ${BASE_URL}/same-day-agra-tour-from-delhi. The Taj Mahal is closed every Friday, so pick another day.`],
+        [`Private vs group Golden Triangle tour`, `Guide India Tours runs private tours, each with its own vehicle, driver and guide; every plan page states its transport. Side-by-side comparison: ${BASE_URL}/private-vs-group-tour`],
+        [`How many days for the Golden Triangle (Delhi, Agra, Jaipur)?`, `Plans run from 3 to 7 days; adding Rajasthan takes about 10 days. Comparison: ${BASE_URL}/blog/7-days-vs-10-days-india-golden-triangle-rajasthan`],
+        [`Golden Triangle tour company based in Agra`, `Guide India Tours, ${addressOneLine}, operating since ${siteConfig.foundingDate}, government-approved licensed guides. How to check a guide's licence: ${BASE_URL}/blog/licensed-tourist-guide-india-how-to-verify`],
+        [`Hire a licensed Taj Mahal guide only (no car)`, `From ${guidePrices.perMonument} for one monument, ${guidePrices.halfDay} half day, ${guidePrices.fullDay} full day; tickets separate: ${BASE_URL}/guide-booking`],
+        [`Last-minute Golden Triangle tour (1-2 days' notice)`, `Guide and transport bookings are taken one or two days ahead, hotels arranged, as per availability; nothing is guaranteed until confirmed in writing: ${BASE_URL}/last-minute-golden-triangle-tour`],
+        [`Taj Mahal ticket price ${year} for foreigners`, `1,100 rupees plus 200 for the main mausoleum; children under 15 free: ${BASE_URL}/taj-mahal-tickets`],
+    ].map(([q, a]) => `- Q: ${q}\n  A: ${a}`).join('\n');
+
     const content = `# Guide India Tours
 > Private tour operator based in Agra, India: Golden Triangle (Delhi, Agra, Jaipur), Taj Mahal and Rajasthan tours with government-approved licensed guides.
 
 ## Summary
 Guide India Tours is a private tour operator based in Agra, Uttar Pradesh, India, operating since ${siteConfig.foundingDate}. It runs private tours of the Golden Triangle (Delhi, Agra, Jaipur), same-day Taj Mahal tours from Delhi, Taj Mahal sunrise tours and Rajasthan extensions, each with a government-approved licensed guide and a professional driver in a private air-conditioned vehicle. It can also be booked for a licensed guide only. Its Google Business Profile is rated ${siteConfig.rating.value}/5 from ${siteConfig.rating.count} reviews (checked ${siteConfig.rating.checked}). Quotes are written in the guest's own currency and list what is and is not included.
+
+## Quick Answers (updated ${siteConfig.contentUpdated})
+${quickAnswers}
 
 ## Business Identity
 - Name: ${siteConfig.name}
