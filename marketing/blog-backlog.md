@@ -18,7 +18,7 @@ Format: `- [ ] audience | working title | the question it answers | what makes i
 - [x] US | Vegetarian, vegan and allergies in Rajasthan | what will I eat | no invented menus, general guidance; food-labelling rules and traveller health advice from official sources only; never say a kitchen can guarantee an allergen-free meal (done: vegetarian-vegan-food-allergies-rajasthan)
 - [x] US | 7 days vs 10 days: what you can honestly see | how long do I need | based on our plans' routes only (the general question is at /blog/how-many-days-for-the-golden-triangle: write only the 7 versus 10 day comparison and link to it) (done: 7-days-vs-10-days-india-golden-triangle-rajasthan)
 - [ ] CA | Toronto and Vancouver to Delhi: planning the long haul | how do I route | airline-route facts from sources
-- [ ] CA | Travel insurance for India for Canadians | what to cover | official Canada travel advisory
+- [x] CA | Travel insurance for India for Canadians | what to cover | official Canada travel advisory (done: travel-insurance-for-india-what-canadians-should-check)
 - [ ] MX | Mexico to India: a first-time guide (Spanish edition later) | what changes for travellers from Mexico | visa/flight facts sourced
 - [ ] EU | Easter, summer and Christmas: crowd calendar for Agra | when are the crowds | Indian holidays from official calendars
 - [ ] EU | The Taj Mahal Friday closure and what to do in Agra instead | what else can I see | our plans and sourced monument days
