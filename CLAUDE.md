@@ -18,7 +18,7 @@ Never rely on the scratchpad as the only copy.
 - **Payment terms:** 40% advance, balance in cash on arrival (unless the owner says otherwise for a client).
 - **Currency:** USD, converted at **today's** USD/INR rate (check it live, e.g. open.er-api.com; 9 Dec 2026 = 92.67), not an old rate.
 - Profit % comes from the owner each time; apply it to the cost note (cost x (1 + profit)). Round per-person up.
-- **GST point (10 Dec 2026):** every quote's payment terms carry one extra point, "18% GST is applicable on the payment." `build_v2.py` adds it automatically (override with `"gst_point"`, disable with `""`). Quoted prices are **exclusive of GST** (owner, 20 Dec 2026), so never write "with all applicable GST and taxes" in Included.
+- **GST point (10 Dec 2026):** every quote's payment terms carry one extra point, "18% GST is applicable on the payment." `build_v2.py` adds it automatically (override with `"gst_point"`, disable with `""`). Quoted prices are **exclusive of GST** (owner, 20 Dec 2026), so never write "with all applicable GST and taxes" in Included. **GST is mentioned only in the payment terms (that one point), nowhere else in the quote** (owner, 20 Dec 2026).
 - **Price per person only, no group total** (owner, 20 Dec 2026), unless the owner asks for a total.
 - **Spanish quotes:** set `"lang": "es"` in the JSON; `i18n_es.py` translates the standard sections (Services, terms, policies, bank labels, footer). Write the client content in Spanish in the JSON.
 
