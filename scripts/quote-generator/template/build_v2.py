@@ -248,6 +248,10 @@ if Q.get('vehicle_note_only'):
     _f='Monument and government fees may be revised before travel; any change is passed on exactly, with no markup. The vehicle operates'
     assert _f in terms_x, 'fees note not found'
     terms_x=terms_x.replace(_f,'The vehicle operates')
+_gst=Q.get('gst_point','18% GST is applicable on the payment.')
+if _gst:
+    _k=terms_x.index('<ul class="know">'); _e=terms_x.index('</ul>',_k)
+    terms_x=terms_x[:_e]+'<li>'+_gst+'</li>\n        '+terms_x[_e:]
 if Q.get('payment_policy'):
     old=re.search(r'(<tr><td class="pc">40%</td><td>At the time of confirmation</td></tr>\s*<tr><td class="pc">40%</td><td>One month before the tour date</td></tr>\s*<tr><td class="pc">20%</td><td>15 days before the tour date</td></tr>)',terms_x)
     assert old, 'policy rows not found'
@@ -295,4 +299,8 @@ if Q.get('itinerary_only'):
     sheets=[s1,s2,s3,s_v,s7]
 else:
     sheets=[s1,s2,s3,s4,services,s6,s7]
-open(OUT,'w').write(head+'<body>\n'+'\n'.join(sheets)+'\n</body></html>\n')
+_html=head+'<body>\n'+'\n'.join(sheets)+'\n</body></html>\n'
+if Q.get('lang')=='es':
+    from i18n_es import ES
+    for _a,_b in ES: _html=_html.replace(_a,_b)
+open(OUT,'w').write(_html)
