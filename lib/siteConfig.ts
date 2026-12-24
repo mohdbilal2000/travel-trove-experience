@@ -50,7 +50,7 @@ export const siteConfig = {
   // ── Reputation (keep in sync with the Google Business Profile) ────────────
   // `checked` is the day these figures were last read off the Google Business Profile (ISO).
   // Run `node marketing/scripts/gbp-check.mjs` to compare these with the live listing.
-  rating: { value: "4.9", count: "448", best: "5", checked: "2026-12-22" },
+  rating: { value: "4.9", count: "449", best: "5", checked: "2026-12-24" },
   // Company-supplied marketing figure (not independently verifiable from the GBP).
   stats: { travellersGuided: "15,000+" },
 
