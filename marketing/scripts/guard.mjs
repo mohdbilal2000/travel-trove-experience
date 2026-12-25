@@ -81,7 +81,12 @@ function checkBlog(file, fmText, body) {
   for (const l of links) if (!routeOk(l)) report(file, "ERROR", `internal link ${l} does not resolve to a page`);
   if (!/^##\s+FAQ\s*$/m.test(body)) report(file, "ERROR", `needs a "## FAQ" section with ### questions`);
   if (/[\u{1F300}-\u{1FAFF}\u2705\u274C]/u.test(body)) report(file, "WARN", `contains emoji; keep articles plain`);
-  if (/\b(in conclusion|in today's fast-paced|unlock the|delve|tapestry|bustling)\b/i.test(body)) report(file, "WARN", `contains stock AI phrasing; rewrite in a concrete voice`);
+  // House style: nothing that reads as machine-written. Quoted text, links and URLs are left out of the check.
+  const prose = body.replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, "").replace(/"[^"\n]*"/g, '""').replace(/\u201C[^\u201D\n]*\u201D/g, '""');
+  if (/\u2014/.test(prose) || /\u2014/.test(fmText.replace(/https?:\/\/\S+/g, ""))) report(file, "ERROR", `contains an em dash; use a comma, colon or full stop`);
+  if (/!(?!\[)/.test(prose)) report(file, "ERROR", `contains an exclamation mark`);
+  const stock = prose.match(/\b(in conclusion|in today's fast-paced|unlock the|delve|tapestry|bustling|nestled|vibrant|hidden gems?|unforgettable|immerse|must-see|must-visit|embark|breathtaking|stunning|iconic|treasure trove|testament to|mesmeri[sz]ing|enchanting|seamless(ly)?|magical|majestic|world-class|plethora|myriad|unparalleled|captivating|timeless|wanderlust|pro tip|look no further|whether you(?:'re| are)|more than just|it is worth noting|rich (?:history|culture|heritage))\b/gi);
+  if (stock) report(file, "ERROR", `stock travel phrasing (${[...new Set(stock.map((x) => x.toLowerCase()))].join(", ")}); rewrite in a concrete voice`);
   if (/^author:/m.test(fmText) && !/^author:\s*Guide India Tours\s*$/m.test(fmText)) report(file, "ERROR", `author must be "Guide India Tours" (generated posts are not signed with a person's name)`);
 }
 

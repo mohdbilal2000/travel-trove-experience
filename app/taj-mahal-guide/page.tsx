@@ -119,7 +119,7 @@ export default function TajMahalGuide() {
                     <div>
                         <h2 className="text-3xl md:text-4xl font-display font-bold text-gray-900 mb-6">When to go</h2>
                         <p>
-                            The high season is October to March, when the weather is cool and clear. Visit at sunrise for the softest light, smallest crowds and the famous pink-to-gold color shift on the marble. Avoid Fridays &mdash; the monument is closed for prayers &mdash; and the harshest summer months of May and June.
+                            The high season is October to March, when the weather is cool and clear. Visit at sunrise for the softest light, smallest crowds and the famous pink-to-gold color shift on the marble. Avoid Fridays, when the monument is closed for general viewing, and the harshest summer months of May and June.
                         </p>
                         <p className="mt-4">See the full <Link href="/taj-mahal-best-time-to-visit" className="text-maroon-600 font-medium underline">month-by-month best time to visit</Link> breakdown.</p>
                     </div>

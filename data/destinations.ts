@@ -74,7 +74,7 @@ export const destinations: Destination[] = [
       },
       {
         question: "Is the Taj Mahal closed on any day?",
-        answer: "Yes, the Taj Mahal is closed every Friday for prayers. All other days it's open from sunrise to sunset."
+        answer: "Yes, the Taj Mahal is closed every Friday for general viewing. All other days it's open from sunrise to sunset."
       },
       {
         question: "How long does a Taj Mahal visit take?",
