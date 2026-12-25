@@ -50,7 +50,7 @@ export const agraPlans: TravelPlan[] = [
       },
       {
         question: "Is the Taj Mahal open on Fridays?",
-        answer: "The Taj Mahal is closed on Fridays for prayers. However, other monuments in Agra remain open and we can adjust the itinerary accordingly."
+        answer: "The Taj Mahal is closed on Fridays for general viewing. However, other monuments in Agra remain open and we can adjust the itinerary accordingly."
       },
       {
         question: "What if there's bad weather or unforeseen circumstances?",
@@ -211,7 +211,7 @@ export const agraPlans: TravelPlan[] = [
       },
       {
         question: "Is the Taj Mahal open on Fridays?",
-        answer: "The Taj Mahal is closed on Fridays for prayers. However, other monuments in Agra remain open and we can adjust the itinerary accordingly."
+        answer: "The Taj Mahal is closed on Fridays for general viewing. However, other monuments in Agra remain open and we can adjust the itinerary accordingly."
       }
     ]
   },

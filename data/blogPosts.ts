@@ -41,901 +41,7 @@ export interface BlogPost {
 }
 
 const handWrittenPosts: BlogPost[] = [
-  {
-    id: 1,
-    slug: "best-time-to-visit-golden-triangle",
-    title: "Best Time to Visit the Golden Triangle: A Complete Guide",
-    excerpt: "Discover the ideal seasons for exploring Delhi, Agra, and Jaipur. Learn about weather patterns, festivals, and crowd levels to plan your perfect trip.",
-    content: `The Golden Triangle—comprising Delhi, Agra, and Jaipur—is India's most popular tourist circuit. Choosing the right time to visit can make or break your experience. Here's everything you need to know.
-
-## October to March: Peak Season
-
-**Weather**: Pleasant and dry, with temperatures ranging from 10°C to 25°C (50°F to 77°F). This is the most comfortable time for sightseeing.
-
-**Pros**:
-- Ideal weather for outdoor activities
-- Clear skies perfect for photography
-- All monuments accessible
-- Comfortable for walking tours
-
-**Cons**:
-- Higher prices for hotels and tours
-- More crowds at popular sites
-- Advance booking required
-
-## April to June: Summer Season
-
-**Weather**: Hot and dry, with temperatures reaching 40-45°C (104-113°F) during peak hours.
-
-**Pros**:
-- Lower prices
-- Fewer crowds
-- Early morning and evening tours are still pleasant
-
-**Cons**:
-- Extremely hot midday hours
-- Limited outdoor activities
-- Higher risk of heat exhaustion
-
-## July to September: Monsoon Season
-
-**Weather**: Humid with moderate to heavy rainfall, temperatures around 25-35°C (77-95°F).
-
-**Pros**:
-- Lush green landscapes
-- Lower prices
-- Fewer tourists
-- Beautiful photography opportunities
-
-**Cons**:
-- Rain can disrupt outdoor plans
-- High humidity
-- Some areas may be inaccessible
-
-## Planning Tips
-
-1. **Book Early**: For October-March, book hotels and guides 2-3 months in advance
-2. **Morning Tours**: Start early (6-7 AM) to avoid crowds and heat
-3. **Festival Calendar**: Check for major festivals like Diwali, Holi, or Pushkar Fair
-4. **Flexible Itinerary**: Keep buffer days for weather-related changes
-
-## Recommended Tours
-
-Our **Golden Triangle Essential** tour is perfect for first-time visitors, while the **Luxury Golden Triangle** offers premium experiences during peak season.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-01-15",
-    image: "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
-    category: "Travel Tips",
-    tags: ["Golden Triangle", "Weather", "Planning", "Delhi", "Agra", "Jaipur"],
-    relatedPlans: [1, 2, 4],
-    relatedDestinations: ["Delhi", "Agra", "Jaipur"]
-  },
-  {
-    id: 2,
-    slug: "taj-mahal-visiting-guide",
-    title: "Visiting the Taj Mahal: Everything You Need to Know",
-    excerpt: "Complete guide to visiting the Taj Mahal, including best times, ticket prices, photography tips, and what to expect during your visit.",
-    content: `The Taj Mahal is one of the world's most iconic monuments. Here's your complete guide to making the most of your visit.
-
-## Best Time to Visit
-
-**Sunrise (6:00 AM - 7:00 AM)**: 
-- Fewest crowds
-- Best lighting for photography
-- Cooler temperatures
-- Magical morning atmosphere
-
-**Sunset (5:00 PM - 6:00 PM)**:
-- Beautiful golden light
-- Moderate crowds
-- Pleasant weather
-
-**Avoid**: Midday (11 AM - 3 PM) due to crowds and heat
-
-## Ticket Information
-
-- **Foreign Tourists**: ₹1,100 (approximately $15)
-- **Indian Citizens**: ₹50
-- **Children under 15**: Free
-- **VIP Entry**: Available for faster access
-
-**Note**: Taj Mahal is closed on Fridays for prayers.
-
-## What to Bring
-
-- Valid ID (passport for foreigners)
-- Camera (video cameras require separate ticket)
-- Comfortable walking shoes
-- Water bottle
-- Sunscreen and hat
-- Cash for tickets and tips
-
-## Photography Tips
-
-1. **Main Platform**: Best view of the mausoleum
-2. **Marble Benches**: Classic photo spot
-3. **Reflection Pool**: Stunning mirror effect
-4. **Sunrise/Sunset**: Golden hour lighting
-5. **Avoid**: Tripods require special permission
-
-## Inside the Taj Mahal
-
-- **Main Mausoleum**: Contains the cenotaphs of Shah Jahan and Mumtaz Mahal
-- **Marble Inlay Work**: Intricate pietra dura designs
-- **Symmetrical Gardens**: Persian-style charbagh layout
-- **Mosque**: Red sandstone structure on the west side
-
-## Our Recommended Tours
-
-Our **Same Day Agra Tour** includes early morning Taj Mahal visit with expert guide, ensuring you get the best experience. The **Luxury Agra Tour** offers VIP entry and premium amenities.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-01-20",
-    image: "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
-    category: "Destinations",
-    tags: ["Taj Mahal", "Agra", "UNESCO", "Photography", "History"],
-    relatedPlans: [23, 24, 25],
-    relatedDestinations: ["Agra"]
-  },
-  {
-    id: 3,
-    slug: "golden-triangle-on-budget",
-    title: "Golden Triangle on a Budget: Money-Saving Tips",
-    excerpt: "Explore Delhi, Agra, and Jaipur without breaking the bank. Practical tips for budget travelers including accommodation, transportation, and tour options.",
-    content: `Traveling the Golden Triangle doesn't have to be expensive. Here are proven strategies to experience India's most iconic circuit on a budget.
-
-## Budget Accommodation Options
-
-**Delhi**:
-- Paharganj area: Budget hotels ($15-30/night)
-- Hostels: Dorm beds from $5-10/night
-- Guesthouses: Private rooms $20-40/night
-
-**Agra**:
-- Budget hotels near Taj Mahal: $25-50/night
-- Local guesthouses: $15-30/night
-
-**Jaipur**:
-- Old City area: Heritage havelis converted to hotels ($30-60/night)
-- Budget hotels: $20-40/night
-
-## Transportation Savings
-
-1. **Train Travel**: Book in advance for 50-70% savings vs. flights
-2. **Shared Taxis**: Split costs with other travelers
-3. **Public Buses**: Very affordable but less comfortable
-4. **Auto-rickshaws**: Negotiate fares before boarding
-
-## Food Budget Tips
-
-- **Street Food**: Authentic and affordable ($1-3 per meal)
-- **Local Restaurants**: Avoid tourist areas (save 50-70%)
-- **Hotel Breakfast**: Often included, fill up for the day
-- **Water**: Buy bottled water in bulk
-
-## Tour Options
-
-**Budget-Friendly Tours**:
-- **Basic Guide Service**: $12-20 per monument
-- **Group Tours**: Share costs with other travelers
-- **Half-Day Tours**: Focus on key attractions
-
-**Our Budget Options**:
-- **Basic Tour Package**: Essential services at affordable rates
-- **Group Tours**: Reduced per-person costs
-- **Custom Itineraries**: Tailored to your budget
-
-## Money-Saving Strategies
-
-1. **Travel Off-Season**: April-June and July-September offer 30-50% savings
-2. **Book in Advance**: Early bookings get better rates
-3. **Combine Services**: Package deals save money
-4. **Skip Premium Options**: Basic tours cover all essentials
-5. **Local Guides**: Often more affordable than large tour companies
-
-## What You Can't Skip
-
-Even on a budget, don't miss:
-- Taj Mahal entry ticket (worth every rupee)
-- Professional guide for historical context
-- Comfortable transportation between cities
-- Basic safety and security
-
-## Sample Budget Breakdown
-
-**5-Day Golden Triangle (Per Person)**:
-- Accommodation: $100-150
-- Transportation: $80-120
-- Food: $50-80
-- Tours & Guides: $100-150
-- Entry Tickets: $50-70
-- **Total: $380-570**
-
-Our **Golden Triangle Essential** package offers excellent value with all essentials included.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-02-01",
-    image: "/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg",
-    category: "Travel Tips",
-    tags: ["Budget Travel", "Golden Triangle", "Money Saving", "Tips"],
-    relatedPlans: [1, 4, 5],
-    relatedDestinations: ["Delhi", "Agra", "Jaipur"]
-  },
-  {
-    id: 4,
-    slug: "delhi-travel-guide-complete-itinerary",
-    title: "Delhi Travel Guide: Complete 3-Day Itinerary",
-    excerpt: "Explore India's capital city with our comprehensive guide covering historical monuments, markets, food, and cultural experiences in Delhi.",
-    content: `Delhi, India's capital, is a fascinating blend of ancient history and modern development. This guide will help you make the most of your visit to this vibrant city.
-
-## Day 1: Old Delhi Heritage
-
-**Morning (8:00 AM - 12:00 PM)**:
-- **Red Fort**: Start your day at this UNESCO World Heritage site, the former residence of Mughal emperors
-- **Jama Masjid**: Visit India's largest mosque, built by Shah Jahan
-- **Chandni Chowk**: Explore the bustling old market, perfect for street food
-
-**Afternoon (12:00 PM - 4:00 PM)**:
-- **Lunch**: Try authentic Mughlai cuisine at Karim's or Al Jawahar
-- **Raj Ghat**: Pay respects at Mahatma Gandhi's memorial
-- **India Gate**: Iconic war memorial and popular evening spot
-
-**Evening (4:00 PM - 8:00 PM)**:
-- **Connaught Place**: Modern shopping and dining district
-- **Dinner**: Experience fine dining or street food in CP
-
-## Day 2: New Delhi & Culture
-
-**Morning (9:00 AM - 1:00 PM)**:
-- **Qutub Minar**: Marvel at the world's tallest brick minaret
-- **Lotus Temple**: Beautiful Bahá'í House of Worship
-- **Humayun's Tomb**: Precursor to the Taj Mahal
-
-**Afternoon (1:00 PM - 5:00 PM)**:
-- **Lunch**: South Indian or Continental cuisine
-- **National Museum**: Explore India's rich history and culture
-- **Lodi Gardens**: Peaceful park with historical tombs
-
-**Evening (5:00 PM - 9:00 PM)**:
-- **Khan Market**: Upscale shopping and dining
-- **Cultural Show**: Watch traditional dance or music performance
-
-## Day 3: Markets & Modern Delhi
-
-**Morning (9:00 AM - 1:00 PM)**:
-- **Akshardham Temple**: Stunning modern Hindu temple complex
-- **Dilli Haat**: Open-air market showcasing crafts from all over India
-
-**Afternoon (1:00 PM - 5:00 PM)**:
-- **Lunch**: Regional Indian cuisine
-- **Shopping**: Visit Sarojini Nagar or Janpath for budget shopping
-- **Gurudwara Bangla Sahib**: Beautiful Sikh temple with community kitchen
-
-**Evening (5:00 PM - 9:00 PM)**:
-- **Hauz Khas Village**: Trendy area with cafes, bars, and boutiques
-- **Dinner**: Modern Indian or international cuisine
-
-## Essential Tips
-
-- **Transportation**: Use metro for efficient travel, auto-rickshaws for short distances
-- **Best Time**: October to March for pleasant weather
-- **Safety**: Be cautious with street food, drink bottled water
-- **Bargaining**: Negotiate prices at markets, but be respectful
-- **Dress Code**: Modest clothing recommended, especially at religious sites
-
-## Must-Try Foods
-
-- **Street Food**: Chaat, parathas, kebabs
-- **Mughlai**: Biryani, kebabs, butter chicken
-- **Sweets**: Jalebi, gulab jamun, kulfi
-
-## Our Recommended Tours
-
-Our **Delhi City Tour** covers all major attractions with expert guides. The **Delhi Food Tour** is perfect for food enthusiasts wanting to explore local cuisine.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-02-15",
-    image: "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
-    category: "Destinations",
-    tags: ["Delhi", "Itinerary", "Travel Guide", "Heritage", "Culture"],
-    relatedPlans: [1, 2, 4],
-    relatedDestinations: ["Delhi"]
-  },
-  {
-    id: 5,
-    slug: "jaipur-pink-city-complete-guide",
-    title: "Jaipur: The Pink City - Complete Travel Guide",
-    excerpt: "Discover Jaipur's royal palaces, vibrant bazaars, and rich culture. Your complete guide to exploring Rajasthan's capital city.",
-    content: `Jaipur, known as the Pink City, is the capital of Rajasthan and a treasure trove of royal heritage, colorful markets, and architectural wonders.
-
-## Top Attractions
-
-**Amber Fort**:
-- Majestic hilltop fort with stunning architecture
-- Elephant or jeep ride to the entrance
-- Light and sound show in the evenings
-- Best visited early morning to avoid crowds
-
-**City Palace**:
-- Still home to the royal family
-- Museum showcasing royal artifacts
-- Beautiful courtyards and gardens
-- Combination ticket includes Jantar Mantar
-
-**Hawa Mahal (Palace of Winds)**:
-- Iconic five-story facade with 953 windows
-- Built for royal women to observe street festivals
-- Best photographed from outside in morning light
-- Small museum inside
-
-**Jantar Mantar**:
-- UNESCO World Heritage site
-- Ancient astronomical observatory
-- Largest stone sundial in the world
-- Fascinating for science and history enthusiasts
-
-## Shopping in Jaipur
-
-**Johari Bazaar**:
-- Traditional jewelry and gemstones
-- Authentic Rajasthani handicrafts
-- Best for silver and gold jewelry
-
-**Bapu Bazaar**:
-- Textiles, leather goods, and souvenirs
-- Great for bargaining
-- Traditional Rajasthani fabrics
-
-**Tripolia Bazaar**:
-- Lac bangles and traditional items
-- Local crafts and artifacts
-- Authentic Rajasthani products
-
-## Cultural Experiences
-
-**Traditional Dance & Music**:
-- Chokhi Dhani: Cultural village experience
-- Evening performances at heritage hotels
-- Traditional Rajasthani folk music
-
-**Cuisine**:
-- **Dal Baati Churma**: Traditional Rajasthani meal
-- **Laal Maas**: Spicy mutton curry
-- **Gatte ki Sabzi**: Gram flour dumplings
-- **Rajasthani Thali**: Complete traditional meal
-
-## Best Time to Visit
-
-**October to March**: Ideal weather, perfect for sightseeing
-**April to June**: Hot but fewer crowds, early morning tours recommended
-**July to September**: Monsoon season, lush green landscapes
-
-## Transportation Tips
-
-- **Auto-rickshaws**: Negotiate fares before boarding
-- **Taxis**: Pre-paid taxis available at railway station and airport
-- **Local Buses**: Affordable but can be crowded
-- **Car Rental**: Best for day trips to nearby attractions
-
-## Day Trip Options
-
-**Nahargarh Fort**: Panoramic views of Jaipur city
-**Jaigarh Fort**: Home to the world's largest cannon
-**Galtaji Temple**: Monkey temple with natural springs
-**Sisodia Rani Garden**: Beautiful Mughal-style gardens
-
-## Photography Tips
-
-- **Golden Hour**: Best lighting at sunrise and sunset
-- **Amber Fort**: Early morning for fewer crowds and better light
-- **Hawa Mahal**: Morning light from the front
-- **City Palace**: Afternoon light in courtyards
-- **Markets**: Vibrant colors best captured in natural light
-
-## Our Recommended Tours
-
-Our **Jaipur City Tour** covers all major attractions with expert local guides. The **Jaipur Heritage Walk** takes you through the old city's narrow lanes and hidden gems. For a royal experience, try our **Luxury Jaipur Tour** with palace visits and traditional dining.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-02-20",
-    image: "/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg",
-    category: "Destinations",
-    tags: ["Jaipur", "Rajasthan", "Pink City", "Heritage", "Palaces"],
-    relatedPlans: [1, 2, 4],
-    relatedDestinations: ["Jaipur"]
-  },
-  {
-    id: 6,
-    slug: "agra-beyond-taj-mahal",
-    title: "Agra Beyond the Taj Mahal: Hidden Gems & Local Experiences",
-    excerpt: "Discover Agra's lesser-known attractions, local markets, street food, and authentic experiences beyond the iconic Taj Mahal.",
-    content: `While the Taj Mahal is Agra's crown jewel, the city has much more to offer. Explore hidden gems, local culture, and authentic experiences.
-
-## Beyond the Taj Mahal
-
-**Agra Fort**:
-- UNESCO World Heritage site
-- Red sandstone fort with Mughal architecture
-- Views of Taj Mahal from certain points
-- Rich history of Mughal emperors
-
-**Fatehpur Sikri**:
-- Abandoned Mughal city, 40 km from Agra
-- Buland Darwaza: Grand entrance gate
-- Jama Masjid and tomb of Salim Chishti
-- Day trip destination
-
-**Itimad-ud-Daulah (Baby Taj)**:
-- Often called the "Baby Taj"
-- Beautiful marble inlay work
-- Less crowded, peaceful atmosphere
-- Precursor to Taj Mahal's design
-
-**Mehtab Bagh**:
-- Moonlight Garden across from Taj Mahal
-- Best sunset views of the monument
-- Perfect for photography
-- Peaceful evening visit
-
-## Local Markets & Shopping
-
-**Sadar Bazaar**:
-- Agra's main shopping area
-- Marble handicrafts and souvenirs
-- Leather goods and textiles
-- Great for bargaining
-
-**Kinari Bazaar**:
-- Traditional market near Jama Masjid
-- Local crafts and artifacts
-- Authentic Agra experiences
-- Street food vendors
-
-**Taj Ganj**:
-- Area near Taj Mahal
-- Marble inlay work shops
-- Traditional crafts
-- Tourist-friendly but authentic
-
-## Street Food & Local Cuisine
-
-**Must-Try Foods**:
-- **Bedai with Jalebi**: Traditional breakfast
-- **Petha**: Agra's famous sweet
-- **Mughlai Cuisine**: Kebabs, biryani, curries
-- **Street Chaat**: Various types of savory snacks
-
-**Best Food Areas**:
-- Sadar Bazaar for local restaurants
-- Taj Ganj for tourist-friendly options
-- Kinari Bazaar for authentic street food
-
-## Cultural Experiences
-
-**Marble Inlay Workshops**:
-- See artisans create intricate designs
-- Learn about traditional craftsmanship
-- Purchase authentic marble items
-- Support local artisans
-
-**Traditional Music**:
-- Evening performances at heritage hotels
-- Local cultural shows
-- Classical Indian music
-
-**Local Festivals**:
-- Taj Mahotsav: Annual cultural festival
-- Check local calendar for events
-- Experience traditional celebrations
-
-## Photography Spots
-
-**Best Views of Taj Mahal**:
-- Mehtab Bagh at sunset
-- Agra Fort from certain points
-- Yamuna River bank
-- Early morning from main entrance
-
-**Hidden Photography Gems**:
-- Itimad-ud-Daulah for architecture
-- Akbar's Tomb in Sikandra
-- Local markets for street photography
-- Rural areas around Agra
-
-## Day Trip Options
-
-**Fatehpur Sikri**: 40 km, half-day trip
-**Mathura**: Birthplace of Lord Krishna, 60 km
-**Vrindavan**: Temple town, 70 km
-**Bharatpur Bird Sanctuary**: 60 km, nature lovers
-
-## Local Tips
-
-- **Best Time**: Early morning (6-8 AM) for Taj Mahal
-- **Avoid Fridays**: Taj Mahal closed for prayers
-- **Bargaining**: Expected in markets, be respectful
-- **Guides**: Hire authorized guides for better experience
-- **Respect**: Dress modestly, remove shoes at religious sites
-
-## Our Recommended Tours
-
-Our **Agra City Tour** covers Taj Mahal, Agra Fort, and local markets. The **Agra Heritage Walk** explores hidden gems and local culture. For a complete experience, try our **Agra Food Tour** to taste authentic local cuisine.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-03-01",
-    image: "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
-    category: "Destinations",
-    tags: ["Agra", "Taj Mahal", "Heritage", "Local Culture", "Food"],
-    relatedPlans: [23, 24, 25],
-    relatedDestinations: ["Agra"]
-  },
-  {
-    id: 7,
-    slug: "india-travel-etiquette-culture-guide",
-    title: "India Travel Etiquette & Culture Guide: Do's and Don'ts",
-    excerpt: "Essential cultural etiquette guide for travelers visiting India. Learn about customs, traditions, and respectful behavior for a smooth journey.",
-    content: `Understanding Indian culture and etiquette will enhance your travel experience and help you connect with locals respectfully.
-
-## General Etiquette
-
-**Greetings**:
-- **Namaste**: Traditional greeting with folded hands
-- Handshakes are acceptable in urban areas
-- Avoid physical contact with opposite gender in traditional settings
-- Remove shoes before entering homes and temples
-
-**Dress Code**:
-- **Modest Clothing**: Cover shoulders and knees, especially at religious sites
-- **Temples**: Remove leather items, dress conservatively
-- **Hotels & Restaurants**: Casual but respectful
-- **Rural Areas**: More conservative dress expected
-
-## Religious Sites
-
-**Temples**:
-- Remove shoes and socks before entering
-- No photography in inner sanctums
-- Don't point feet toward deities
-- Women may need to cover head in some temples
-- Follow clockwise direction for circumambulation
-
-**Mosques**:
-- Remove shoes before entering
-- Women should cover head and wear long clothing
-- Avoid visiting during prayer times
-- Maintain silence and respect
-
-**Gurudwaras (Sikh Temples)**:
-- Cover head (scarves provided)
-- Remove shoes
-- Wash hands and feet
-- Participate in langar (community meal) respectfully
-
-## Food & Dining
-
-**Dining Etiquette**:
-- **Right Hand**: Use right hand for eating (if eating with hands)
-- **Left Hand**: Considered unclean, avoid using for eating
-- **Sharing**: It's common to share dishes
-- **Tipping**: 10-15% in restaurants, small amounts for services
-
-**Food Customs**:
-- Many Indians are vegetarian
-- Beef is prohibited in most of India
-- Pork is avoided by Muslims
-- Always ask about ingredients if you have dietary restrictions
-
-**Street Food**:
-- Choose busy vendors (high turnover)
-- Watch food being prepared
-- Avoid raw vegetables and ice
-- Drink bottled or filtered water
-
-## Photography
-
-**Rules**:
-- Ask permission before photographing people
-- No photography at some religious sites
-- Pay fees for professional photography
-- Respect "No Photography" signs
-
-**Best Practices**:
-- Be discreet with camera
-- Offer to share photos with subjects
-- Respect privacy in rural areas
-- Don't photograph military installations
-
-## Communication
-
-**Language**:
-- English is widely spoken in tourist areas
-- Learn basic Hindi phrases (hello, thank you, please)
-- Use gestures respectfully
-- Be patient with language barriers
-
-**Body Language**:
-- **Head Shake**: Side-to-side means "yes" or "okay"
-- **Pointing**: Use whole hand, not single finger
-- **Feet**: Don't point feet at people or religious objects
-- **Public Displays**: Avoid PDA, especially in traditional areas
-
-## Money & Tipping
-
-**Currency**:
-- Indian Rupee (INR)
-- Carry cash for small purchases
-- Credit cards accepted in major establishments
-- ATMs widely available in cities
-
-**Tipping**:
-- **Restaurants**: 10-15%
-- **Guides**: ₹200-500 per day
-- **Drivers**: ₹100-300 per day
-- **Hotel Staff**: ₹50-100 for services
-- **Temple Priests**: Small donation (₹10-50)
-
-## Shopping & Bargaining
-
-**Bargaining**:
-- Expected in markets and with street vendors
-- Start at 50-60% of asking price
-- Be friendly and respectful
-- Know when to walk away
-- Fixed prices in malls and branded stores
-
-**What to Buy**:
-- Handicrafts and textiles
-- Spices and teas
-- Jewelry and gemstones
-- Traditional clothing
-- Local artwork
-
-## Health & Safety
-
-**Water**:
-- Drink only bottled or filtered water
-- Avoid ice in drinks
-- Use bottled water for brushing teeth
-- Be cautious with street food
-
-**Food Safety**:
-- Eat hot, freshly cooked food
-- Avoid raw salads and unpeeled fruits
-- Choose busy restaurants
-- Trust your instincts
-
-**Health Precautions**:
-- Get necessary vaccinations
-- Carry basic medications
-- Use mosquito repellent
-- Stay hydrated
-
-## Transportation
-
-**Public Transport**:
-- Metro systems in major cities
-- Auto-rickshaws: Negotiate fare before boarding
-- Taxis: Use app-based services or pre-paid
-- Trains: Book in advance for long distances
-
-**Behavior**:
-- Women's compartments available on metro
-- Be patient with delays
-- Keep belongings secure
-- Follow local customs
-
-## Our Tips for Respectful Travel
-
-1. **Learn Basic Phrases**: Namaste, dhanyavad (thank you), kripya (please)
-2. **Respect Local Customs**: Observe and follow local practices
-3. **Be Patient**: Things may take longer than expected
-4. **Stay Curious**: Ask questions respectfully
-5. **Support Local**: Buy from local artisans and businesses
-
-## Our Recommended Tours
-
-Our **Cultural Immersion Tours** include etiquette guidance and local experiences. All our guides are trained to help you navigate cultural differences respectfully.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-03-10",
-    image: "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
-    category: "Travel Tips",
-    tags: ["Culture", "Etiquette", "Travel Tips", "India", "Respect"],
-    relatedPlans: [1, 2, 4],
-    relatedDestinations: ["Delhi", "Agra", "Jaipur"]
-  },
-  {
-    id: 8,
-    slug: "photography-tips-golden-triangle",
-    title: "Photography Tips for Golden Triangle: Capturing Perfect Shots",
-    excerpt: "Professional photography tips for capturing stunning images of the Golden Triangle's iconic monuments, markets, and landscapes.",
-    content: `The Golden Triangle offers incredible photography opportunities. Here's how to capture stunning images of India's most photogenic destinations.
-
-## Taj Mahal Photography
-
-**Best Times**:
-- **Sunrise (6:00-7:00 AM)**: Fewest crowds, soft golden light
-- **Sunset (5:00-6:00 PM)**: Beautiful warm tones, fewer people
-- **Full Moon**: Magical nighttime shots (limited access)
-
-**Best Angles**:
-- **Main Platform**: Classic front view
-- **Marble Benches**: Iconic photo spot
-- **Reflection Pool**: Mirror effect
-- **Side Views**: Less common perspectives
-- **From Agra Fort**: Distant view across Yamuna
-
-**Tips**:
-- Arrive 30 minutes before sunrise
-- Use wide-angle lens for full monument
-- Bring telephoto for details
-- Avoid midday harsh light
-- Check weather for clear skies
-
-## Delhi Photography
-
-**Red Fort**:
-- Early morning for fewer crowds
-- Capture architectural details
-- Wide shots of the complex
-- People for scale
-
-**Qutub Minar**:
-- Low angle for dramatic effect
-- Include surrounding ruins
-- Golden hour for warm tones
-- Details of intricate carvings
-
-**Street Photography**:
-- **Chandni Chowk**: Vibrant market scenes
-- **Old Delhi**: Narrow lanes and local life
-- **Markets**: Colorful stalls and vendors
-- Always ask permission for portraits
-
-## Jaipur Photography
-
-**Amber Fort**:
-- Sunrise from outside for dramatic lighting
-- Interior courtyards in soft light
-- Elephant rides for unique shots
-- Panoramic views from top
-
-**Hawa Mahal**:
-- Morning light from front
-- Street-level view is classic
-- Details of windows and facade
-- Include rickshaws and people for context
-
-**City Palace**:
-- Courtyards in afternoon light
-- Architectural details
-- Museum artifacts (if allowed)
-- Blend of old and new
-
-## Market Photography
-
-**Tips**:
-- **Early Morning**: Best light, fewer crowds
-- **Ask Permission**: Always for portraits
-- **Wide Shots**: Capture atmosphere
-- **Details**: Spices, textiles, crafts
-- **People**: Candid moments, with permission
-
-**Best Markets**:
-- **Chandni Chowk, Delhi**: Bustling, colorful
-- **Johari Bazaar, Jaipur**: Jewelry and crafts
-- **Sadar Bazaar, Agra**: Local life
-
-## Equipment Recommendations
-
-**Essential Gear**:
-- **Wide-Angle Lens**: For monuments and architecture
-- **Telephoto Lens**: For details and distant shots
-- **Tripod**: For low-light and long exposures
-- **Polarizing Filter**: Reduce glare, enhance colors
-- **Extra Batteries**: Power can be unreliable
-
-**Protection**:
-- Dust covers for equipment
-- UV filters for lens protection
-- Weather-sealed camera if possible
-- Backup storage cards
-
-## Lighting Tips
-
-**Golden Hour**:
-- Best time: Sunrise and sunset
-- Warm, soft light
-- Long shadows for drama
-- Reduced crowds
-
-**Blue Hour**:
-- After sunset, before dark
-- Beautiful sky colors
-- City lights beginning to show
-- Great for monuments
-
-**Midday**:
-- Harsh light, avoid if possible
-- Use shadows creatively
-- Focus on details and interiors
-- Overexpose slightly for bright scenes
-
-## Composition Techniques
-
-**Rule of Thirds**:
-- Place subjects off-center
-- Use grid lines in viewfinder
-- Create visual interest
-
-**Leading Lines**:
-- Use paths, roads, architecture
-- Guide viewer's eye
-- Create depth
-
-**Framing**:
-- Use arches, windows, doorways
-- Natural frames for subjects
-- Add depth to images
-
-**Symmetry**:
-- Taj Mahal is perfect for this
-- Architectural symmetry
-- Reflections in water
-
-## People Photography
-
-**Portraits**:
-- Always ask permission
-- Respect cultural sensitivities
-- Use natural light when possible
-- Show respect and gratitude
-
-**Candid Shots**:
-- Be discreet and respectful
-- Capture daily life
-- Street scenes and markets
-- Cultural activities
-
-**Cultural Events**:
-- Festivals and celebrations
-- Traditional performances
-- Religious ceremonies (with permission)
-- Local customs and traditions
-
-## Post-Processing Tips
-
-**Basic Adjustments**:
-- Enhance colors and contrast
-- Adjust exposure and shadows
-- Correct white balance
-- Sharpen images
-
-**Style**:
-- Warm tones for golden hour
-- Vibrant colors for markets
-- Black and white for architecture
-- HDR for high contrast scenes
-
-## Legal & Ethical Considerations
-
-**Restrictions**:
-- Some sites prohibit photography
-- Tripods may require permits
-- Professional shoots need permission
-- Respect "No Photography" signs
-
-**Ethics**:
-- Ask before photographing people
-- Don't exploit poverty or hardship
-- Respect religious sites
-- Be culturally sensitive
-
-## Our Photography Tours
-
-Our **Photography-Focused Tours** are led by professional photographers who know the best spots and times. We provide guidance on equipment, techniques, and getting the perfect shot while respecting local customs.`,
-    author: "Avneesh Dixit",
-    publishedDate: "2024-03-15",
-    image: "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
-    category: "Travel Tips",
-    tags: ["Photography", "Taj Mahal", "Travel Tips", "Golden Triangle", "Photography Tips"],
-    relatedPlans: [1, 2, 4],
-    relatedDestinations: ["Delhi", "Agra", "Jaipur"]
-  },
+  // Posts 1 to 8 (2024) were rewritten from official sources and now live in content/blog/*.md.
   {
     id: 9,
     slug: "delhi-to-agra-distance-and-travel-time",
@@ -1016,7 +122,7 @@ Sources, read on ${ROUTE_CHECKED_LABEL}: the [Yamuna Expressway authority](${rou
     quickAnswer: "Plan a minimum of four days for the Golden Triangle. That covers Delhi, a Taj Mahal visit in Agra and the main sights of Jaipur without rushing between cities. Five to seven days lets you add a Taj sunrise, Fatehpur Sikri and a slower pace; anything under four days means cutting sights or spending most of the trip in the car.",
     keyTakeaways: [
       `The three cities form a triangle of roughly ${centralKm} to 270 km per side, so every city change is a half day of driving.`,
-      "4 days: the classic circuit — Delhi (1), Agra (1), Jaipur (1), plus a transit day.",
+      "4 days: the classic circuit: Delhi (1), Agra (1), Jaipur (1), plus a transit day.",
       "5–6 days: adds a second Delhi day or a relaxed Agra sunrise and Fatehpur Sikri.",
       "7+ days: room for Ranthambore tigers, Udaipur or Varanasi as an extension.",
       "1 day: a same-day Agra tour from Delhi is possible; the full triangle is not.",
@@ -1045,10 +151,10 @@ Delhi sightseeing on day one, drive to Agra and see the Taj Mahal and Agra Fort 
 
 This is the itinerary most first-time visitors take:
 
-1. **Delhi** — Old and New Delhi: Jama Masjid, Red Fort, Humayun's Tomb, Qutub Minar, India Gate
-2. **Delhi to Agra** — morning drive, Agra Fort and Mehtab Bagh for the sunset view of the Taj
-3. **Agra to Jaipur** — Taj Mahal at sunrise, then drive to Jaipur via Fatehpur Sikri
-4. **Jaipur** — Amber Fort, City Palace, Jantar Mantar, Hawa Mahal, then depart from Jaipur airport or drive back to Delhi
+1. **Delhi**: Old and New Delhi: Jama Masjid, Red Fort, Humayun's Tomb, Qutub Minar, India Gate
+2. **Delhi to Agra**: morning drive, Agra Fort and Mehtab Bagh for the sunset view of the Taj
+3. **Agra to Jaipur**: Taj Mahal at sunrise, then drive to Jaipur via Fatehpur Sikri
+4. **Jaipur**: Amber Fort, City Palace, Jantar Mantar, Hawa Mahal, then depart from Jaipur airport or drive back to Delhi
 
 Four days gives you the sunrise Taj visit, which is the single thing guests remember most, without any city feeling like a drive-through.
 
@@ -1060,9 +166,9 @@ Add a second Delhi day (the city genuinely needs it), a free evening in Agra, or
 
 With a week you can bolt on a fourth destination without touching the core circuit:
 
-- **Ranthambore** — tiger safaris, 3.5 hours from Jaipur
-- **Udaipur** — the lake city, a short flight or a long drive from Jaipur
-- **Varanasi** — the Ganges ghats, by flight from Delhi or Jaipur
+- **Ranthambore**: tiger safaris, 3.5 hours from Jaipur
+- **Udaipur**: the lake city, a short flight or a long drive from Jaipur
+- **Varanasi**: the Ganges ghats, by flight from Delhi or Jaipur
 
 ## Our recommendation
 
@@ -1221,11 +327,11 @@ If you have a specific concern about your trip, [ask us on WhatsApp](https://wa.
     faqQuestion: "Do I need a visa to visit India?",
     quickAnswer: "Almost every foreign national needs a visa for India, and most can apply for an e-Tourist Visa online at indianvisaonline.gov.in without visiting an embassy. It is offered in 30-day, one-year and five-year versions. Apply at least four days before your flight (a week or more is safer), and carry a printout of the approval to show at immigration.",
     keyTakeaways: [
-      "Apply only at the official portal, indianvisaonline.gov.in — copycat sites charge large mark-ups.",
+      "Apply only at the official portal, indianvisaonline.gov.in. Copycat sites charge large mark-ups.",
       "Three e-Tourist options: 30 days (double entry), 1 year and 5 years (multiple entry).",
       "Your passport needs at least six months' validity and two blank pages.",
       "Apply at least 4 days before travel; most approvals arrive within 72 hours but allow a week.",
-      "Print the approval (ETA) and enter through a designated airport — Delhi and Jaipur both qualify.",
+      "Print the approval (ETA) and enter through a designated airport. Delhi and Jaipur both qualify.",
     ],
     content: `Sorting the visa is the one piece of Golden Triangle planning you have to do yourself, and it is easier than most people expect. This guide covers what our guests actually need to know; rules and fees change, so always confirm on the official portal before you apply.
 
@@ -1237,9 +343,9 @@ Nearly all foreign nationals need a visa to enter India. A small number of count
 
 The Indian e-Visa for tourism comes in three lengths:
 
-- **30-day e-Tourist Visa** — double entry, valid from the date of arrival
-- **1-year e-Tourist Visa** — multiple entry, with a limit on the length of each stay
-- **5-year e-Tourist Visa** — multiple entry, with the same per-stay limit
+- **30-day e-Tourist Visa**: double entry, valid from the date of arrival
+- **1-year e-Tourist Visa**: multiple entry, with a limit on the length of each stay
+- **5-year e-Tourist Visa**: multiple entry, with the same per-stay limit
 
 For a single Golden Triangle trip the 30-day visa is enough. If you think you will return within a year or two, the longer versions are often only slightly more expensive.
 
@@ -1249,7 +355,7 @@ For a single Golden Triangle trip the 30-day visa is enough. If you think you wi
 2. Complete the online form with your passport details, travel dates and a reference address in India (your first hotel is fine).
 3. Upload a passport-style photo and a scan of your passport's photo page.
 4. Pay the fee online. The amount depends on your nationality and the visa length.
-5. Wait for the approval email — the **Electronic Travel Authorisation (ETA)**.
+5. Wait for the approval email, the **Electronic Travel Authorisation (ETA)**.
 
 ## Timing
 
@@ -1269,7 +375,7 @@ Enter through a designated airport or seaport. **Delhi (DEL)** and **Jaipur (JAI
 - A printout of the ETA approval
 - Your return or onward ticket if asked
 
-Biometrics (fingerprints and a photo) are taken at the counter on first entry. Lines at Delhi can be long in the early hours when several long-haul flights land together, so build that into your first-day plan — we schedule airport pickups with this in mind.
+Biometrics (fingerprints and a photo) are taken at the counter on first entry. Lines at Delhi can be long in the early hours when several long-haul flights land together, so build that into your first-day plan. We schedule airport pickups with this in mind.
 
 ## Common mistakes we see
 
@@ -1278,7 +384,7 @@ Biometrics (fingerprints and a photo) are taken at the counter on first entry. L
 - Leaving it to the last 48 hours
 - Booking a Golden Triangle tour that starts the day you land, before immigration lines are accounted for
 
-Once the visa is done, everything else — the car, the guides, the tickets — is our job. If you are unsure whether your nationality qualifies for the e-Visa, message us and we will point you to the right page.`,
+Once the visa is done, everything else (the car, the guides, the tickets) is our job. If you are unsure whether your nationality qualifies for the e-Visa, message us and we will point you to the right page.`,
     author: "Avneesh Dixit",
     publishedDate: "2026-09-11",
     image: "/images/delhi/getty-images-7sJAG2dJVJo-unsplash.jpg",
@@ -1295,10 +401,10 @@ Once the visa is done, everything else — the car, the guides, the tickets — 
     faqQuestion: "How much should I tip my guide and driver in India?",
     quickAnswer: "Tipping is appreciated in India but entirely at your discretion. On a multi-day private tour, travelers commonly tip a guide ₹500–1,000 per day and a driver ₹300–500 per day, given in cash on the last day. In restaurants without a service charge, 5–10% is typical; hotel porters usually receive ₹50–100 per bag.",
     keyTakeaways: [
-      "Tips are a thank-you for good service, not an obligation — nobody will chase you for one.",
+      "Tips are a thank-you for good service, not an obligation. Nobody will chase you for one.",
       "Guide: ₹500–1,000 per day is common on a private tour; more for exceptional service.",
       "Driver: ₹300–500 per day, handed over at the final drop-off.",
-      "Tip in Indian rupees, in cash, directly to the person — not through the agency.",
+      "Tip in Indian rupees, in cash, directly to the person, not through the agency.",
       "Check restaurant bills for a service charge before adding a tip.",
     ],
     content: `Guests ask us about tipping almost as often as they ask about the Taj Mahal, usually with a slightly anxious "what is normal?" Here is the plain answer, from the people on the receiving end.
@@ -1341,7 +447,7 @@ Look at the bill first. Many mid-range and upscale restaurants add a **service c
 
 ## A note on our own team
 
-Our guides and drivers are paid properly for the tour whether or not you tip; your quote is not built on the assumption of gratuities. Tip if you were happy, in whatever amount feels right, and if something was not right, tell us instead — we would rather fix it than have you tip out of politeness.
+Our guides and drivers are paid properly for the tour whether or not you tip; your quote is not built on the assumption of gratuities. Tip if you were happy, in whatever amount feels right, and if something was not right, tell us instead. We would rather fix it than have you tip out of politeness.
 
 Planning your cash for the trip? Our guide to [cash, cards and ATMs in India](/blog/cash-cards-and-atms-in-india) explains how to keep enough small notes on hand.
 
@@ -1360,12 +466,12 @@ Planning a multi-day trip? See our private [Golden Triangle tours](/golden-trian
     title: "Cash, Cards and ATMs in India: What Actually Works for Tourists",
     excerpt: "Cards are widely accepted in hotels and larger shops, but India still runs on cash for autos, tips, small vendors and monument counters. Here is how to handle money on a Golden Triangle trip.",
     faqQuestion: "Can I use credit cards in India, or do I need cash?",
-    quickAnswer: "Both. Visa and Mastercard work at hotels, larger restaurants, malls and most tour operators, but you still need cash for auto-rickshaws, street vendors, tips and the cash-only counters at monument gates. Withdraw rupees from a bank ATM after you land — the rupee is a closed currency, so you cannot buy it at home, and airport exchange rates are poor.",
+    quickAnswer: "Both. Visa and Mastercard work at hotels, larger restaurants, malls and most tour operators, but you still need cash for auto-rickshaws, street vendors, tips and the cash-only counters at monument gates. Withdraw rupees from a bank ATM after you land. The rupee is a closed currency, so you cannot buy it at home, and airport exchange rates are poor.",
     keyTakeaways: [
       "The Indian rupee (INR) is a closed currency: get it in India, not before you fly.",
       "Bank ATMs (SBI, HDFC, ICICI, Axis) are everywhere in all three cities; per-withdrawal limits of ₹10,000–20,000 are common.",
       "Cards work at hotels, good restaurants, malls and for tour payments; carry cash for everything small.",
-      "Break big notes early — ₹500 is the largest note in everyday use and small vendors rarely have change.",
+      "Break big notes early: ₹500 is the largest note in everyday use and small vendors rarely have change.",
       "Tell your bank you are traveling so cards are not blocked on first use.",
     ],
     content: `Money is the practical question that quietly shapes a trip: how much cash to carry, whether the card will work, where to get rupees. Here is what our guests find works, city by city, on the Golden Triangle.
@@ -1374,15 +480,15 @@ Planning a multi-day trip? See our private [Golden Triangle tours](/golden-trian
 
 India uses the **Indian rupee (INR, ₹)**. It is a closed currency, which means you generally cannot buy it from a bank at home and should not carry large amounts in or out. Plan to get your cash in India.
 
-Notes in everyday use run from ₹10 to ₹500. The ₹2,000 note was withdrawn from circulation in 2023, so ₹500 is now the largest you will handle regularly — and even that can be hard to break at a tea stall. Keep a stock of ₹100s and ₹50s.
+Notes in everyday use run from ₹10 to ₹500. The ₹2,000 note was withdrawn from circulation in 2023, so ₹500 is now the largest you will handle regularly, and even that can be hard to break at a tea stall. Keep a stock of ₹100s and ₹50s.
 
 ## Where cards work
 
-- **Hotels** — every 3-star and above, including deposits
-- **Larger restaurants and cafés** — most in Delhi, Agra and Jaipur
+- **Hotels**: every 3-star and above, including deposits
+- **Larger restaurants and cafés**: most in Delhi, Agra and Jaipur
 - **Malls, branded shops and government emporiums**
-- **Tour operators** — we take card payments for tour balances
-- **Online monument tickets** — the official ASI portal accepts international cards
+- **Tour operators**: we take card payments for tour balances
+- **Online monument tickets**: the official ASI portal accepts international cards
 
 Visa and Mastercard are the safest bets; American Express is accepted at upmarket hotels but patchy elsewhere. Contactless is common in cities. Always choose to pay in **rupees** if the terminal offers your home currency; dynamic currency conversion adds 3–5%.
 
@@ -1391,7 +497,7 @@ Visa and Mastercard are the safest bets; American Express is accepted at upmarke
 - **Auto-rickshaws, cycle rickshaws and small taxis**
 - **Street food, chai, small shops and bazaars**
 - **Tips** for guides, drivers and hotel staff
-- **Monument gate counters** — the ticket windows at the Taj Mahal and most ASI sites are cash only (or buy online in advance)
+- **Monument gate counters**: the ticket windows at the Taj Mahal and most ASI sites are cash only (or buy online in advance)
 - **Cloakrooms, shoe covers, toilets, small entrance fees**
 
 As a rule of thumb, most guests on a private tour with meals and tickets arranged are comfortable with **₹3,000–5,000 per person per day** in cash for the small stuff, more if they plan to shop in the bazaars.
@@ -1402,7 +508,7 @@ Bank ATMs are on every main street in all three cities. State Bank of India (SBI
 
 - A per-transaction limit, commonly **₹10,000–20,000** depending on the bank
 - A fee of roughly ₹200 per withdrawal from the Indian bank, plus whatever your own bank charges
-- Occasional "out of cash" machines — try the next one rather than the same one twice
+- Occasional "out of cash" machines: try the next one rather than the same one twice
 
 Use ATMs inside bank branches or hotel lobbies where possible, cover the keypad, and take the receipt.
 
@@ -1412,13 +518,13 @@ Airport exchange counters are convenient and expensive. If you arrive with US do
 
 ## UPI and mobile payments
 
-India runs on **UPI** — the QR-code payment system you will see at every stall. It normally requires an Indian bank account, so most short-stay tourists cannot use it; a limited scheme for foreign visitors exists but is not yet universal. Do not count on it. Cash and cards cover everything you need.
+India runs on **UPI**, the QR-code payment system you will see at every stall. It normally requires an Indian bank account, so most short-stay tourists cannot use it; a limited scheme for foreign visitors exists but is not yet universal. Do not count on it. Cash and cards cover everything you need.
 
 ## Before you fly
 
 1. Tell your bank and card issuer your travel dates.
 2. Carry two cards from different networks, kept in separate places.
-3. Know your PIN — chip-and-PIN is standard at Indian terminals.
+3. Know your PIN: chip-and-PIN is standard at Indian terminals.
 4. Bring some small-denomination home currency as a backup for exchange.
 
 For what to do with all that cash once you have it, see our guide to [tipping in India](/blog/tipping-in-india-guide-and-driver).`,
@@ -1436,7 +542,7 @@ For what to do with all that cash once you have it, see our guide to [tipping in
     title: "Getting Around Agra: Uber, Autos, Golf Carts and the Taj No-Vehicle Zone",
     excerpt: "Uber and Ola work in Agra, autos and cycle rickshaws are everywhere, and no gasoline vehicle can get within 500 m of the Taj Mahal. Here is how to move between Agra Cantt, the Taj, Agra Fort and the Baby Taj.",
     faqQuestion: "Is Uber available in Agra? How do I get around the city?",
-    quickAnswer: "Yes — Uber and Ola both operate in Agra, alongside auto-rickshaws, cycle rickshaws and a short new metro line. The one rule to know is that no gasoline or diesel vehicle is allowed within about 500 meters of the Taj Mahal, so the final stretch to any gate is on foot, by electric golf cart or by battery rickshaw whichever way you arrive.",
+    quickAnswer: "Yes. Uber and Ola both operate in Agra, alongside auto-rickshaws, cycle rickshaws and a short new metro line. The one rule to know is that no gasoline or diesel vehicle is allowed within about 500 meters of the Taj Mahal, so the final stretch to any gate is on foot, by electric golf cart or by battery rickshaw whichever way you arrive.",
     keyTakeaways: [
       "Uber and Ola work for point-to-point trips; availability drops late at night and around the Taj gates.",
       "Agra Cantt railway station to the Taj Mahal is about 6–7 km, 20–30 minutes.",
@@ -1448,11 +554,11 @@ For what to do with all that cash once you have it, see our guide to [tipping in
 
 ## The Taj Mahal no-vehicle zone
 
-To protect the marble from pollution, **no gasoline or diesel vehicles are permitted within roughly 500 meters of the Taj Mahal**. Every car, taxi and auto stops at a designated parking area — Shilpgram for the East gate, the West gate parking, or the South gate approach — and the last stretch is covered by:
+To protect the marble from pollution, **no gasoline or diesel vehicles are permitted within roughly 500 meters of the Taj Mahal**. Every car, taxi and auto stops at a designated parking area: Shilpgram for the East gate, the West gate parking, or the South gate approach, and the last stretch is covered by:
 
-- **Electric golf carts** — shared shuttles from the parking areas to the gates for a small fee
-- **Battery rickshaws (e-rickshaws)** — cheap and plentiful
-- **Walking** — 10–15 minutes from the East gate parking, pleasant early in the morning
+- **Electric golf carts**: shared shuttles from the parking areas to the gates for a small fee
+- **Battery rickshaws (e-rickshaws)**: cheap and plentiful
+- **Walking**: 10–15 minutes from the East gate parking, pleasant early in the morning
 
 This applies to everyone, including guests in private cars, so build ten minutes into every Taj arrival.
 
@@ -1482,7 +588,7 @@ Agra opened the first short stretch of its metro in 2024, linking the Taj East G
 
 ## What we recommend
 
-For a single day in Agra with three or four sights, a **private car with driver** is still the most efficient option: no waiting for rides, luggage stays in the boot, and the driver knows exactly which parking area suits which gate. Independent travelers spending a night in Taj Ganj can happily manage with Uber and autos. Either way, arrive at the Taj early — the [sunrise guide](/taj-mahal-sunrise-guide) explains why — and remember it is [closed on Fridays](/taj-mahal-opening-hours).
+For a single day in Agra with three or four sights, a **private car with driver** is still the most efficient option: no waiting for rides, luggage stays in the boot, and the driver knows exactly which parking area suits which gate. Independent travelers spending a night in Taj Ganj can happily manage with Uber and autos. Either way, arrive at the Taj early: the [sunrise guide](/taj-mahal-sunrise-guide) explains why, and remember it is [closed on Fridays](/taj-mahal-opening-hours).
 
 If you would rather not arrange rides between sights, our [Agra tours](/agra-tours) include a private car with a professional driver and a licensed guide, and the [same day Agra tour from Delhi](/same-day-agra-tour-from-delhi) covers the Taj Mahal, Agra Fort and Fatehpur Sikri in one day.`,
     author: "Avneesh Dixit",
@@ -1499,21 +605,21 @@ If you would rather not arrange rides between sights, our [Agra tours](/agra-tou
     title: "What to Pack for the Golden Triangle: A Season-by-Season Checklist",
     excerpt: "Modest layers, comfortable shoes, a scarf, the right power adapter and a bag that clears monument security. Here is exactly what to pack for Delhi, Agra and Jaipur in every season.",
     faqQuestion: "What should I pack for a Golden Triangle trip?",
-    quickAnswer: "Pack light, breathable layers that cover shoulders and knees, comfortable closed shoes, a scarf, high-SPF sunscreen, a Type C/D/M power adapter, any prescription medicines, and a small day bag that will pass monument security. Add a warm layer for December–February mornings, and leave drones and tripods at home — they are not allowed inside the Taj Mahal.",
+    quickAnswer: "Pack light, breathable layers that cover shoulders and knees, comfortable closed shoes, a scarf, high-SPF sunscreen, a Type C/D/M power adapter, any prescription medicines, and a small day bag that will pass monument security. Add a warm layer for December–February mornings, and leave drones and tripods at home: they are not allowed inside the Taj Mahal.",
     keyTakeaways: [
       "Modest, breathable clothing works for temples, mosques and the heat alike.",
-      "October–March: warm days, cool mornings — bring a fleece or light jacket.",
-      "April–June: very hot — sun hat, sunglasses, electrolytes, and early starts.",
-      "July–September: humid with rain — quick-dry clothes and a compact umbrella.",
+      "October–March: warm days, cool mornings. Bring a fleece or light jacket.",
+      "April–June: very hot: sun hat, sunglasses, electrolytes, and early starts.",
+      "July–September: humid with rain: quick-dry clothes and a compact umbrella.",
       "Small day bag only for monuments; large bags, food, tripods and drones are turned away at the Taj.",
     ],
     content: `Packing for the Golden Triangle is mostly about three things: dressing respectfully in a hot climate, being ready for whichever season you travel in, and carrying nothing that will slow you down at monument security. Here is the list we send guests.
 
 ## Clothing basics, any season
 
-- **Loose, breathable tops and trousers** in cotton or linen — long sleeves are cooler in the sun than you think and keep you covered for temples and mosques
+- **Loose, breathable tops and trousers** in cotton or linen. Long sleeves are cooler in the sun than you think and keep you covered for temples and mosques
 - **A scarf or shawl** for covering shoulders or head at religious sites (and for dust on drives)
-- **Comfortable closed walking shoes** that slip on and off easily — you remove shoes at temples and mosques, and cover them on the Taj Mahal platform
+- **Comfortable closed walking shoes** that slip on and off easily: you remove shoes at temples and mosques, and cover them on the Taj Mahal platform
 - **Sandals** for the hotel and evenings
 - **One smarter outfit** if you plan a hotel restaurant or a cultural evening
 
@@ -1521,11 +627,11 @@ Shorts and sleeveless tops are not banned at the Taj Mahal, but modest dress is 
 
 ## October to March (peak season)
 
-Days are warm and clear; mornings and evenings can be genuinely cold, especially in December and January when Delhi and Agra can drop to single digits at dawn — exactly when you are standing at the Taj gate.
+Days are warm and clear; mornings and evenings can be genuinely cold, especially in December and January when Delhi and Agra can drop to single digits at dawn, which is exactly when you are standing at the Taj gate.
 
 - A **fleece or light jacket** and a warm layer for sunrise visits
 - **Light gloves and a beanie** if you feel the cold (December–January)
-- Sunglasses and sunscreen still — the midday sun is strong
+- Sunglasses and sunscreen still: the midday sun is strong
 
 ## April to June (hot season)
 
@@ -1556,25 +662,25 @@ Humid, with heavy but usually short bursts of rain.
 
 - **Prescription medicines** in original packaging, with a copy of the prescription
 - Basic kit: rehydration salts, anti-diarrhoeal, painkillers, plasters, hand sanitiser
-- **Wet wipes and tissues** — public toilets do not always have paper
+- **Wet wipes and tissues**: public toilets do not always have paper
 - Earplugs and an eye mask for early nights before sunrise starts
 
 ## Electronics
 
 - **Power adapter:** India uses 230 V and **Type C, D and M** sockets; a universal adapter covers all three
-- A power bank — long days, lots of photos
+- A power bank: long days, lots of photos
 - Phone with an Indian SIM or eSIM if you want data on day one (airport counters sell them; passport required)
 
 ## What not to bring to the monuments
 
 Security at the Taj Mahal is airport-style. Leave these at the hotel or in the car:
 
-- **Drones and tripods** — not permitted
-- **Large backpacks** — small day bags only
+- **Drones and tripods**: not permitted
+- **Large backpacks**: small day bags only
 - **Food** (a sealed water bottle is fine), tobacco, lighters
 - Knives, tools, chargers and other electronics beyond phone and camera
 
-Free cloakrooms exist at the gates, but the lighter you travel the faster you are inside — which matters at sunrise. If you are unsure about a specific item, ask your guide the evening before.
+Free cloakrooms exist at the gates, but the lighter you travel the faster you are inside, which matters at sunrise. If you are unsure about a specific item, ask your guide the evening before.
 
 Still choosing your route? Our private [Golden Triangle tours](/golden-triangle-tours) cover Delhi, Agra and Jaipur with a licensed guide and a professional driver, and the [Taj Mahal dress code guide](/taj-mahal-dress-code) covers what to wear at the monument.`,
     author: "Avneesh Dixit",
@@ -1588,8 +694,8 @@ Still choosing your route? Our private [Golden Triangle tours](/golden-triangle-
   {
     id: 17,
     slug: "underrated-monuments-in-north-india",
-    title: "Underrated Monuments in North India: 14 Hidden Gems Beyond the Taj Mahal",
-    excerpt: "Skip the lines at the famous names. Here are 14 underrated monuments in Agra, Delhi, Jaipur and Lucknow — tombs, stepwells and ruined forts most visitors never see — with practical tips from our government-approved guides.",
+    title: "Underrated Monuments in North India: 14 Sites Beyond the Taj Mahal",
+    excerpt: "Skip the lines at the famous names. Here are 14 underrated monuments in Agra, Delhi, Jaipur and Lucknow: tombs, stepwells and ruined forts most visitors never see, with practical tips from our government-approved guides.",
     faqQuestion: "What are the most underrated monuments in North India?",
     quickAnswer: "The most underrated monuments in North India are Itimad-ud-Daulah, Chini Ka Rauza and Akbar's Tomb at Sikandra in Agra; Mehrauli Archaeological Park, Hauz Khas, Agrasen ki Baoli, Sultan Ghari and Tughlaqabad Fort in Delhi; and Chand Baori, Panna Meena ka Kund and Galta Ji on the Jaipur side. Most can be added to a private Golden Triangle tour with a licensed guide.",
     keyTakeaways: [

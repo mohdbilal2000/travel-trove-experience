@@ -4,6 +4,495 @@ import type { BlogPost } from "./blogPosts";
 export const generatedBlogPosts: BlogPost[] = [
   {
     "id": 1000,
+    "slug": "best-time-to-visit-golden-triangle",
+    "title": "Best Time to Visit the Golden Triangle, Month by Month",
+    "excerpt": "India Meteorological Department monthly averages for Delhi, Agra and Jaipur, with heat, monsoon and fog explained and the 2027 holiday dates.",
+    "content": "November to early March is the cool, dry part of the year in Delhi, Agra and Jaipur. On the India Meteorological Department's long-term monthly averages, afternoon highs then sit between 69°F and 89°F, and November brings about 4 mm of rain. April to June is the hot season, June to September is the monsoon, and December and January add fog. In our view November, February and early March leave the widest margin for a first trip.\n\nThose are averages over many years. They describe what a month is usually like and say nothing about the week you fly in.\n\n## The averages, month by month\n\nThe table uses the climate figures the India Meteorological Department (IMD) supplies to the World Meteorological Organization for [New Delhi (SFD)](https://worldweather.wmo.int/en/city.html?cityId=224), [Agra](https://worldweather.wmo.int/en/city.html?cityId=1561) and [Jaipur](https://worldweather.wmo.int/en/city.html?cityId=531). Temperatures are the mean daily maximum and minimum, rounded to the nearest degree Fahrenheit. Rainfall is the mean monthly total in millimetres.\n\n| Month | Delhi high / low °F | Agra high / low °F | Jaipur high / low °F | Rain mm: Delhi / Agra / Jaipur |\n|---|---|---|---|---|\n| January | 69 / 46 | 72 / 46 | 72 / 47 | 20.9 / 13.2 / 7.5 |\n| February | 75 / 51 | 78 / 51 | 78 / 52 | 21.0 / 17.6 / 10.2 |\n| March | 85 / 60 | 89 / 60 | 88 / 61 | 14.5 / 9.3 / 4.5 |\n| April | 97 / 71 | 100 / 71 | 99 / 71 | 10.7 / 6.3 / 8.3 |\n| May | 104 / 79 | 107 / 80 | 105 / 78 | 14.1 / 11.3 / 16.7 |\n| June | 103 / 83 | 105 / 84 | 103 / 82 | 66.3 / 55.7 / 54.7 |\n| July | 95 / 81 | 96 / 80 | 94 / 78 | 198.4 / 203.3 / 214.0 |\n| August | 93 / 79 | 92 / 78 | 90 / 76 | 206.5 / 243.2 / 213.6 |\n| September | 93 / 77 | 93 / 76 | 92 / 74 | 130.3 / 129.7 / 69.4 |\n| October | 91 / 67 | 93 / 66 | 92 / 66 | 20.8 / 24.8 / 23.3 |\n| November | 82 / 55 | 85 / 55 | 84 / 56 | 3.9 / 4.3 / 4.2 |\n| December | 73 / 47 | 75 / 47 | 76 / 49 | 8.8 / 6.1 / 3.0 |\n\nA limit on these numbers. The WMO pages give the data period as 1901 to 2000 for Delhi and Agra and 1952 to 2000 for Jaipur, so this is a long baseline that ends a quarter of a century ago. They are the figures IMD supplies to the WMO.\n\nRead across a row and the three cities move together. Agra is the hottest of the three from March to June, Jaipur gets the least rain over the year, and the temperature differences are a few degrees at most. One season fits the whole route.\n\n## November to March: cool and dry, with a fog caveat\n\n**November.** Average highs of 82°F to 85°F, nights in the mid-50s, and the driest month of the year in Delhi and Agra. In our view this is the easiest month to plan.\n\n**December and January.** The coldest months. Average highs are 69°F to 76°F and average lows 46°F to 49°F, so a sunrise visit calls for a warm layer and the afternoon for shirtsleeves. Rain is slight. Fog is the real question, covered below.\n\n**February.** Highs of 75°F to 78°F and lows near 51°F. Days are lengthening and the cold has eased.\n\n**March.** Highs reach 85°F to 89°F. Still dry, and warm enough by mid-afternoon that we suggest putting the long outdoor walks in the morning.\n\nThe Taj Mahal [\"opens 30 Minutes before sunrise and closes 30 Minutes before sunset\"](https://www.tajmahal.gov.in/visiting-hours.aspx), which by our calculation from sunrise tables puts the gates opening at about 6:40 AM in January against about 4:55 AM in June. Winter days are comfortable but short. Our [Taj Mahal opening hours page](/taj-mahal-opening-hours) has the times for each month.\n\n## April to June: the hot season\n\nThe average high reaches 97°F or more in all three cities in April and peaks in May: 104°F in Delhi, 105°F in Jaipur and 107°F (41.7°C) in Agra. June is barely cooler by day and has the warmest nights of the year, with average lows of 82°F to 84°F.\n\nA heat wave [\"is considered if maximum temperature of a station reaches at least\"](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1725494) 40°C in the plains, and it is declared when the reading is 4.5°C or more above normal, or reaches 45°C, at two or more stations in a meteorological sub-division for two days running. An ordinary May afternoon in Agra is already past the first mark. The [World Health Organization's India office](https://www.who.int/india/heat-waves) says heat waves typically occur from March to June, that May is the peak month, and that five to six heat wave events occur on average every year over the northern parts of the country.\n\nIf your dates are fixed, we suggest this order for each day: be at the first monument when it opens, finish outdoor sights by late morning, spend the middle of the day indoors or in the car, and go out again in the last two hours of light. If heat is a medical concern for you, ask your own doctor before you book.\n\n## June to September: the monsoon\n\nThe Government of India counts the [southwest monsoon season as June to September](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1614696). In the long-term monthly averages, those four months bring 84% of Delhi's annual rain, 87% of Agra's and 88% of Jaipur's. July and August are the core: together about 405 mm in Delhi, 447 mm in Agra and 428 mm in Jaipur. By September Jaipur's average drops to 69.4 mm while Delhi and Agra still receive about 130 mm.\n\nRain takes the edge off the heat without making it cool: average highs in July and August are 90°F to 96°F, with lows of 76°F to 81°F.\n\nA monthly total does not tell you how many days are wet or how long a shower lasts, and the WMO pages give no rainy-day counts for these cities. The UK government's [travel advice for India](https://www.gov.uk/foreign-travel-advice/india) lists what monsoon rain can do, including \"road closures affecting transport links\" and \"disruption in big cities due to flooding\", and tells travellers to check IMD for weather updates. We suggest a spare half-day in a monsoon itinerary and a flexible order of sights, so that a wet morning can be swapped for a dry afternoon.\n\n## October: dry again, still hot\n\nRain falls back to about 21 to 25 mm, and nights cool to 66°F or 67°F. The afternoons do not follow straight away: the average October high is 91°F in Delhi, 93°F in Agra and 92°F in Jaipur. We suggest planning October days the way you would plan late March, with early starts.\n\nOctober also brings air pollution into the picture around Delhi. That subject has its own page: [Delhi and Agra air quality for US travelers](/blog/delhi-agra-air-quality-guide-for-us-travelers).\n\n## Fog in December and January\n\nA Government of India release on its ten-year Winter Fog Experiment at Delhi airport calls fog a winter hazard that [\"regularly disrupts air, rail, and road transport across the Indo-Gangetic Plain\"](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146721), and calls Delhi's airport the country's \"busiest and most fog-affected airport\". The UK advice for road travel is blunt: \"Avoid travelling at night and in fog as accidents are common due to low visibility\".\n\nWe wanted fog-day counts for each city and could not get them. They are not in the WMO data, so we give no number. What we plan for, from running tours out of Agra, is fog on some December and January mornings. It often clears later in the day, and on some days it does not.\n\nIn practice that means three things. Do the long drives in daylight: Agra is about 215 km from central Delhi (measured on the Yamuna Expressway route; our planning figure is 3.5 to 4 hours by private car) and Jaipur is about 240 km from the Taj Mahal (measured). Leave a buffer before an international flight. And give the Taj Mahal two possible mornings. Our [winter fog guide](/blog/taj-mahal-winter-fog-what-to-expect) covers the view and the transport delays, and the [Taj Mahal month-by-month page](/taj-mahal-best-time-to-visit) covers the monument alone.\n\n## Holiday dates for 2027\n\nFestival dates move every year. These are from the Government of India's [holiday order for 2027](https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435), issued by the Department of Personnel and Training on 16 July 2026 for central government offices in Delhi.\n\n| Holiday | Date in 2027 | Day |\n|---|---|---|\n| Republic Day | 26 January | Tuesday |\n| Holi | 23 March | Tuesday |\n| Independence Day | 15 August | Sunday |\n| Dussehra (Vijaya Dashmi) | 9 October | Saturday |\n| Diwali (Deepavali) | 29 October | Friday |\n| Christmas Day | 25 December | Saturday |\n\nThe Taj Mahal [\"is closed on Fridays for general viewing\"](https://www.tajmahal.gov.in/visiting-hours.aspx), and Diwali 2027 is a Friday, so keep the Taj Mahal off Friday 29 October 2027. The same order notes that the dates of Id-ul-Fitr, Id-ul-Zuha, Muharram and Id-e-Milad can change with the sighting of the moon.\n\nWe have not found an official source that measures crowds or hotel prices by month, so we make no claim about either. Ask for a written quote for your dates.\n\n## How we would use this\n\nIf you can choose your dates, we suggest November, February or the first half of March. If you are tied to December or January, add a spare morning in Agra. If you are tied to April through September, shorten the outdoor hours and lengthen the trip by a day where you can; our guide to [how many days the Golden Triangle needs](/blog/how-many-days-for-the-golden-triangle) shows where a spare day fits, and the [packing guide](/blog/what-to-pack-for-the-golden-triangle) covers clothing by season.\n\nOur tours are private, with a government-approved licensed guide and a professional driver in a private air-conditioned vehicle. Ask us about changing the order of a day. The four-day [Golden Triangle Essential](/plans/1) is priced from $598 per adult and includes a sunrise visit to the Taj Mahal; the other routes are on the [Golden Triangle tours page](/golden-triangle-tours). Bookings are as per availability and confirmed in writing. US travelers can start with the [planning page for the United States](/plan-your-trip/usa).",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-01-15",
+    "image": "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
+    "category": "Travel Tips",
+    "tags": [
+      "Golden Triangle",
+      "Weather",
+      "Planning",
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      1,
+      2,
+      4
+    ],
+    "relatedDestinations": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "faqQuestion": "What is the best time to visit the Golden Triangle?",
+    "quickAnswer": "On the India Meteorological Department's long-term monthly averages, November to early March is the cool, dry part of the year in Delhi, Agra and Jaipur, with average afternoon highs between 69°F and 89°F and almost no rain. April to June is the hot season, with average highs of 97°F to 107°F. More than four-fifths of the year's rain falls from June to September. December and January are also the fog months, so in our view November, February and early March leave the widest margin. No source can tell you the weather for a particular week.",
+    "keyTakeaways": [
+      "Average afternoon highs run from 69°F to 78°F in January and February and from 104°F to 107°F in May across the three cities.",
+      "June to September brings 84% of Delhi's average annual rain, 87% of Agra's and 88% of Jaipur's.",
+      "November is the driest month in Delhi and Agra, at about 4 mm of average rainfall.",
+      "October is still hot, with average highs of 91°F to 93°F, so we suggest early starts until November.",
+      "Winter fog disrupts flights, trains and roads around Delhi, and no official source we could read gives fog-day counts for the three cities.",
+      "In 2027 Diwali falls on Friday 29 October, and the Taj Mahal is closed every Friday."
+    ],
+    "faqs": [
+      {
+        "q": "What is the best month to visit the Golden Triangle?",
+        "a": "In our view, November or February. On IMD's long-term monthly averages both have afternoon highs between 75°F and 85°F and very little rain, and both sit outside the two months when we plan for morning fog. Early March is a close alternative."
+      },
+      {
+        "q": "How hot are Delhi, Agra and Jaipur in May?",
+        "a": "The average daily high in May is 104°F in Delhi, 107°F in Agra and 105°F in Jaipur, and the average low is 78°F to 80°F. The World Health Organization's India office calls May the peak month for heat waves."
+      },
+      {
+        "q": "Is December a good time to visit the Taj Mahal and the Golden Triangle?",
+        "a": "For temperature, yes: average highs are 73°F to 76°F and it is dry. The risk is fog, which a Government of India release says regularly disrupts air, rail and road transport across the Indo-Gangetic Plain in winter. We suggest a spare morning in Agra and no tight flight connections."
+      },
+      {
+        "q": "Is the Taj Mahal open on Holi and Diwali?",
+        "a": "The official rule is that the Taj Mahal is closed on Fridays for general viewing and open on other days. In 2027 Holi is on Tuesday 23 March. Diwali is on Friday 29 October, when the Taj Mahal is closed as on every Friday."
+      },
+      {
+        "q": "Can you predict the weather for my travel dates?",
+        "a": "No. These figures are long-term monthly averages. For a forecast close to your dates, check the India Meteorological Department, as the UK government's travel advice also recommends."
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "slug": "taj-mahal-visiting-guide",
+    "title": "Visiting the Taj Mahal: A First Visit, From Gate to Exit",
+    "excerpt": "A first visit to the Taj Mahal in order: which gate sells tickets, what the ticket costs, what stays outside, the hours rule and the Friday closure.",
+    "content": "Go on any day but Friday. Enter by the East or West Gate with your ticket and photo identity, and expect the monument to open 30 minutes before sunrise and close 30 minutes before sunset.\n\nThe rules and fees come from the official visitor site, tajmahal.gov.in, read on 25 December 2026.\n\n## Before you leave the hotel\n\n**Check the weekday.** The official site says the Taj Mahal is \"closed on Fridays for general viewing\" and open on the other days. If your only Agra day is a Friday, read our plan for [a Friday in Agra](/blog/taj-mahal-friday-closure-what-to-do-in-agra).\n\n**Check the time for your date.** There is no fixed opening hour. The rule is 30 minutes before sunrise to 30 minutes before sunset, so the clock time moves through the year. By our own calculation from sunrise and sunset in Agra, the gates open at about 4:55 AM in June and about 6:40 AM in January, and close at about 4:55 PM in late November and December and about 6:45 PM in June and July. Our [Taj Mahal opening hours page](/taj-mahal-opening-hours) works this out for any date.\n\n**Decide where the ticket comes from.** The official site names asi.payumoney.com and www.asiagracircle.in for online booking, and says buying online takes 50 rupees off each foreigner ticket and 5 rupees off each Indian ticket. One caution: on the day we read it, the official ticketing page carried a banner saying tickets are sold only online, while the same page and the visiting-hours page still listed ticket windows at both gates. Because the official statements disagree, we suggest booking online before you set out. Our [online ticket booking walk-through](/taj-mahal-online-ticket-booking) shows the official portal screen by screen.\n\n**Carry identity.** The official ticketing page says a visitor must carry identity proof issued by a government authority. The page does not name a document. We take that to mean the passport for a visitor from abroad, because the online portal's terms ask for original photo identity proof at entry.\n\n**Clothing.** The official pages we read set no dress rule; our own advice is on [what to wear at the Taj Mahal](/taj-mahal-dress-code).\n\n## Which gate to use\n\nThere are three gates. Entry is by two of them.\n\n| Gate | Entry | Ticket counter listed on the visiting-hours page | Parking named by the official site |\n|---|---|---|---|\n| East | Yes | Yes | Shilpgram |\n| West | Yes | Yes, near Saheli Burj | Amrood ka Teela |\n| South | No, exit only | Not listed | Not listed |\n\nThe official wording for the South Gate is \"No Entry from this gate at Present only Exit is allowed\". The same site calls the West Gate the main entrance and says of the East Gate: \"One should prefer this gate to avoid crowd\". In our view that is sound advice for a first visit.\n\nThe official site says no polluting vehicles are allowed within 500 metres of the monument, and battery buses and golf carts run from the parking areas to the gates. The official page says the golf cart fee is included in the ticket price for foreign nationals and for citizens of SAARC and BIMSTEC countries, and that Indian citizens pay 25 rupees per person for the golf cart.\n\nThe visiting-hours page says ticket counters at both gates open one hour before sunrise and close 45 minutes before sunset.\n\n## What the ticket costs\n\nFees below are from the official visiting-hours page, read 25 December 2026; check before you travel.\n\n| Visitor | Entry (rupees) | Main mausoleum, optional (rupees) |\n|---|---|---|\n| Foreign tourist | 1,100 | 200 |\n| Citizens of SAARC and BIMSTEC countries | 540 | 200 |\n| Domestic, Indian, OCI cardholder | 50 | 200 |\n| Children below 15, domestic and foreign | No entry fee | Not stated |\n\nIt is an additional ticket for the main mausoleum, bought with the regular one, and in our view a first-time visitor should pay it.\n\nThe official pages list what comes with a foreigner, SAARC or BIMSTEC ticket: shoe covers, a half-litre bottle of water, a tourist map of Agra, and the battery bus and golf cart service. Our [Taj Mahal tickets page](/taj-mahal-tickets) sets out every category and the fees for the other Agra monuments.\n\n## What stays outside\n\nThe official page says big bags and books may lengthen the security check. Its list of prohibited items is long and specific:\n\n- eatables, including toffees, and any eating or smoking inside\n- tobacco products, smoking items, liquor, and anything that makes fire\n- arms, ammunition, knives and wire\n- headphones, mobile chargers and electric goods other than a camera\n- tripods\n- drone cameras, inside and around the monument\n\nA water bottle is allowed. The official page does not list mobile phones among the items prohibited by day; it asks that they be switched off or kept on silent. Cloak rooms are available at both entry gates.\n\nFor what you can and cannot photograph, see our [Taj Mahal photography guide](/taj-mahal-photography-guide).\n\n## The visit, in order\n\n**1. Gate and gateway.** After the ticket check and security you reach the great gateway. The official site describes it as red sandstone with Arabic calligraphy from the Quran, and its interior as an octagonal entrance hall.\n\n**2. Through the gateway.** One side of the hall opens to the courtyard you came from and the other towards the mausoleum.\n\n**3. The garden.** The garden is a square divided by two main walkways into four quadrants, with a raised white marble platform and a pool with five fountains where the walkways cross. The four marble benches around that pool were added in 1907-08 on the order of Curzon, according to the official site. You can walk the central axis towards the tomb, or take one of the narrower walkways that subdivide each quadrant.\n\n**4. The marble platform.** The mausoleum stands at the northern end of the complex, towards the river Yamuna, with a minaret at each corner of its plinth. Shoe covers come with the foreigner ticket, and the official site says free shoe racks are available just below the main mausoleum.\n\n**5. Inside the main chamber.** The chamber holds the cenotaphs of Mumtaz Mahal and Shah Jahan; the official site calls them false sarcophagi and notes that the actual graves are at a lower level. The official page states \"Photography is prohibited inside the main mausoleum\", and visitors are asked not to make noise.\n\n**6. The way out.** We suggest walking around the outside of the tomb, then returning through the garden. The Taj Museum inside the complex is open from 10:00 AM to 5:00 PM with free entry, so it is still shut if you leave before 10:00 AM. If your car is waiting at Shilpgram or Amrood ka Teela, we suggest leaving by the gate you came in through.\n\nWe suggest allowing 2 to 3 hours for a first visit; that is our planning figure, not an official one. The official ticketing page says only that visitors should stay as directed on the ticket or by ASI staff.\n\n## When to go\n\nThe official FAQ says most visitors prefer sunrise, when summer heat and crowds are lower, and adds: \"Usually there are more visitors at sunset than sunrise\". It gives October to March as the season to visit. We agree with the sunrise advice, though nobody can promise a clear view on a given morning. Our [Taj Mahal sunrise tour](/taj-mahal-sunrise-tour) is planned to reach the Taj Mahal as the gates open.\n\n## Night viewing\n\nNight viewing needs its own ticket. The official page says it runs on five nights a month, the full moon night and the two nights on either side, from 8:00 PM to 11:59 PM, in eight batches of at most 50 people, 30 minutes each. There is none on Fridays or in the month of Ramzan.\n\nYou report at Shilpgram, near the East Gate, half an hour before the time on your ticket for security checks, with identity. Mobile phones and video cameras are banned, and a still camera is permitted after the security check.\n\nThe official site is not consistent about where night tickets are sold. One FAQ answer says they can be booked online seven days before the viewing date; another says they are sold at the Archaeological Survey of India office at 22 Mall Road, Agra, a day before. The official page advises contacting your hotel, a tourist office or the Archaeological Survey of India; ask which applies for your date.\n\n## If you want a guide\n\nThe official page advises visitors to use approved guides who show their identity cards. Our guides are government-approved and licensed; see [how to verify a licensed tourist guide](/blog/licensed-tourist-guide-india-how-to-verify). For the history of the building, read our longer [Taj Mahal guide](/taj-mahal-guide).\n\nIf you are coming from Delhi for the day, our [Same Day Agra Sunrise Tour](/plans/2000) is from $169 per adult and our [Same Day Agra Tour](/plans/2001) from $149 per adult. Both list a private air-conditioned vehicle, an English-speaking guide and all monument entrance fees. Bookings are as per availability, confirmed in writing.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-01-20",
+    "image": "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
+    "category": "Destinations",
+    "tags": [
+      "Taj Mahal",
+      "Agra",
+      "Tickets",
+      "First Visit",
+      "Opening Hours"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      2000,
+      2001,
+      2002
+    ],
+    "relatedDestinations": [
+      "Agra"
+    ],
+    "faqQuestion": "How do you visit the Taj Mahal for the first time?",
+    "quickAnswer": "Go on any day except Friday, enter by the East or West Gate (the South Gate is exit only), and carry photo identity. A foreign visitor pays 1,100 rupees, plus 200 rupees to go inside the main mausoleum. The monument opens 30 minutes before sunrise and closes 30 minutes before sunset.",
+    "keyTakeaways": [
+      "The Taj Mahal is closed every Friday for general viewing. On the other six days it opens 30 minutes before sunrise and closes 30 minutes before sunset.",
+      "The official visiting-hours page lists ticket counters at the East and West gates, while a banner on the ticketing page says tickets are sold only online. The South Gate is exit only.",
+      "A foreign visitor ticket is 1,100 rupees, with a further 200 rupees for the main mausoleum. Children below 15 pay no entry fee (official site, read 25 December 2026).",
+      "Food, tobacco, tripods, headphones, mobile chargers and drones are on the official prohibited list.",
+      "The visit runs in this order: gate, security check, great gateway, garden, marble platform, mausoleum.",
+      "Night viewing is a separate ticket on five nights a month around the full moon, in 30-minute batches of up to 50 people."
+    ],
+    "faqs": [
+      {
+        "q": "Which gate should I use to enter the Taj Mahal?",
+        "a": "You can enter by the East Gate or the West Gate; the South Gate is exit only. The official site calls the West Gate the main entrance and recommends the East Gate to avoid crowds. We suggest the East Gate for most first visits."
+      },
+      {
+        "q": "How much is the Taj Mahal ticket for foreigners?",
+        "a": "1,100 rupees, plus an optional 200 rupees to enter the main mausoleum, according to the official site (read 25 December 2026; check before you travel). Buying online takes 50 rupees off the foreigner ticket. Children below 15 pay no entry fee."
+      },
+      {
+        "q": "Is the Taj Mahal open on Friday?",
+        "a": "No. The Taj Mahal is closed every Friday for general viewing. On the other six days it is open from 30 minutes before sunrise to 30 minutes before sunset."
+      },
+      {
+        "q": "What is not allowed inside the Taj Mahal?",
+        "a": "Food, tobacco, liquor, knives, headphones, mobile chargers, electric goods other than a camera, tripods and drones are on the official prohibited list. A water bottle is allowed. Phones are not on the daytime prohibited list, and the official page asks that they be switched off or kept on silent. Photography is not allowed inside the main mausoleum chamber."
+      },
+      {
+        "q": "Do I need to buy Taj Mahal tickets in advance?",
+        "a": "The official site lists ticket counters at the East and West gates and names two online booking sites. Because one official page currently says tickets are sold only online, we suggest booking online. The portal, as we observed it on 10 December 2026, did not accept visit dates more than seven days ahead."
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "slug": "golden-triangle-on-budget",
+    "title": "Golden Triangle on a Budget: Fixed Costs and Your Choices",
+    "excerpt": "Monument fees for foreign visitors are fixed by the government. Transport, hotel tier and guide time are yours to choose. Official fees and our plan prices.",
+    "content": "On a Golden Triangle trip, some costs are fixed and some are choices. Monument entry fees for foreign visitors are set by the government. The only reductions are the ones the official pages list themselves: 50 rupees off for buying online, and the lower Agra figures on a Friday or after visiting the Taj. Transport, hotel tier, the number of days and the hours of guide time are the parts you decide.\n\nThis page lists the fixed part from the official pages, then shows what our own plans cost and what each one does and does not include. We do not quote hotel, food, train or taxi prices here, because we found no official source for them and we will not type a figure from memory.\n\n## The fixed part: monument entry fees\n\nThese are the fees for a foreign adult who is not from a SAARC or BIMSTEC country. The Agra figures are from the ticketing table on tajmahal.gov.in, the Uttar Pradesh tourism department's Taj Mahal site. The Delhi figures are from the Archaeological Survey of India's own page for each monument. Each of those three pages prints the line as \"Other Foreign Visitor: Indian Rs. 600/- per head (Cash Payment) Rs. 550/-(Online Payment)\". We read \"Indian Rs.\" as Indian rupees, so 600 in cash and 550 online for a foreign visitor. All were read on 25 December 2026; check before you travel.\n\n| Monument | City | Foreign adult, in rupees | Source |\n|---|---|---|---|\n| Taj Mahal | Agra | 1,100, plus 200 for the main mausoleum | tajmahal.gov.in |\n| Agra Fort | Agra | 650 (600 on a Friday, or after visiting the Taj) | tajmahal.gov.in |\n| Fatehpur Sikri | near Agra | 610 (600 on a Friday, or after visiting the Taj) | tajmahal.gov.in |\n| Itimad-ud-Daulah | Agra | 310 (300 on a Friday, or after visiting the Taj) | tajmahal.gov.in |\n| Akbar's Tomb, Sikandra | Agra | 310 (300 on a Friday, or after visiting the Taj) | tajmahal.gov.in |\n| Mehtab Bagh | Agra | 300 | tajmahal.gov.in |\n| Red Fort | Delhi | 600 in cash, 550 online | asi.nic.in |\n| Qutb Minar | Delhi | 600 in cash, 550 online | asi.nic.in |\n| Humayun's Tomb | Delhi | 600 in cash, 550 online | asi.nic.in |\n\nThe 200 rupees for the main mausoleum is a separate ticket. The official page puts it this way: \"For visiting main mausoleum of tajmahal one has to buy an additional ticket\". The official visiting-hours page marks it \"Optional\", so the 200 rupees can be left unspent. In our view most first-time visitors will want to go inside, so we would count 1,300 rupees for the Taj.\n\nThe lower Agra figures apply after you have visited the Taj. For Agra Fort after the Taj, the table shows 600 rupees instead of 650. The Archaeological Survey's Agra Fort page ties the saving on the toll tax part to visiting \"on the same day\". The Archaeological Survey's own pages state two of these fees differently. Its Agra Fort page gives the foreign visitor fee as \"Total Rs.600/-\", against 650 in the tajmahal.gov.in table, and its Fatehpur Sikri page also gives \"Total Rs.600/-\", against 610. So the two official sources do not agree on either monument. We suggest carrying a small margin and taking the price printed at the counter or on the booking portal as final.\n\nJaipur is missing from the table on purpose. The official pages we were able to read and save do not list fees for Amber Fort, the City Palace, Hawa Mahal or Jantar Mantar, so we give none. Ask at the counter, or ask us for the current figures when we send your written quote.\n\n### What the Taj ticket already includes\n\nThe foreign visitor's Taj ticket covers more than the gate. According to the same official page, \"Shoe cover, water bottle, tourist guide map of Agra, battery bus and golf cart services are provided free of cost with the foreigner's entry ticket of the Taj.\"\n\n## Two official ways to pay less\n\n**Buy the ticket online.** The official visiting-hours page says: \"Tourists buying tickets online will get discount of Rs.5/- for per Indian ticket & Rs. 50/- for per Foreigner ticket.\" The Delhi pages show the same gap, 600 rupees in cash against 550 online. By our arithmetic that is 200 rupees saved across the Taj and the three Delhi monuments. Our page on [Taj Mahal online ticket booking](/taj-mahal-online-ticket-booking) walks through the official portal step by step.\n\n**Travel with children under 15.** The Taj ticketing page states \"No entry fee for children below 15 years (both Indian & Foreigner)\", and the Archaeological Survey pages for Agra Fort, Fatehpur Sikri, the Red Fort, Qutb Minar and Humayun's Tomb each list free entry for children below 15 years. The Taj page also says a visitor must carry identity proof issued by a government authority, so in our view it is sensible to have each child's passport to hand.\n\nThe Taj Mahal is closed every Friday. Check the weekday of the Agra day first. Our [Taj Mahal tickets page](/taj-mahal-tickets) keeps the fee table and the Friday rule in one place.\n\n## What the tickets add up to\n\nTake one foreign adult who visits the Taj Mahal with the mausoleum, Agra Fort afterwards on the same day, and the three Delhi monuments. At the counter, by our arithmetic from the table, that is 1,300 plus 600 plus 1,800, or 3,700 rupees. This sum is ours, not an official total, and it leaves out Jaipur.\n\n## The part you control: how our plans are priced\n\nWebsite prices are \"from\" prices in US dollars per adult, for a typical twin-share booking in the standard hotel tier. The figures below are exactly as stored in our plan data, and the inclusion lines are the plan's own.\n\n| Plan | Length | From, per adult | Transport, as the plan lists it | Guide and entry fees listed |\n|---|---|---|---|---|\n| [Budget Backpacker Golden Triangle Tour](/plans/17) | 4 days | $199 | Public transportation (trains, buses) | Neither. Self-guided tour maps |\n| [Express Golden Triangle Tour](/plans/11) | 3 days | $349 | Shared transportation | Neither |\n| [Golden Triangle Essential](/plans/1) | 4 days, 3 nights | $598 | Private air-conditioned vehicle | English-speaking guide, monument entrance fees |\n| [Classic Golden Triangle Tour](/plans/12) | 4 days | $699 | Private car with driver | Neither is listed |\n\nRead the last column before comparing the first. The $199 plan lists budget hostels or guesthouses, public transport, daily breakfast and self-guided maps. It does not list a guide or entrance fees, so the 3,700 rupees worked out above sits on top of it for a traveller who visits those five monuments.\n\nThe $598 plan is the lowest-priced Golden Triangle plan of ours that lists a private vehicle. Its inclusions also name three nights in 4-star hotels, an English-speaking guide, monument entrance fees and airport transfers. A written quote from us lists what is and is not included, in your own currency.\n\nThe full list, with day tours and longer routes, is on our [Golden Triangle tour cost page](/golden-triangle-tour-cost). If you are weighing a shared trip against a private one, [private versus group tours](/private-vs-group-tour) compares the two using the same plan data.\n\n## Paying for a guide only\n\nA guide does not have to come with a car or a hotel. Our guide-only prices are:\n\n| Service | Price |\n|---|---|\n| Licensed guide at one monument | $11.99 |\n| One guide for a half day in one city | $28.99 |\n| One guide for a full day in one city | $38.99 |\n\nThese are for travellers who arrange their own transport and rooms. Bookings go through the [guide booking page](/guide-booking) and are as per availability, confirmed in writing.\n\n## Where we would and would not cut\n\nThese are our suggestions, not rules.\n\nWe would cut days before we cut the Taj. Our note on [how many days the Golden Triangle needs](/blog/how-many-days-for-the-golden-triangle) sets out the trade.\n\nWe would keep the distances in mind when choosing public transport. Central Delhi to the Taj Mahal is about 215 km and the Taj Mahal to Jaipur is about 240 km, both measured on the road map. Our planning figure for Delhi to Agra by private car is 3.5 to 4 hours. For public transport we hold no official timetable or fare to quote, so check with the operator.\n\nWe suggest buying only at the official counter or the official online portal.\n\nWe would not skip the written quote. Our payment policy is a 25% advance to confirm and the balance on arrival on the first day of the tour, so most of the money stays with you until the trip begins.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-02-01",
+    "image": "/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg",
+    "category": "Travel Tips",
+    "tags": [
+      "Budget Travel",
+      "Golden Triangle",
+      "Entry Fees",
+      "Taj Mahal",
+      "Tour Cost"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      17,
+      11,
+      1,
+      12
+    ],
+    "relatedDestinations": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "faqQuestion": "How much does a Golden Triangle trip cost on a budget?",
+    "quickAnswer": "Monument entry is the fixed part. A foreign adult pays 1,100 rupees for the Taj Mahal plus 200 for the main mausoleum, and 600 rupees at each of Delhi's three World Heritage monuments, with 50 rupees off online (official pages, read 25 December 2026). What you control is transport, hotel tier and guide time. Our Golden Triangle plans start from $199 per adult on public transport and from $598 per adult with a private vehicle and guide.",
+    "keyTakeaways": [
+      "Entry fees are set by the government. A foreign adult from outside the SAARC and BIMSTEC countries pays the same fee however the rest of the trip is booked.",
+      "The Taj Mahal costs a foreign adult 1,100 rupees, plus 200 rupees for the main mausoleum. Buying online takes 50 rupees off the ticket.",
+      "The official pages for the Taj Mahal, Agra Fort, Fatehpur Sikri, the Red Fort, Qutb Minar and Humayun's Tomb all list free entry for children below 15.",
+      "Our lowest-priced Golden Triangle plans use public or shared transport and do not list a guide or entrance fees. Read the inclusion lines before comparing prices.",
+      "A licensed guide can be booked alone, from $11.99 per monument, without a car or a hotel.",
+      "The Taj Mahal is closed every Friday, so fix the Agra day before paying for anything else."
+    ],
+    "faqs": [
+      {
+        "q": "How much is the Taj Mahal entry fee for foreigners?",
+        "a": "The official ticketing table lists 1,100 rupees for a foreign visitor, plus 200 rupees for the main mausoleum. The visiting-hours page says buying online takes 50 rupees off a foreign visitor ticket. Read 25 December 2026; check before you travel."
+      },
+      {
+        "q": "Do children pay to enter the Taj Mahal?",
+        "a": "No, if they are under 15. The official page states \"No entry fee for children below 15 years (both Indian & Foreigner)\". The Archaeological Survey pages for Agra Fort, Fatehpur Sikri, the Red Fort, Qutb Minar and Humayun's Tomb list the same free entry."
+      },
+      {
+        "q": "What is the lowest-priced Golden Triangle tour you offer?",
+        "a": "The Budget Backpacker Golden Triangle Tour, four days from $199 per adult. Its inclusions are budget hostels or guesthouses, public transportation by train and bus, daily breakfast and self-guided maps. It does not list a guide or monument entrance fees."
+      },
+      {
+        "q": "Can I hire a guide without booking a full tour?",
+        "a": "Yes. Our guide-only prices are $11.99 for one monument, $28.99 for a half day and $38.99 for a full day in one city, as per availability and confirmed in writing."
+      },
+      {
+        "q": "Are entry fees included in a Golden Triangle tour price?",
+        "a": "It depends on the plan. Our Golden Triangle Essential plan lists monument entrance fees among its inclusions. Our two lowest-priced Golden Triangle plans, the Budget Backpacker and the Express, do not list them. Read the inclusion lines of any plan, ours or anyone else's, before comparing prices."
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "slug": "delhi-travel-guide-complete-itinerary",
+    "title": "Delhi in 1, 2 or 3 Days: A First-Timer's Itinerary",
+    "excerpt": "Delhi has three UNESCO World Heritage sites in three different parts of the city. How to group them into one, two or three days, with official hours.",
+    "content": "One full day is enough to see Delhi's three UNESCO World Heritage sites: the Red Fort, Humayun's Tomb and the Qutb Minar. They stand in three different parts of the city, so we suggest planning the day by area. With two days you can separate Old Delhi from the south, and a third day covers the temples and gardens that a single day leaves out.\n\n## The three World Heritage sites\n\n| | Red Fort Complex | Humayun's Tomb | Qutb Minar and its Monuments |\n|---|---|---|---|\n| On the UNESCO list since | [2007](https://whc.unesco.org/en/list/231/) | [1993](https://whc.unesco.org/en/list/232/) | [1993](https://whc.unesco.org/en/list/233/) |\n| Part of the city | Old Delhi (Shahjahanabad) | Nizamuddin, on Mathura Road | The southern fringe of New Delhi |\n| Hours on the ASI page | Sunrise to 9:00 PM | Sunrise to 9:00 PM | Sunrise to 8:00 PM |\n| Foreign visitor ticket (ASI) | 600 rupees cash, 550 online | 600 rupees cash, 550 online | 600 rupees cash, 550 online |\n| Children below 15 (ASI) | Free entry | Free entry | Free entry |\n\nFees and hours are from the Archaeological Survey of India's pages for the [Red Fort](https://asi.nic.in/pages/WorldHeritageRedFort), [Humayun's Tomb](https://asi.nic.in/pages/WorldHeritageHumayunTomb) and the [Qutb Minar](https://asi.nic.in/pages/WorldHeritageQutbMinar), read 25 December 2026; check before you travel.\n\n**Red Fort.** The ASI page says Shah Jahan moved his capital from Agra to Delhi in 1638, and that the fort was begun in 1639 and completed after nine years. Its two main gates are the Lahori Gate on the west and the Delhi Gate on the south. UNESCO also lists the fort for its history: the fort was \"the place where Indian independence was first celebrated, and is still celebrated today\".\n\n**Humayun's Tomb.** UNESCO calls it \"the first of the grand dynastic mausoleums\" of the Mughals, with a style that reached its height 80 years later at the Taj Mahal. Its page gives both \"built in 1570\" and \"built in the 1560's\"; the ASI page says construction began in 1569. The marble-clad double dome is 42.5 m high, the garden is divided in four by water channels, and more than 150 members of the Mughal family are buried in the cells of the platform.\n\n**Qutb Minar.** UNESCO describes the red and buff sandstone tower as \"the tallest masonry tower in India\", at 72.5 metres. Around it are the Quwwatu'l-Islam mosque, the Iron Pillar in its courtyard, the tomb of Iltutmish and the Alai Darwaza gateway.\n\n## Hours and closing days: where the official pages disagree\n\nWe could not find one clean answer for the Red Fort.\n\n- The ASI page says \"Open from sunrise to 9.00 p.m.\" and names no weekly closing day.\n- The Ministry of Tourism's [Incredible India page](https://www.incredibleindia.gov.in/en/delhi/delhi/red-fort) prints 09:30 AM to 04:30 PM and \"Closed on Mondays\".\n- The India Biennale, a Ministry of Culture event running in Delhi from 4 December 2026 to 21 March 2027, lists the [Red Fort, Qutub Minar and Humayun's Tomb as venues](https://indiabiennale.culture.gov.in/venues) open 7:00 AM to 9:00 PM.\n\nThe Biennale site also describes a pass of its own for this season, which ends on 21 March 2027. It says one Biennale Pass \"gives you access to participating monuments across Delhi\" and adds: \"No separate monument ticket required.\" The [booking page](https://indiabiennale.culture.gov.in/booking-ticket/book) lists a One Day Pass at ₹100, a Three Day Pass at ₹200 and a Week Pass at ₹400 (read 25 December 2026; check before you travel). The pages we read do not say whether the ordinary ASI ticket is still sold at the gate during the Biennale, or whether the pass price differs for foreign visitors.\n\nFor Humayun's Tomb and the Qutb Minar, none of the official pages we read lists a weekly closing day. The closing time is less settled. For Humayun's Tomb the ASI page says 9.00 p.m., [one Delhi Tourism page](https://delhitourism.gov.in/dt/explore_the_city/humayuns_tomb.html) says 7:30 PM, and [another Delhi Tourism page](https://delhitourism.gov.in/tourist_place/humayun_tomb.html) and [Incredible India](https://www.incredibleindia.gov.in/en/delhi/delhi/humayuns-tomb) say sunset. For the Qutb Minar the ASI and [Delhi Tourism](https://delhitourism.gov.in/tourist_place/qutab_minar.html) pages say 8:00 pm and [Incredible India](https://www.incredibleindia.gov.in/en/delhi/delhi/qutub-minar) says sunrise to sunset. Plan on sunset and treat anything later as a bonus.\n\nTwo other stops do close, according to Delhi Tourism: the [Lotus Temple](https://delhitourism.gov.in/tourist_place/bahai_temple.html) (open Tuesday to Sunday, 9 AM to 5:30 PM, free entry) and [Akshardham](https://delhitourism.gov.in/tourist_place/akshardham_temple.html) (first entry 9:30 AM, last entry 6:30 PM), both shut on Mondays.\n\nOur suggestion: if one of your Delhi days is a Monday, give it to Humayun's Tomb and the Qutb Minar, and confirm the Red Fort before you count on it.\n\n## Group the sights by area\n\nThis grouping is our suggestion, built on where the official pages place each sight.\n\n| Area | What is there | Official notes |\n|---|---|---|\n| Old Delhi | Red Fort, Jama Masjid | Delhi Tourism places the [Jama Masjid](https://delhitourism.gov.in/tourist_place/jama_masjid.html) west of the Red Fort; open all days, foreign tourists from 8:00 AM till sunset, entry fee 400 for foreign tourists |\n| Central New Delhi | India Gate | [Open 24 hours daily](https://delhitourism.gov.in/dt/explore_the_city/india_gate.html); the page adds that some areas are not accessible to visitors after dark; nearest metro Central Secretariat |\n| Nizamuddin | Humayun's Tomb, Sunder Nursery | [Sunder Nursery](https://delhitourism.gov.in/dt/explore_the_city/sunder_nursary.html) is a 90-acre park beside the tomb, open sunrise to sunset on all days |\n| The south | Qutb Minar, Lotus Temple | Delhi Tourism places the Lotus Temple near Kalkaji Temple, east of Nehru Place; closed on Mondays |\n| On NH 24 | Akshardham | Closed on Mondays; mobiles and electronics are not allowed inside, and there is a cloakroom |\n\nThe Jama Masjid fee was read on 25 December 2026; check before you travel.\n\n## One day in Delhi\n\nOur suggested order for a single day starts in Old Delhi and ends at the southern fringe, so the route runs north to south. It says nothing about traffic on the day.\n\n1. Start at the Red Fort when it opens. We allow about two hours as a planning figure.\n2. Go on to the Jama Masjid, which Delhi Tourism places west of the Red Fort.\n3. Drive south past India Gate. We plan a short stop here.\n4. Humayun's Tomb after lunch. We allow about an hour and a half, also a planning figure.\n5. Finish at the Qutb Minar, which the ASI page keeps open until 8:00 PM.\n\nOur [Same Day Delhi Tour](/plans/1001) is priced from $89 per adult, and a [guide-only booking](/delhi-tour-guide) suits travellers who already have a car.\n\n## Two days in Delhi\n\nTwo days is the split we suggest for most first visits.\n\n**Day one, Old Delhi.** Red Fort, then the Jama Masjid. End at India Gate.\n\n**Day two, the south.** Humayun's Tomb in the morning, with a walk through Sunder Nursery next door. Then the Lotus Temple if it is not a Monday, and the Qutb Minar complex in the late afternoon.\n\n## Three days in Delhi\n\nKeep the two days above and use the third for what they skipped.\n\n- Akshardham, which Delhi Tourism lists with free entry to the complex and tickets for its exhibitions.\n- A slow morning. If you have just flown in from the United States, in our view an unhurried third day does more for the rest of the trip than a fourth monument.\n\nOur [Delhi Cultural Experience](/plans/1003) is a two-night, three-day plan priced from $249 per adult, and the full list is on the [Delhi tours page](/delhi-tours). Dates and vehicles are as per availability, confirmed in writing.\n\n## Where Delhi fits before Agra\n\nIf your flight lands in Delhi, we suggest seeing the city first and driving to Agra afterwards.\n\n**The Taj Mahal is closed every Friday** for general viewing. Count forward from your arrival date and make sure the Agra day does not land on one. Our [opening hours page](/taj-mahal-opening-hours) shows the status for any date.\n\n**The distance.** Agra is about 215 km from central Delhi by the Yamuna Expressway and about 230 km from Delhi airport. Both are measured figures; the official Taj Mahal site prints 204 km. We plan on 3.5 to 4 hours by private car, which is our planning figure, and the Agra district administration puts the drive at about 4 to 5 hours depending on traffic. The road itself is covered in our [Delhi to Agra by road](/delhi-to-agra-by-road) guide.\n\n**The last Delhi stop.** Humayun's Tomb is in Nizamuddin, and our measured distances to the Taj Mahal are shortest from that side (210 km from Hazrat Nizamuddin station). If you leave for Agra straight after sightseeing, we suggest making it the final stop.\n\nAgra can also be done as a day trip. Our [Delhi to Agra Same Day Tour](/plans/1008) covers Delhi's heritage in the morning, then Agra and the Taj Mahal, returning to Delhi the same day. It is priced from $199 per adult, and we plan on 7 to 8 hours on the road in total, there and back.\n\n## Season and air\n\n[Delhi Tourism](https://delhitourism.gov.in/aboutus/best_time_to_visit.html) names October to March as the time to visit, for the weather. India's government says pollution in the Delhi region is high in the post-monsoon and winter months, so read our [Delhi and Agra air quality guide](/blog/delhi-agra-air-quality-guide-for-us-travelers) before you fix dates, and keep the order of your days flexible.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-02-15",
+    "image": "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
+    "category": "Destinations",
+    "tags": [
+      "Delhi",
+      "Itinerary",
+      "Red Fort",
+      "Humayun's Tomb",
+      "Qutb Minar",
+      "UNESCO"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      1001,
+      1003,
+      1008
+    ],
+    "relatedDestinations": [
+      "Delhi",
+      "Agra"
+    ],
+    "faqQuestion": "How many days do you need in Delhi?",
+    "quickAnswer": "One full day covers Delhi's three UNESCO World Heritage sites (the Red Fort, Humayun's Tomb and the Qutb Minar) if you take them in geographic order. Two days let you split Old Delhi from the south of the city, and a third adds Akshardham. Delhi Tourism lists both Akshardham and the Lotus Temple as closed on Mondays. We suggest seeing Delhi before Agra and checking that your Agra day is not a Friday, when the Taj Mahal is closed.",
+    "keyTakeaways": [
+      "UNESCO lists three World Heritage sites in Delhi. Humayun's Tomb and the Qutb Minar were inscribed in 1993 and the Red Fort Complex in 2007.",
+      "The three sit in three different parts of the city, so we suggest one area per half day instead of zigzagging across it.",
+      "The Archaeological Survey of India lists a foreign visitor ticket of 600 rupees in cash or 550 online at each of the three, with free entry for children below 15 (read 25 December 2026; check before you travel).",
+      "Official pages disagree on the Red Fort's hours and on whether it closes on Mondays, so check before you fix that day.",
+      "From 4 December 2026 to 21 March 2027 the India Biennale lists all three as venues open 7:00 AM to 9:00 PM on a Biennale Pass.",
+      "Agra is about 215 km from central Delhi by the Yamuna Expressway (measured), and the Taj Mahal is closed every Friday."
+    ],
+    "faqs": [
+      {
+        "q": "How many days do you need in Delhi?",
+        "a": "One full day covers the three UNESCO World Heritage sites if you take them in geographic order. In our view two days is the comfortable minimum for a first visit, and three lets you add Akshardham and a slower morning."
+      },
+      {
+        "q": "Is the Red Fort closed on Mondays?",
+        "a": "Official pages disagree. The Archaeological Survey of India's page gives hours of sunrise to 9:00 PM and names no closing day, while the Incredible India page says \"Closed on Mondays\". Check before you go."
+      },
+      {
+        "q": "What are the three UNESCO World Heritage sites in Delhi?",
+        "a": "The Red Fort Complex, inscribed in 2007, and Humayun's Tomb and the Qutb Minar and its Monuments, both inscribed in 1993."
+      },
+      {
+        "q": "How much is the entry fee for foreigners at the Qutb Minar, Red Fort and Humayun's Tomb?",
+        "a": "The ASI pages list 600 rupees per head in cash or 550 online for foreign visitors at each one, with free entry for children below 15 (read 25 December 2026; check before you travel). During the India Biennale, 4 December 2026 to 21 March 2027, the Biennale site says its pass covers participating monuments, so confirm the current arrangement before you pay."
+      },
+      {
+        "q": "Should I visit Delhi before or after Agra?",
+        "a": "We suggest Delhi first if you fly into it, because Humayun's Tomb is a useful introduction to the Taj Mahal. Whichever order you choose, the Taj Mahal is closed every Friday, so fix the Agra day first and build the Delhi days around it."
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "slug": "jaipur-pink-city-complete-guide",
+    "title": "Jaipur Travel Guide: What to See on a First Visit",
+    "excerpt": "Jaipur for a first visit, from official sources: the three UNESCO listings, what each monument is, how we lay out one and two days, and the road from Agra.",
+    "content": "On a first visit to Jaipur, we suggest four sights before anything else: Amber Fort on its hill north of the city, then the City Palace, Jantar Mantar and Hawa Mahal inside the walled city. One full day covers them. A second day adds the two hill forts above the city, the Albert Hall Museum and the bazaars.\n\nThe facts below come from UNESCO's World Heritage pages and from Incredible India, the Ministry of Tourism's website, all read on 25 December 2026. The road distances come from the official Taj Mahal site and our own measurement, checked on 10 December 2026. The order of the days is our own suggestion.\n\n## Three UNESCO listings, one city\n\nJaipur holds three separate World Heritage listings.\n\n| Listing | Year inscribed | What is listed |\n|---|---|---|\n| Jaipur City, Rajasthan | 2019 | The walled city founded in 1727 by Sawai Jai Singh II |\n| The Jantar Mantar, Jaipur | 2010 | The 18th-century astronomical observatory |\n| Hill Forts of Rajasthan | 2013 | Six forts across the state; Amber Fort is the one in Jaipur |\n\nUNESCO describes the walled city as established on the plain and \"built according to a grid plan interpreted in the light of Vedic architecture\". The main streets meet at large public squares called chaupars, and the markets, shops and temples along them were given uniform facades. The listing counts nine city gates and 11 bazaar facades among the things it protects. The old city itself is one of the sights.\n\nAccording to Incredible India, Maharaja Ram Singh had the city painted pink in 1876 to welcome the Prince of Wales, because the colour stood for hospitality.\n\n## The four sights for day one\n\n### Amber Fort\n\nAmber, also written Amer, was the capital before Jaipur existed. Incredible India dates the fort to 1592, commissioned by Maharaja Man Singh I, and puts it about 11 km (7 miles) from the centre of Jaipur. It is built in pale yellow and pink sandstone and divided into four sections, each with its own courtyard.\n\nThe official page walks through the fort in this order. You enter through Suraj Pol into Jaleb Chowk, the old parade ground. Next comes the Diwan-e-Aam, the hall of public audience. Further in are Sukh Niwas, which was cooled by water running through pipes, and the Sheesh Mahal, the hall lined with small mirrors.\n\nThe same official page describes the climb as a steep hike. Tell us how much walking suits you and we will plan the approach around that.\n\n### City Palace\n\nThe City Palace was founded in 1727 by Sawai Jai Singh II as part of the new city. Incredible India places it four kilometres (2.5 miles) from the railway station. You come in through Virendra Pol to the Mubarak Mahal, which holds part of the Maharaja Sawai Man Singh II Museum. The seven-level Chandra Mahal rises over the complex, and part of it is still the home of the royal family.\n\nThe official page says: \"While a standard ticket allows access to the first floor, the 'Royal Splendour' ticket allows access to other exclusive areas.\"\n\n### Jantar Mantar\n\nJantar Mantar is a short distance from the City Palace. UNESCO describes it as a set of \"some 20 main fixed instruments\" in masonry, \"Designed for the observation of astronomical positions with the naked eye\". Incredible India gives the building dates as 1728 to 1734. Incredible India calls the Samrat Yantra a colossal sundial. The same page gives 27 metres (89 feet) as the length of the observatory's sundial, without naming the instrument.\n\nThese instruments are shapes until someone explains how each one is read. In our view this is the stop in Jaipur where a guide adds the most, and our [Jaipur tour guide](/jaipur-tour-guide) page explains how to book one.\n\n### Hawa Mahal\n\nHawa Mahal, the Palace of Winds, was built in 1799 by Maharaja Sawai Pratap Singh and designed by Lal Chand Ustad. Its five storeys carry 953 windows, made so that the women of the court could watch the street without being seen.\n\nThe official page says the exterior \"offers great photo opportunities\" and urges visitors to go inside as well. Finding the way in takes a moment, because \"there is no front entrance, only a rear one\". Inside, ramps lead to the upper floors instead of stairs, and there is a museum of Rajasthani miniature art.\n\n## A second day\n\n| Place | What the Ministry of Tourism pages say |\n|---|---|\n| Nahargarh Fort | Completed in 1734 on a ridge of the Aravalli Hills. Madhavendra Bhawan inside has nine apartments. The ramparts look over the city. |\n| Jaigarh Fort | Commissioned in 1726 to guard Amber, about 15 km (9 miles) from Jaipur. It keeps the Jaivana, described as the largest cannon on wheels. |\n| Jal Mahal | A palace in Man Sagar Lake. Only one of its five storeys shows above the water and the building is not open to visitors, so it is a stop on the lake shore. |\n| Albert Hall Museum | Foundation stone laid in 1876, opened to the public in 1887. Sixteen galleries, with an Egyptian mummy among the exhibits. |\n\nThen the bazaars, which are part of the UNESCO listing. Incredible India names Johari Bazaar for jewellery and textiles, Bapu Bazaar for mojari shoes and Rajasthani textiles, Tripolia Bazaar for bangles, fabrics and carpets, and Chandpole Bazaar for carved marble.\n\nFor food, the same source lists dal bati churma, kachori, ghevar, mirchi bada, ker sangri and laal maas, a mutton curry made with red chillies. If you eat vegetarian or have an allergy, read our guide to [vegetarian and vegan food in Rajasthan](/blog/vegetarian-vegan-food-allergies-rajasthan) first.\n\n## How we would lay out the days\n\n**One day.** Amber Fort first, while the day is cool. A short stop on the shore opposite Jal Mahal on the drive back into town. After lunch, the City Palace, then Jantar Mantar, then Hawa Mahal, which the Ministry of Tourism page puts a three-minute drive from the observatory.\n\n**Two days.** Day one as above. On day two, Jaigarh and Nahargarh in the morning, the Albert Hall Museum after lunch, and the bazaars in the late afternoon.\n\nOur [Jaipur tours](/jaipur-tours) page lists our Jaipur plans and a customised option. A longer route through the state is on the [Rajasthan and Golden Triangle tour](/rajasthan-golden-triangle-tour) page.\n\n## Entry fees and opening hours\n\nWe could not read the Rajasthan government fee pages on 25 December 2026, so this guide prints no fees. We do not quote a fee from memory or from a third-party site. Our written quotes list which entry fees are included and which are not.\n\nThe opening times below are the ones each Incredible India page prints (read 25 December 2026; check before you travel).\n\n| Place | Opens | Closes |\n|---|---|---|\n| Amber Fort | 09:00 AM | 06:00 PM |\n| City Palace | 9.30 AM | 7.30 PM |\n| Jantar Mantar | 09:00 AM | 05:00 PM |\n| Hawa Mahal | 09:00 AM | 04:30 PM |\n| Nahargarh Fort | 10:00 AM | 05:30 PM |\n| Jaigarh Fort | 09:30 AM | 05:00 PM |\n| Albert Hall Museum | 09.00 AM | 05:00 PM, then 07:00 PM to 09.30 PM |\n\nThe Amber Fort page also lists the light show at 7:30 PM in English and 8:00 PM in Hindi.\n\n## When to go\n\nIncredible India publishes a temperature range for each month in Jaipur. The Fahrenheit figures are our conversion.\n\n| Month | Range | Month | Range |\n|---|---|---|---|\n| January | 3.5–27.6 °C (38–82 °F) | July | 22.9–39.9 °C (73–104 °F) |\n| February | 6.7–31.8 °C (44–89 °F) | August | 22.7–36.5 °C (73–98 °F) |\n| March | 11.6–37.6 °C (53–100 °F) | September | 21.1–37.7 °C (70–100 °F) |\n| April | 17.6–42.1 °C (64–108 °F) | October | 15.4–37.1 °C (60–99 °F) |\n| May | 21.5–44.8 °C (71–113 °F) | November | 9.8–33.4 °C (50–92 °F) |\n| June | 22.2–44.2 °C (72–112 °F) | December | 5.4–29.0 °C (42–84 °F) |\n\nIn our view, November to February is the comfortable window for a day spent mostly outdoors on stone. From April to June we would start at Amber as early as it opens and keep the afternoon for the museums. For the wider route, see [the best time to visit the Golden Triangle](/blog/best-time-to-visit-golden-triangle).\n\n## Getting there from Agra and Delhi\n\nThe official Taj Mahal site prints 232 km (144 miles), city to city. Our own measurement on OpenStreetMap road data, from the Taj Mahal to Hawa Mahal, is about 240 km (149 miles). Our Golden Triangle plans break this drive at Fatehpur Sikri, which is about 40 km (25 miles) from the Taj Mahal by the same measurement. The [Jaipur to Agra tour](/jaipur-to-agra-tour) page explains how we run that day.\n\nFrom Delhi, Incredible India describes Jaipur as \"5 hours from Delhi via the well-maintained NH 8\". That is the official figure. We would allow extra time for traffic leaving Delhi.\n\nThe Taj Mahal is closed every Friday for general viewing, so fix your Agra day first and fit Jaipur around it.\n\nBookings for a guide, a car or a full tour are as per availability and confirmed in writing.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-02-20",
+    "image": "/images/jaipur/getty-images-zlqHXvaEIiI-unsplash.jpg",
+    "category": "Destinations",
+    "tags": [
+      "Jaipur",
+      "Rajasthan",
+      "Pink City",
+      "Amber Fort",
+      "Jantar Mantar",
+      "Itinerary"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      3007,
+      21
+    ],
+    "relatedDestinations": [
+      "Jaipur"
+    ],
+    "faqQuestion": "What should I see in Jaipur on a first visit?",
+    "quickAnswer": "On a first visit we suggest Amber Fort in the morning, then the City Palace, Jantar Mantar and Hawa Mahal, which stand close together inside the walled city. Jaipur holds three UNESCO World Heritage listings. One full day covers those four sights; a second day adds Nahargarh, Jaigarh, the Albert Hall Museum and the bazaars.",
+    "keyTakeaways": [
+      "Jaipur has three UNESCO World Heritage listings. The walled city was inscribed in 2019, Jantar Mantar in 2010, and Amber Fort in 2013 as one of the six Hill Forts of Rajasthan.",
+      "Amber Fort is about 11 km (7 miles) from the centre of Jaipur, according to India's Ministry of Tourism. The City Palace, Jantar Mantar and Hawa Mahal are close to one another inside the walled city.",
+      "We suggest one full day for those four sights and a second day for Nahargarh, Jaigarh, the Albert Hall Museum and the bazaars.",
+      "The official Taj Mahal site prints Agra to Jaipur as 232 km (144 miles). Our own measurement on road data, from the Taj Mahal to Hawa Mahal, is about 240 km (149 miles).",
+      "We could not read the Rajasthan government fee pages on 25 December 2026, so this guide prints no fees. The opening times shown are the ones Incredible India prints; check both before you travel."
+    ],
+    "faqs": [
+      {
+        "q": "How many days do you need in Jaipur?",
+        "a": "One full day covers Amber Fort, the City Palace, Jantar Mantar and Hawa Mahal. We suggest two days if you also want Nahargarh, Jaigarh, the Albert Hall Museum and time in the bazaars."
+      },
+      {
+        "q": "Why is Jaipur called the Pink City?",
+        "a": "According to Incredible India, Maharaja Ram Singh had the city painted pink in 1876 to welcome the Prince of Wales, because pink stood for hospitality."
+      },
+      {
+        "q": "Is Amber Fort a UNESCO World Heritage Site?",
+        "a": "Yes, as part of a group. UNESCO inscribed the Hill Forts of Rajasthan in 2013, a serial listing of six forts. Amber Fort is the one in Jaipur. Jantar Mantar (2010) and the walled city of Jaipur (2019) are separate listings."
+      },
+      {
+        "q": "How far is Jaipur from Agra?",
+        "a": "The official Taj Mahal site lists the road distance as 232 km (144 miles). Measured on road data from the Taj Mahal to Hawa Mahal, it is about 240 km (149 miles). Our Golden Triangle plans stop at Fatehpur Sikri, about 40 km (25 miles) from the Taj Mahal, on the way."
+      },
+      {
+        "q": "Can you go inside Jal Mahal?",
+        "a": "No. Incredible India says the building is not open to visitors. You see it from the shore of Man Sagar Lake, or from Nahargarh Fort above."
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "slug": "agra-beyond-taj-mahal",
+    "title": "Agra Beyond the Taj Mahal: Six Monuments, Fees and Hours",
+    "excerpt": "Agra Fort, Itimad-ud-Daulah, Akbar's Tomb, Mehtab Bagh, Chini ka Rauza and Fatehpur Sikri, with official hours, distances and foreign visitor fees.",
+    "content": "Agra has five other monuments that repay a visit, and a sixth, Fatehpur Sikri, 37 km away: Agra Fort, Itimad-ud-Daulah, Akbar's Tomb at Sikandra, Mehtab Bagh and Chini ka Rauza. Two of them, the fort and Fatehpur Sikri, are UNESCO World Heritage properties in their own right. The Taj Mahal is closed on Fridays for general viewing; these are not.\n\nFees, hours and distances below come from the official Taj Mahal website, run by the Uttar Pradesh tourism department, and from UNESCO's World Heritage List data. The order and the time allowed for each are our own suggestions and are marked as such.\n\n## The six at a glance\n\nFees are the foreign visitor rates on the official ticketing table, in Indian rupees (read 25 Dec 2026; check before you travel). The second fee column is what the same table charges on a Friday, or on a day when you have already visited the Taj Mahal.\n\n| Monument | Where it is | Foreign visitor fee | Friday, or after the Taj |\n|---|---|---|---|\n| Agra Fort | About 2.5 km northwest of the Taj Mahal (official) | Rs 650 | Rs 600 |\n| Itimad-ud-Daulah | On the bank of the Yamuna (no official distance given) | Rs 310 | Rs 300 |\n| Akbar's Tomb, Sikandra | Western periphery of the city (no official distance given) | Rs 310 | Rs 300 |\n| Mehtab Bagh | Left bank of the Yamuna, opposite the Taj Mahal | Rs 300 | Rs 300 |\n| Chini ka Rauza | One km from Itimad-ud-Daulah (official) | Not on the official table | Not on the official table |\n| Fatehpur Sikri | 37 km from Agra (official); about 40 km from the Taj Mahal (measured) | Rs 610 | Rs 600 |\n\nHours are sunrise to sunset for all six on the official pages. The official site's home page says: \"All other monuments & tourist attractions in the city are open throughout the week from Sunrise to Sunset.\" The Agra Fort and Fatehpur Sikri pages repeat sunrise to sunset for those two.\n\nThe ticketing page says \"No entry fee for children below 15 years (both Indian & Foreigner)\" under the table for the Agra monuments. The visiting-hours page says the official e-ticket booking covers the Taj Mahal \"and other monuments\"; our [Taj Mahal online ticket booking](/taj-mahal-online-ticket-booking) page records what the portal showed us.\n\n## Agra Fort\n\nThe fort is the one place on this list we would not drop. UNESCO inscribed it in 1983 and describes it this way: \"This powerful fortress of red sandstone encompasses, within its 2.5-km-long enclosure walls, the imperial city of the Mughal rulers.\" The same description names the Jahangir Palace, the Khas Mahal built by Shah Jahan, and the Diwan-i-Khas audience hall.\n\nThe official fort page says \"The entry to Agra Fort is allowed through the Amar Singh Gate only.\" The same page says part of the fort is used by the Indian Army and is closed to the public. It puts the fort about 5.5 km from Agra Cantt railway station, and asks visitors to keep their ID with them.\n\nFrom the pavilions you look down the Yamuna to the Taj Mahal. We suggest allowing a full morning or afternoon, which is the same advice as in our [Friday in Agra guide](/blog/taj-mahal-friday-closure-what-to-do-in-agra).\n\n## Itimad-ud-Daulah\n\nThis is the tomb often called the Baby Taj. The official nearby-attractions page says it was commissioned by Empress Noor Jahan in memory of her father, Mirza Ghias Beg, in 1623-28, and that it is \"considered a precursor of Taj Mahal\". The page says it is built completely in white marble.\n\nIn our view an hour is enough, and it fits straight after the fort because both stand on the Yamuna.\n\n## Chini ka Rauza\n\nThis one takes very little time. The official page describes it as the mausoleum of Afzal Khan Mullah, Shah Jahan's prime minister and a Persian poet, known for its blue glazed tile. The page says the tiles survive on a small part of the exterior, and most of the interior is painted in floral designs.\n\nIt is one km from Itimad-ud-Daulah on the official page, which adds: \"You can visit the place from sunrise to sunset any day.\" The official fee table does not list it, so we do not quote a fee. We suggest it only as an add-on to Itimad-ud-Daulah, for travellers who like tile work.\n\n## Mehtab Bagh\n\nMehtab Bagh is a garden, not a building. The official page places it on the left bank of the Yamuna opposite the Taj Mahal, measures it at about 300 by 300 metres, and says it is \"perfectly aligned with the Taj Mahal on the opposite bank\". You go for the view of the Taj across the water.\n\nNear it is a separate Taj View Point developed by the Agra Development Authority. Its official page says \"Tourists can see Taj Mahal from this point also on Fridays\" and lists hours of sunrise to midnight. The page also says it is \"presently\" open only until 10 pm \"due to night covid curfew\"; the page carries no date and we have not confirmed that this still applies. Check on the day. In our view neither place replaces going inside the Taj.\n\nWe suggest going late in the afternoon, after the fort and Itimad-ud-Daulah, and leaving before the garden closes at sunset.\n\n## Akbar's Tomb at Sikandra\n\nThe official page places Sikandra on the western periphery of the city. It says the tomb was built between 1604 and 1613, stands in 119 acres of grounds, was begun by Akbar and completed by his son Jahangir. It is red sandstone and marble, set in a garden laid out in the char bagh style. Of the emperor himself the page says \"his grave lies here in a dark chamber\".\n\nBecause it is a separate drive from the fort and Itimad-ud-Daulah, we suggest it for travellers with a car and a relaxed day. On a single crowded day it is, in our view, the first thing to leave out, though our same-day heritage plan below does list it.\n\n## Fatehpur Sikri\n\nFatehpur Sikri is a day-trip site, not a city stop. The official page gives the distance as 37 km from Agra. Our own measured figure from the Taj Mahal is about 40 km (routing on OpenStreetMap data). The official page says it is open from sunrise to sunset and that \"it requires at least half a day to explore\".\n\nUNESCO inscribed it in 1986. Its description says the city was built by the Emperor Akbar in the second half of the 16th century and \"was the capital of the Mughal Empire for only some 10 years\". UNESCO's longer statement adds that the capital moved to Lahore in 1585, that the inscribed property covers 60.735 hectares, and that the Buland Darwaza gate is 40 m high. The buildings are red sandstone with little use of marble, and the mosque incorporates the tomb of Salim Chisti.\n\nThe official page also says \"Qualified guides are available near the ticket counter.\" It advises agreeing the rate and the itinerary before starting. To arrange a guide in advance, our [guide booking page](/guide-booking) has the details; bookings are as per availability, confirmed in writing.\n\nIn our view Fatehpur Sikri belongs on a second day in Agra, which is also what our guide to [how many days you need in Agra](/blog/how-many-days-in-agra) says.\n\n## What it adds up to\n\nFor a foreign adult, the four city monuments with a listed fee come to Rs 1,570 on a day without the Taj Mahal (650 + 310 + 310 + 300). On a Friday, or after a Taj visit the same day, the table gives Rs 1,500. Fatehpur Sikri adds Rs 610 or Rs 600. The sums are ours, from the official table (read 25 Dec 2026; check before you travel). The Taj Mahal ticket is separate; our [Taj Mahal tickets page](/taj-mahal-tickets) covers it.\n\n## The order we suggest\n\nWith one spare afternoon: Agra Fort, then Itimad-ud-Daulah, then Mehtab Bagh towards evening. Chini ka Rauza fits between the last two if you want it.\n\nWith a full spare day: add Akbar's Tomb at Sikandra in the morning and keep the river monuments for the afternoon.\n\nWith two days beyond the Taj: give the second to Fatehpur Sikri.\n\nTwo of our Agra plans cover most of this list. The [Same Day Agra Complete Heritage Tour](/plans/2017) from Delhi lists the Taj Mahal at sunrise, Agra Fort, Itimad-ud-Daulah, Mehtab Bagh and Akbar's Tomb, from $189 per adult. The [Agra Heritage Tour with one night](/plans/2002) lists the Taj Mahal, Agra Fort, Fatehpur Sikri, Itimad-ud-Daulah and Mehtab Bagh, from $249 per adult. Both are private, both list monument entrance fees among the inclusions, and both are as per availability, confirmed in writing. Other lengths are on the [Agra tours](/agra-tours) page.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-03-01",
+    "image": "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
+    "category": "Destinations",
+    "tags": [
+      "Agra",
+      "Agra Fort",
+      "Fatehpur Sikri",
+      "Itimad-ud-Daulah",
+      "Mehtab Bagh",
+      "Sikandra"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      2017,
+      2002,
+      2003
+    ],
+    "relatedDestinations": [
+      "Agra"
+    ],
+    "faqQuestion": "What is there to see in Agra besides the Taj Mahal?",
+    "quickAnswer": "Six places, in the order we would add them. Agra Fort, Itimad-ud-Daulah, Mehtab Bagh, Akbar's Tomb at Sikandra and Chini ka Rauza are in the city, and Fatehpur Sikri is 37 km away on the official figure. The official Taj Mahal site says the monuments in the city are open from sunrise to sunset through the week, Fridays included; its Fatehpur Sikri page gives sunrise to sunset and its fee table lists a Friday fee. Foreign visitor fees run from Rs 300 to Rs 650 a monument (read 25 Dec 2026; check before you travel).",
+    "keyTakeaways": [
+      "Agra Fort and Fatehpur Sikri are UNESCO World Heritage properties, inscribed in 1983 and 1986. In our view they are the two to see first after the Taj.",
+      "The official site says all other monuments in the city are open throughout the week from sunrise to sunset, so the five city monuments are not lost on a Friday; the official fee table lists a Friday fee for Fatehpur Sikri as well.",
+      "Foreign visitor fees on the official table are Agra Fort Rs 650, Fatehpur Sikri Rs 610, Itimad-ud-Daulah and Akbar's Tomb Rs 310 each, and Mehtab Bagh Rs 300 (read 25 Dec 2026; check before you travel).",
+      "On a Friday, or after you have visited the Taj Mahal, the same table lists Rs 600 for Agra Fort and Fatehpur Sikri and Rs 300 for the other three.",
+      "Fatehpur Sikri is 37 km from Agra on the official page, and that page says it needs at least half a day.",
+      "With one spare afternoon we suggest Agra Fort, then Itimad-ud-Daulah, then Mehtab Bagh towards evening."
+    ],
+    "faqs": [
+      {
+        "q": "What is there to see in Agra besides the Taj Mahal?",
+        "a": "Agra Fort, Itimad-ud-Daulah, Mehtab Bagh, Akbar's Tomb at Sikandra and Chini ka Rauza in the city, and Fatehpur Sikri 37 km away on the official figure. Agra Fort and Fatehpur Sikri are UNESCO World Heritage properties."
+      },
+      {
+        "q": "Are Agra Fort and the other monuments open on Friday?",
+        "a": "Yes. The official Taj Mahal site says all other monuments and attractions in the city are open throughout the week from sunrise to sunset. Only the Taj Mahal is closed on Fridays for general viewing."
+      },
+      {
+        "q": "How much is the Agra Fort entry fee for foreigners?",
+        "a": "The official table lists Rs 650 for foreign visitors, and Rs 600 on a Friday or after visiting the Taj Mahal (read 25 Dec 2026; check before you travel). The same page says there is no entry fee for children below 15."
+      },
+      {
+        "q": "How far is Fatehpur Sikri from Agra, and how long does it take to see?",
+        "a": "The official page says 37 km from Agra; our measured figure from the Taj Mahal is about 40 km. The official page says the site needs at least half a day. We suggest giving it a morning."
+      },
+      {
+        "q": "Is the Baby Taj worth visiting?",
+        "a": "In our view, yes, if you have an hour after Agra Fort. Itimad-ud-Daulah was built in 1623-28 and the official page calls it a precursor of the Taj Mahal. The foreign visitor fee is Rs 310 on the official table (read 25 Dec 2026; check before you travel)."
+      },
+      {
+        "q": "Can you see the Taj Mahal from Mehtab Bagh?",
+        "a": "Yes. The official page puts the garden on the opposite bank of the Yamuna, aligned with the Taj Mahal. The foreign visitor fee is Rs 300 on the official table (read 25 Dec 2026; check before you travel)."
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "slug": "india-travel-etiquette-culture-guide",
+    "title": "India Etiquette for Travellers: The Rules With a Source",
+    "excerpt": "What the UK and Canadian governments and the official Taj Mahal site say about dress, shoes, photos, alcohol and vapes in India, kept apart from our own view.",
+    "content": "Most of what a visitor needs fits in one sentence: dress conservatively, take your shoes off in places of worship, ask before you photograph a temple or mosque, and keep affection private. All four are in the Canadian government's advice for India. A shorter list carries legal weight: alcohol in public, vapes, satellite phones and cameras near military sites.\n\nThis page covers only etiquette that has a rule or an official statement behind it. We read five pages on 25 December 2026: the UK government's [foreign travel advice for India](https://www.gov.uk/foreign-travel-advice/india/safety-and-security), Canada's [travel advice for India](https://travel.gc.ca/destinations/india) (marked as last updated 24 December 2026), the official Taj Mahal site's [do's and don'ts](https://www.tajmahal.gov.in/dos-and-donts.aspx) and its [visiting hours page](https://www.tajmahal.gov.in/visiting-hours.aspx), and the US Department of State advisory feed. Official advice comes first and our own view sits under its own heading. Advice changes, so we suggest checking each page before you travel.\n\n## What the US, UK and Canada each publish\n\nThe three governments do not cover the same ground.\n\nThe US advisory feed gives India \"Level 2: Exercise Increased Caution\" in an entry dated 16 June 2025, and explains the level by crime and terrorism. That entry has no section on customs, dress or local laws. The department's country pages refuse automated readers, so we could not read them and do not quote them. In our view American readers can use the UK and Canadian pages, since the laws they describe are Indian laws.\n\nThe UK page has a section headed \"Laws and cultural differences\". Canada's page has one headed \"Laws and culture\". Nearly everything below comes from those two sections.\n\n## Dress and conduct at religious sites\n\nCanada's advice is the more specific of the two. It describes India as \"a traditional, conservative and multi-faith society\" and lists five things to do \"to avoid offending local sensitivities\":\n\n- Dress conservatively\n- Behave discreetly\n- Respect religious and social traditions\n- Avoid displays of affection in public\n- Avoid using footwear in places of worship\n\nThe UK puts it in one line: \"Respect local dress code and customs, particularly when visiting religious sites and rural areas.\"\n\nNeither government defines conservative dress. Neither gives a rule about shoulders, knees or head coverings, and we did not find one on the official Taj Mahal site.\n\nBoth mention public affection. Canada lists it among the things to avoid. The UK, in its advice for LGBT+ travellers, says: \"Showing affection in public may attract unwanted and negative attention.\"\n\n## Photography, binoculars and drones\n\nCanada states two rules. The first is a prohibition: \"It is prohibited to take pictures of military installations, airports and dams.\" The second is a courtesy with official backing: \"Ask permission before photographing places of worship such as temples or mosques.\"\n\nThe UK's wording is broader. It warns that photography, birdwatching or plane spotting \"may be misunderstood\", and adds: \"Be particularly careful near military sites, government buildings, airports and railway stations.\"\n\nNeither page says anything about drones across India as a whole. The one drone rule in our sources belongs to a single monument: the official Taj Mahal site says a drone camera \"is strictly prohibited inside and around the Taj Mahal\".\n\n## Alcohol, smoking and vapes\n\nBoth governments say alcohol law changes from state to state, the legal drinking age included, and both say sales are often stopped during religious festivals, national holidays and elections.\n\nThe UK goes further on three points:\n\n- \"It is illegal to drink alcohol in public places, such as parks.\"\n- The consumption, production or transportation of alcohol is illegal in Bihar, Gujarat, Mizoram, Nagaland and the Union Territory of Lakshadweep. A visitor who drinks or possesses alcohol there \"could be arrested and held without bail\", with a possible prison sentence of 5 to 10 years.\n- \"It is illegal to smoke in most public places.\" The advice is to smoke only in designated areas.\n\nDelhi, Uttar Pradesh (where Agra is) and Rajasthan are not among the five places the UK names. The UK's advice is still to ask your hotel, travel agent or the authorities about the place you are in.\n\nThe UK says: \"Vapes and related products are banned. You cannot buy vapes in India or bring them into the country.\" Canada says it is prohibited \"to import, possess or use e-cigarettes, vaporisers and their refills\".\n\n## Other things that are illegal\n\n| Subject | UK advice | Canada's advice |\n|---|---|---|\n| Satellite phones and GPS devices | Illegal to possess or operate without a licence, even in transit. May cover handheld or cycling GPS units. | Illegal to carry or use without a licence, even in transit. Regular cell phones are not included. |\n| Illegal drugs | A minimum sentence of 6 months for possession of small amounts, up to 10 years for other amounts. | Penalties are severe, with heavy fines and jail sentences. Detention during investigation is common. |\n| Beef | Not covered in the laws section. | Several states prohibit beef slaughter and consumption. The advice is to avoid beef and its derived products in India. |\n| Religious activity | Not covered. | In certain states it is illegal to proselytise. Foreign missionaries need a missionary visa. |\n| Identity papers | Not in the laws section. Elsewhere the page says it is advisable to always carry identity documents. | \"You must carry your passport and Indian visa at all times.\" |\n\nThe UK page adds that a number of British nationals have been arrested or detained for bringing satellite phones and other satellite-enabled navigational devices into India without prior permission. We suggest reading that section before you pack any satellite-enabled device or a handheld or cycling GPS.\n\n## At the Taj Mahal: the official list\n\nThe official site, run by the Department of Tourism of the Government of Uttar Pradesh, publishes its own do's and don'ts. Its prohibited list names arms, ammunition, fire, smoking items, tobacco products, liquor, eatables, headphones, knives, wire, mobile chargers, electric goods other than a camera, and tripods. A water bottle is allowed.\n\nOn conduct, the same page says:\n\n- \"Photography is prohibited inside the main mausoleum.\"\n- \"Mobile phones are to be kept switched off or on silent mode.\"\n- Visitors are asked not to make noise inside the mausoleum, and not to touch or scratch the walls and surfaces.\n\nOn shoes, the page says shoe covers are provided free of cost with the SAARC, BIMSTEC and foreigner's entry ticket, along with a half-litre bottle of water. It also advises visitors to hire approved guides \"who exhibit their identity cards\". Our [Taj Mahal dress code page](/taj-mahal-dress-code) explains where the covers go on and what we suggest wearing. The Taj Mahal is closed every Friday for general viewing.\n\n## Where the governments agree\n\nIn our reading, the UK and Canada overlap on six points: dress with local custom in mind, public affection (Canada for everyone, the UK in its advice for LGBT+ travellers), alcohol law varies by state and sales are often stopped on certain days, vapes are banned, satellite phones and GPS devices need a licence, and care with cameras near military sites and airports (Canada prohibits it, the UK warns it may be misunderstood). Canada alone mentions footwear, asking permission at places of worship and beef, and only Canada says you must carry your passport and visa at all times; the UK advises carrying identity documents. The UK alone mentions public drinking, smoking in public places and railway stations. The US feed adds nothing on any of these.\n\n## Our view\n\nEverything in this section is our opinion as a tour company based in Agra. None of it is an official rule.\n\nWe suggest clothes that cover shoulders and knees for any day that includes a temple, mosque, gurdwara or tomb. It is not a stated requirement in the sources above, but it satisfies Canada's first point and saves a change of clothes in the car.\n\nWe suggest slip-on shoes and a pair of socks on days with several places of worship, since the shoes will come off more than once. We also suggest carrying a light scarf, and following whatever the notice at the entrance asks.\n\nCanada's advice on permission covers places of worship. In our view it is the right habit with people too: ask first, and accept a no.\n\nTipping has no official rule in any of these sources. It is custom; our [tipping guide for guides and drivers](/blog/tipping-in-india-guide-and-driver) gives the figures travellers commonly use. On food customs, Canada's line on beef is the only official statement we found. If you are vegetarian, vegan or have an allergy, our guide to [vegetarian and vegan food and allergies in Rajasthan](/blog/vegetarian-vegan-food-allergies-rajasthan) covers what Indian food labels mean.\n\nWe have left out the usual lists about which hand to eat with, head gestures and how to greet people. They are customs, and no source here states them. Our tours run with a government-approved licensed guide, and in our view asking them at each doorway is more reliable than any list; see [guide booking](/guide-booking).\n\nEtiquette and personal security are separate subjects. For the advisories themselves, read [what the official advisories say about the Golden Triangle](/blog/is-the-golden-triangle-safe-for-tourists).",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-03-10",
+    "image": "/images/delhi/getty-images-C4Yf3Wbymg8-unsplash.jpg",
+    "category": "Travel Tips",
+    "tags": [
+      "Etiquette",
+      "Culture",
+      "Local Laws",
+      "Dress Code",
+      "Travel Tips"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      1,
+      2,
+      4
+    ],
+    "relatedDestinations": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "faqQuestion": "What are the etiquette rules and local laws tourists should know in India?",
+    "quickAnswer": "Dress conservatively, take your shoes off in places of worship, ask before photographing a temple or mosque, and keep affection private. Those four points are in the Canadian government's advice, and the UK says much the same on dress. The parts with legal weight are different, covering alcohol in public, vapes, satellite phones and photography near military sites and airports.",
+    "keyTakeaways": [
+      "Canada's advice lists five points of conduct, among them dressing conservatively, avoiding public displays of affection and not using footwear in places of worship.",
+      "The UK says it is illegal to drink alcohol in public places and that the consumption, production or transportation of alcohol is illegal in Bihar, Gujarat, Mizoram, Nagaland and Lakshadweep.",
+      "Both governments say vapes and e-cigarettes are banned, and that a satellite phone or GPS device needs a licence, even in transit.",
+      "At the Taj Mahal the official list bans drones, tripods, food, tobacco, liquor and headphones, and photography inside the main mausoleum.",
+      "The US advisory feed we could read gives a risk level for India and has no section on customs or local laws, so it is not a source for etiquette.",
+      "Advice on which hand to eat with, head gestures and greetings is custom with no official statement behind it. We have left it out."
+    ],
+    "faqs": [
+      {
+        "q": "What should tourists wear in India?",
+        "a": "No official source we read sets a dress rule for visitors. Canada says \"Dress conservatively\" and the UK says to respect local dress code and customs, especially at religious sites and in rural areas. Our suggestion is shoulders and knees covered on days with religious sites."
+      },
+      {
+        "q": "Do you have to take your shoes off in temples in India?",
+        "a": "Canada's travel advice says to avoid using footwear in places of worship. At the Taj Mahal, the official site says shoe covers are provided free of cost with the SAARC, BIMSTEC and foreigner's entry ticket."
+      },
+      {
+        "q": "Can you drink alcohol in India as a tourist?",
+        "a": "It depends on the state. The UK says laws on buying and drinking alcohol vary by state, that drinking in public places is illegal, and that the consumption, production or transportation of alcohol is illegal in Bihar, Gujarat, Mizoram, Nagaland and Lakshadweep. Sales are often stopped during religious festivals, national holidays and elections."
+      },
+      {
+        "q": "Are vapes legal in India?",
+        "a": "No. The UK says vapes and related products are banned and cannot be bought in India or brought into the country. Canada says it is prohibited to import, possess or use e-cigarettes, vaporisers and their refills."
+      },
+      {
+        "q": "Where is photography not allowed in India?",
+        "a": "Canada says it is prohibited to photograph military installations, airports and dams, and that you should ask permission at temples and mosques. The UK adds government buildings and railway stations as places to be careful. Inside the main mausoleum of the Taj Mahal, photography is prohibited."
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "slug": "photography-tips-golden-triangle",
+    "title": "Taj Mahal Photography Rules, Light and India Camera Advice",
+    "excerpt": "What is banned at the Taj Mahal, what two government advisories say about cameras in India, the 2021 drone rules, and where the sun is early and late.",
+    "content": "At the Taj Mahal you may carry a camera and photograph the complex by hand. The official list allows no tripods and no drones, and no photography inside the main mausoleum. Per Canada's travel advisory, there are to be no pictures of military installations, airports or dams anywhere in India.\n\nThis guide covers the Taj Mahal and Agra, the light there, and government advice that applies across India. We read no official photography rules for the Delhi and Jaipur monuments for this guide, so ask at each ticket window. Every rule below comes from an official page read on 25 December 2026. Check again before you travel.\n\n## What the Taj Mahal's official rules say\n\nThe official visitor site, run by the Uttar Pradesh Department of Tourism, keeps a list of don'ts. Three lines concern photographers.\n\n| Item | The official wording |\n|---|---|\n| Drones | \"Drone camera is strictly prohibited inside and around the Taj Mahal.\" |\n| Tripods | \"electric goods (except camera), Tripods are also prohibited\" |\n| The tomb chamber | \"Photography is prohibited inside the main mausoleum.\" |\n\nThe sentence that bans tripods also bans mobile chargers, headphones and electric goods other than cameras. The list names tripods only. It does not name monopods or gimbals, although a motorised gimbal is an electric good, which the same sentence prohibits. Our own advice, as in our photography guide, is to bring no camera support of any kind.\n\nFor night viewing, the official page says the daytime list applies and that mobile phones are banned as well, then adds: \"Video camera, extra batteries are prohibited though still camera is permitted after the security check\". Night viewing runs on five nights a month around the full moon, in batches of half an hour.\n\nOur [Taj Mahal photography guide](/taj-mahal-photography-guide) walks through the positions inside the complex one by one.\n\n## When the gates open, and where the sun is\n\nThe official rule is that it \"opens 30 Minutes before sunrise and closes 30 Minutes before sunset\", and it is closed on Fridays for general viewing. So the gates open in the half hour before the sun clears the horizon.\n\nThe times below come from the calculation behind our [opening hours page](/taj-mahal-opening-hours), for the 15th of each month in 2027, and are approximate. The compass bearings are our own calculation for the solstices and equinoxes, measured clockwise from north.\n\n| Month | Sunrise | Sunset | Gates open about | Sun rises | Sun sets |\n|---|---|---|---|---|---|\n| December | 7:00 AM | 5:26 PM | 6:30 AM | about 117 degrees, south of east | about 243 degrees, south of west |\n| March | 6:28 AM | 6:26 PM | 6:00 AM | about 90 degrees, due east | about 270 degrees, due west |\n| June | 5:23 AM | 7:14 PM | 4:55 AM | about 63 degrees, north of east | about 297 degrees, north of west |\n\nThe September equinox has the March bearings; in mid-September sunrise is at about 6:03 AM.\n\nOn the official site's account of the layout, the great gate stands in the southern wall of the garden, so you walk in facing north. The mausoleum stands, in the site's words, \"with its back towards Yamuna River\". The mosque is on the west side, which the site describes as \"left, when seen from the garden\", and the Mihman Khana is on the east.\n\nPut the two together and you get the following. This is our own reading of the geometry, not an official statement, and it assumes a clear sky:\n\n- **Sunrise from the garden.** The sun comes up on your right. In winter it is also slightly behind you, so the face of the tomb you are looking at takes the first light. In June it rises north of east, beyond the line of the tomb's front, so by our reckoning the face you are looking at starts the day in shade and the light comes from the side.\n- **Midday.** By our calculation the noon sun is to the south all year, about 39 degrees high in late December and almost overhead in late June. In winter it lights the garden face frontally; in summer it rakes down it.\n- **Late afternoon.** The sun drops to your left, over the mosque. The gates close 30 minutes before sunset, about 4:55 PM in December.\n- **The river side.** From the far bank you look at the north face. By our calculation the December sun does not reach it at sunrise or sunset, so expect a shaded tomb against the sky. Around June the low sun is north of east and west and reaches that face at both ends of the day.\n\nDelhi and Jaipur are within about a degree and a half of Agra's latitude, and by our calculation the bearings there differ by less than one degree.\n\nOn some December and January mornings fog hides the Taj at opening time. Read [what winter fog at the Taj Mahal looks like](/blog/taj-mahal-winter-fog-what-to-expect) before you fix a sunrise visit, and our [Taj Mahal sunrise guide](/taj-mahal-sunrise-guide) for the order of the morning.\n\n## The Taj View Point near Mehtab Bagh\n\nThe official site names two places across the Yamuna from the Taj.\n\nMehtab Bagh is a garden that the official site says is \"perfectly aligned with the Taj Mahal on the opposite bank\". The Taj View Point is a separate riverside spot near it, developed by the Agra Development Authority for what its page calls a panoramic view. That page lists hours from sunrise to midnight and carries an undated note: \"presently it is open all days from Sunrise to 10 pm due to night covid curfew\". We could not confirm which closing time applies today. It also says \"Tourists can see Taj Mahal from this point also on Fridays\", which the page calls \"an advantage for the people who are in Agra on Friday\".\n\n| Place | Foreign visitor fee | Indian visitor fee |\n|---|---|---|\n| Taj View Point, sunrise to sunset | Rs 200 | Rs 50 |\n| Taj View Point, sunset to midnight | Rs 500 | Rs 200 |\n| Mehtab Bagh garden | Rs 300 | Rs 25 |\n\nFees are from tajmahal.gov.in, read 25 December 2026; check before you travel.\n\nThe drone rule says \"inside and around the Taj Mahal\". It does not define \"around\", and we read it as covering this bank too.\n\n## Drones anywhere in India\n\nWe suggest you do not pack one for this trip.\n\nWhat follows rests on one source: a Ministry of Civil Aviation release dated 26 August 2021 announcing the Drone Rules, 2021. We have not checked whether the rules have been amended since. The release says an airspace map \"with green, yellow and red zones shall be displayed on the digital sky platform\". It says \"No permission required for operating drones in green zones\", and defines a green zone as airspace up to 400 feet, or 120 metres, that has not been designated red or yellow, with a lower ceiling of 200 feet between 8 and 12 kilometres from an airport perimeter. It also says \"No remote pilot licence required for micro drones (for non-commercial use) and nano drones\", and puts the maximum penalty for violations at INR 1 lakh.\n\nThat release is five years old and the rules may have been amended since, so read the current rules and the airspace map on Digital Sky before flying anything. We have not checked the Digital Sky map.\n\n## Places you should not photograph\n\nCanada's travel advisory for India, last updated 24 December 2026, says: \"It is prohibited to take pictures of military installations, airports and dams. Ask permission before photographing places of worship such as temples or mosques.\" The UK's advice goes wider: \"Activities involving cameras and binoculars, like photography, birdwatching or plane spotting, may be misunderstood. Be particularly careful near military sites, government buildings, airports and railway stations.\"\n\nOn a Golden Triangle route, we suggest:\n\n- Put the camera away inside airports, and think twice on railway platforms.\n- Leave government buildings out of the frame.\n- Part of Agra Fort is not a visitor site. The official site says \"parts of it are still reserved under Indian Army\". We suggest keeping to the visitor route and not shooting over walls or through closed gates.\n- At a mosque or temple, ask first, as Canada's advisory says. We suggest the same before any portrait of a person, and accepting a no.\n\n## How our photography tour is built\n\nOur Golden Triangle Photography Expedition ([plan 21](/plans/21)) is 6 days, from $1,049 per adult, and its inclusions list 4-star hotels, a private car with driver, daily breakfast, and a photography guide and workshops. Day 3 ends with sunset at Mehtab Bagh, and Day 4 begins with sunrise at the Taj Mahal before the drive to Jaipur.\n\nAs we read the plan, the sunrise visit falls on Day 4, and the Taj is closed on Fridays. A tour starting on a Tuesday would put Day 4 on a Friday, so we would move the start date. Dates and hotels are as per availability, confirmed in writing. The [photography tour page](/golden-triangle-photography-tour) has the full outline.",
+    "author": "Guide India Tours",
+    "publishedDate": "2024-03-15",
+    "image": "/images/agra/getty-images-x83xvTdlITo-unsplash.jpg",
+    "category": "Travel Tips",
+    "tags": [
+      "Photography",
+      "Taj Mahal",
+      "Golden Triangle",
+      "Drones",
+      "Sunrise",
+      "Travel Tips"
+    ],
+    "updatedDate": "2026-12-25",
+    "relatedPlans": [
+      21,
+      1,
+      2
+    ],
+    "relatedDestinations": [
+      "Delhi",
+      "Agra",
+      "Jaipur"
+    ],
+    "faqQuestion": "What are the photography rules at the Taj Mahal, and what do governments advise about cameras in India?",
+    "quickAnswer": "At the Taj Mahal you may carry a camera, but the official list prohibits tripods and drones, and photography is prohibited inside the main mausoleum. The gates open 30 minutes before sunrise and the monument is closed on Fridays. Canada's advisory says photographing military installations, airports and dams is prohibited, the UK says to be particularly careful with a camera near military sites and airports, and Canada says to ask permission at places of worship. We read no official photography rule for individual Delhi or Jaipur monuments. We suggest leaving the drone at home and planning each day around sunrise and sunset.",
+    "keyTakeaways": [
+      "The official Taj Mahal list prohibits tripods and says a drone camera is strictly prohibited inside and around the monument. Cameras are the only electric goods the list exempts by name.",
+      "Photography is prohibited inside the main mausoleum. Everywhere else in the complex, the official page states no photography ban.",
+      "The Taj opens 30 minutes before sunrise, so the gate time moves from about 4:55 AM in June to about 6:40 AM in January. It is closed on Fridays.",
+      "By our own calculation, the December sun rises south of east and sets south of west, so the garden side of the Taj faces the sun all day and the river side does not. In June, early and late in the day, it is the other way round.",
+      "The Taj View Point near Mehtab Bagh faces the Taj from across the river and, per its official page, is open on Fridays too.",
+      "Canada's advisory says photographing military installations, airports and dams is prohibited. The UK says to be careful near government buildings and railway stations as well."
+    ],
+    "faqs": [
+      {
+        "q": "Can you take photos inside the Taj Mahal?",
+        "a": "Yes, in the complex, with a camera or a phone. The official rules say photography is prohibited inside the main mausoleum, which is the tomb chamber. Entering that chamber costs an extra Rs 200 on top of the entry ticket (read 25 December 2026; check before you travel)."
+      },
+      {
+        "q": "Are tripods allowed at the Taj Mahal?",
+        "a": "No. Tripods are on the official list of prohibited items. The list names tripods only; it does not name monopods or gimbals. Our own advice, as in our photography guide, is to bring no camera support."
+      },
+      {
+        "q": "Can I fly a drone at the Taj Mahal or elsewhere in India?",
+        "a": "Not at the Taj: the official page says a drone camera is strictly prohibited inside and around it. Elsewhere, a 2021 government release on India's Drone Rules, 2021 describes green, yellow and red airspace zones; the rules may have changed since, so check the current ones. We suggest leaving the drone at home."
+      },
+      {
+        "q": "What time is sunrise at the Taj Mahal?",
+        "a": "In mid-June sunrise is about 5:23 AM and the gates open about 4:55 AM. In mid-December sunrise is about 7:00 AM and the gates open about 6:30 AM. The gates open 30 minutes before sunrise, except on Fridays, when the Taj is closed."
+      },
+      {
+        "q": "Is it illegal to photograph airports or military sites in India?",
+        "a": "Canada's government advisory says it is prohibited to take pictures of military installations, airports and dams. The UK's advice adds government buildings and railway stations as places to be particularly careful with a camera."
+      }
+    ]
+  },
+  {
+    "id": 1008,
     "slug": "taj-mahal-winter-fog-what-to-expect",
     "title": "Taj Mahal in Winter Fog: What December Mornings Are Really Like",
     "excerpt": "Winter is peak season for the Taj Mahal, and it is also fog season. Here is how fog affects flights, trains and the view, and how to plan around it.",
@@ -60,7 +549,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1001,
+    "id": 1009,
     "slug": "7-days-vs-10-days-india-golden-triangle-rajasthan",
     "title": "7 Days vs 10 Days in India: What Each Trip Really Covers",
     "excerpt": "Seven days covers Delhi, Agra and Jaipur at an easy pace. Ten adds Jodhpur and Udaipur. A day-by-day count from our own tour plans.",
@@ -118,7 +607,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1002,
+    "id": 1010,
     "slug": "delhi-agra-air-quality-guide-for-us-travelers",
     "title": "Delhi and Agra Air Quality: A Guide for US Travelers",
     "excerpt": "India's AQI is not the US AQI, and Delhi's official reading ranged from 130 to 344 in the two weeks we checked. How to read both scales and plan your days.",
@@ -172,7 +661,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1003,
+    "id": 1011,
     "slug": "jet-lag-india-first-day-taj-mahal-plan",
     "title": "Jet Lag and India: How to Plan Your First Day and the Taj",
     "excerpt": "India runs 9.5 to 13.5 hours ahead of the lower 48 states. What health agencies say about jet lag, and which morning to give the Taj Mahal.",
@@ -225,7 +714,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1004,
+    "id": 1012,
     "slug": "licensed-tourist-guide-india-how-to-verify",
     "title": "How to Check Your India Tour Guide Is Licensed",
     "excerpt": "India has several kinds of guide license and no national register we could find. What to ask to see, the red flags at the Taj Mahal gates, and who to call.",
@@ -282,7 +771,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1005,
+    "id": 1013,
     "slug": "vegetarian-vegan-food-allergies-rajasthan",
     "title": "Vegetarian, Vegan or Allergic in Rajasthan: What to Check",
     "excerpt": "India's green dot allows milk and ghee, and its allergen list leaves out sesame. What the labels mean, and what US health agencies advise.",
@@ -334,7 +823,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1006,
+    "id": 1014,
     "slug": "travel-insurance-for-india-what-canadians-should-check",
     "title": "Travel Insurance for India: What Canadians Should Check",
     "excerpt": "Canada's government says to buy trip interruption and travel health insurance before you leave, with medical evacuation cover. Here is what to check in a policy for India.",
@@ -388,7 +877,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1007,
+    "id": 1015,
     "slug": "how-many-days-in-agra",
     "title": "How Many Days Do You Need in Agra? One, Two or Three",
     "excerpt": "One day covers the Taj Mahal and Agra Fort. Two days adds Fatehpur Sikri and a slower sunrise. Three is for people who want the city, not just the monuments.",
@@ -443,7 +932,7 @@ export const generatedBlogPosts: BlogPost[] = [
     ]
   },
   {
-    "id": 1008,
+    "id": 1016,
     "slug": "taj-mahal-friday-closure-what-to-do-in-agra",
     "title": "Taj Mahal Closed on Friday? What to Do in Agra Instead",
     "excerpt": "The Taj Mahal is closed to general viewing every Friday. Here is how we would spend a Friday in Agra, including the view of the Taj from across the Yamuna.",

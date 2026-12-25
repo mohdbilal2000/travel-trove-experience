@@ -83,7 +83,7 @@ export const faqCategories: FaqCategory[] = [
             {
                 id: "taj-closed-friday",
                 question: "Is the Taj Mahal closed on Fridays?",
-                answer: "Yes. The Taj Mahal is closed to visitors all day every Friday so the mosque inside the complex can be used for prayers. It stays open on Indian public holidays; Friday is the only weekly closure, so plan your Agra day around it.",
+                answer: "Yes. The Taj Mahal is closed for general viewing all day every Friday. It stays open on Indian public holidays; Friday is the only weekly closure, so plan your Agra day around it.",
                 guide: { href: "/taj-mahal-opening-hours", label: "Taj Mahal opening hours and closures" },
             },
             {
