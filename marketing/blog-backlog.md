@@ -21,7 +21,7 @@ Format: `- [ ] audience | working title | the question it answers | what makes i
 - [x] CA | Travel insurance for India for Canadians | what to cover | official Canada travel advisory (done: travel-insurance-for-india-what-canadians-should-check)
 - [ ] MX | Mexico to India: a first-time guide (Spanish edition later) | what changes for travellers from Mexico | visa/flight facts sourced
 - [ ] EU | Easter, summer and Christmas: crowd calendar for Agra | when are the crowds | Indian holidays from official calendars
-- [ ] EU | The Taj Mahal Friday closure and what to do in Agra instead | what else can I see | our plans and sourced monument days
+- [x] EU | The Taj Mahal Friday closure and what to do in Agra instead | what else can I see | our plans and sourced monument days (done: taj-mahal-friday-closure-what-to-do-in-agra)
 - [ ] ALL | Mehtab Bagh sunset vs Taj sunrise | which one for photos | no outcome promises
 - [x] ALL | What a licensed guide in India is, and how to verify one | how do I avoid fake guides | official tourism-ministry guide scheme sources (done: licensed-tourist-guide-india-how-to-verify)
 - [ ] ALL | Fatehpur Sikri: is it worth the detour | should I add it | ASI facts + our route
