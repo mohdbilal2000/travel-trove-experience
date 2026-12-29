@@ -220,7 +220,7 @@ if OPT:
         _cards+=f'<div class="{_c}"{_x}><div class="k">{_o["label"]}</div><div style="font:600 11pt/1.3 Playfair,Georgia,serif;margin-top:2mm">{_o["name"]}</div><table style="width:100%;margin-top:3mm;font-size:7.8pt;color:#fff;border-collapse:collapse">{_rows}</table><div class="sm" style="margin-top:3.5mm">{_o["total_label"]}</div><div class="amt" style="font-size:19pt;margin-top:.5mm">{_o["total"]}</div><div class="sm">{_o["pp"]}</div></div>'
     price_block=f'<div class="priceboxes" style="margin-top:2mm;align-items:stretch;flex-wrap:wrap">{_cards}</div>'
 elif SINGLE:
-    price_block=f'<div class="priceboxes" style="margin-top:2mm"><div class="tt" style="flex:1;text-align:center;padding:9mm 6mm"><div class="k">{SINGLE["label"]}</div><div class="amt" style="font-size:34pt">{SINGLE["total"]}</div><div class="sm" style="font-size:8.6pt">{SINGLE["sub"]}</div></div></div>'
+    price_block=f'<div class="priceboxes" style="margin-top:2mm"><div class="tt" style="flex:1;text-align:center;padding:9mm 6mm{SINGLE.get('bg','')}"><div class="k">{SINGLE["label"]}</div><div class="amt" style="font-size:34pt">{SINGLE["total"]}</div><div class="sm" style="font-size:8.6pt">{SINGLE["sub"]}</div></div></div>'
 else:
     price_block=f'<table class="pr"><thead><tr><th style="width:62%">What</th><th class="c">Amount</th></tr></thead><tbody>{prows}<tr class="tot"><td class="v">{P["total_label"]}</td><td class="r2">{P["total_value"]}</td></tr></tbody></table><div class="priceboxes">{boxes}</div>'
 s4=f'''<div class="sheet">
