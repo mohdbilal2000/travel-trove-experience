@@ -22,7 +22,7 @@ Format: `- [ ] audience | working title | the question it answers | what makes i
 - [-] MX | Mexico to India: a first-time guide (Spanish edition later) | what changes for travellers from Mexico | visa/flight facts sourced (held: sources not reachable on 2026-12-29: the SRE Guía del Viajero page for India and the Embassy of Mexico in India site sit behind a browser check, and no official flight-route source could be read; the Embassy of India in Mexico and indianvisaonline.gov.in were readable, but the visa part is already at /blog/india-e-visa-guide-for-tourists)
 - [x] EU | Easter, summer and Christmas: crowd calendar for Agra | when are the crowds | Indian holidays from official calendars (done: agra-crowd-calendar-easter-summer-christmas)
 - [x] EU | The Taj Mahal Friday closure and what to do in Agra instead | what else can I see | our plans and sourced monument days (done: taj-mahal-friday-closure-what-to-do-in-agra)
-- [ ] ALL | Mehtab Bagh sunset vs Taj sunrise | which one for photos | no outcome promises
+- [x] ALL | Mehtab Bagh sunset vs Taj sunrise | which one for photos | no outcome promises (done: mehtab-bagh-sunset-vs-taj-mahal-sunrise)
 - [x] ALL | What a licensed guide in India is, and how to verify one | how do I avoid fake guides | official tourism-ministry guide scheme sources (done: licensed-tourist-guide-india-how-to-verify)
 - [ ] ALL | Fatehpur Sikri: is it worth the detour | should I add it | ASI facts + our route
 - [ ] ALL | How a private tour quote is built, line by line | why do quotes differ | our payment/cancellation policy, no prices outside data
