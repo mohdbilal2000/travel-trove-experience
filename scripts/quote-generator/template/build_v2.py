@@ -105,6 +105,10 @@ table.pr tr.tot td.v{font-weight:700}
 .clarity{margin-top:5mm;border-radius:2.4mm;background:var(--gold-50);border-left:3pt solid var(--gold);padding:4.2mm 5.5mm;font-size:8.7pt;line-height:1.7;color:var(--muted);page-break-inside:avoid}
 .clarity b{color:var(--teal)}
 .ie li small{display:block;font-size:7.4pt;color:#7d8993;margin-top:.4mm;line-height:1.45}
+.stayk{font:700 6.2pt/1 Inter,sans-serif;letter-spacing:2pt;text-transform:uppercase;color:var(--teal);margin:7mm 0 3mm}
+table.pr.stay th,table.pr.stay td{padding:2.7mm 5mm}
+table.pr.stay td{font-size:9pt;color:var(--body)}
+table.pr.stay td.v{font:600 9.6pt/1.25 Inter,sans-serif;color:var(--ink)}
 '''
 head=head.replace('</style></head>',THEME+'</style></head>')
 import base64
@@ -127,7 +131,7 @@ if Q.get('itinerary_only'):
     Q.setdefault('included',[]); Q.setdefault('not_included',[])
     Q.setdefault('price',{'rows':[],'total_label':'','total_value':'','boxes':[('','',''),('','','')],'note':''})
 head=head.replace('Guide India Tours &mdash; Theo &mdash; Delhi &amp; Agra','Guide India Tours &mdash; '+M['client']+' &mdash; '+M['title'])
-foot=foot.replace('Quotation GIT-2027-0225-CA','Quotation '+M['ref'])
+foot=foot.replace('Quotation GIT-2027-0225-CA',('Itinerary ' if Q.get('itinerary_only') else 'Quotation ')+M['ref'])
 def tile(k,h,d): return f'<div><div class="k">{k}</div><div class="h">{h}</div><div class="d">{d}</div></div>'
 def row(tm,h,d): return f'<div class="r"><div class="tm">{tm}</div><div class="tx"><div class="h">{h}</div><div class="d">{d}</div></div></div>'
 def img(p,alt,cap=None,flex=None):
@@ -284,6 +288,14 @@ s7=f'''<div class="sheet">
 if Q.get('itinerary_only'):
     VP=Q['vehicle_page']
     vt=''.join(tile(*t) for t in VP['tiles'])
+    TB=VP.get('table'); vtab=''
+    if TB:
+        _n=len(TB['cols'])
+        def _cells(r,tag='td'):
+            return ''.join('<'+tag+(' class="v"' if (j==0 and tag=='td') else (' class="c"' if j==_n-1 else ''))+'>'+str(x)+'</'+tag+'>' for j,x in enumerate(r))
+        _tr=''.join('<tr>'+_cells(r)+'</tr>' for r in TB['rows'])
+        _tt=('<tr class="tot">'+_cells(TB['total'])+'</tr>') if TB.get('total') else ''
+        vtab='<div class="stayk">'+TB['label']+'</div><table class="pr stay"><thead><tr>'+_cells(TB['cols'],'th')+'</tr></thead><tbody>'+_tr+_tt+'</tbody></table>'
     s_v=f'''<div class="sheet">
 <div class="body">
   <div class="sec" style="padding-top:12mm">
@@ -291,6 +303,7 @@ if Q.get('itinerary_only'):
     <h2>{VP['heading']}</h2>
     <div class="relax"><div class="big">{VP['quote']}</div><p>{VP['intro']}</p></div>
     <div class="tiles">{vt}</div>
+    {vtab}
   </div>
   <div class="clarity">{VP['note']}</div>
 </div>
